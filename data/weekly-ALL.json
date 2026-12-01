@@ -1,7 +1,187 @@
 {
-  "generatedAt": "2026-11-27T19:58:00.227Z",
+  "generatedAt": "2026-12-01T00:05:13.444Z",
   "market": "ALL",
   "current": {
+    "period": {
+      "start": "2026-11-23",
+      "end": "2026-11-29"
+    },
+    "offers": 6,
+    "offersWithVolume": 5,
+    "volume": 1189999946.75,
+    "averageTicket": 237999989.35,
+    "leaders": 4,
+    "topLeaders": [
+      {
+        "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+        "cnpj": "04.845.753/0001-59",
+        "count": 3,
+        "volume": 1124999946.75
+      },
+      {
+        "name": "BANCO DAYCOVAL S.A.",
+        "cnpj": "62.232.889/0001-90",
+        "count": 1,
+        "volume": 50000000
+      },
+      {
+        "name": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+        "cnpj": "62.285.390/0001-40",
+        "count": 1,
+        "volume": 15000000
+      },
+      {
+        "name": "XP INVESTIMENTOS CCTVM S.A.",
+        "cnpj": "02.332.886/0001-04",
+        "count": 1,
+        "volume": 0
+      }
+    ],
+    "topOffers": [
+      {
+        "id": "b71dd22b340d7208",
+        "market": "FIDC",
+        "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS TURBI I DE RESPONSABILIDADE LIMITADA",
+        "cnpj": "49.936.440/0001-44",
+        "registration": "28402",
+        "processNumber": "SRE/3412/2026",
+        "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+        "volume": 500000000,
+        "date": "2026-11-25",
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "publications": []
+      },
+      {
+        "id": "7994e71a23f085f4",
+        "market": "FIDC",
+        "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS KINEA CRÉDITO ESTRUTURADO RESPONSABILIDADE LIMITADA",
+        "cnpj": "60.431.592/0001-28",
+        "registration": "28713",
+        "processNumber": "SRE/3696/2026",
+        "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+        "volume": 374999946.75,
+        "date": "2026-11-24",
+        "rite": "Automático",
+        "audience": "Qualificado",
+        "status": "Registro Concedido",
+        "publications": []
+      },
+      {
+        "id": "a4389d0c7f59fa5b",
+        "market": "FIAGRO",
+        "name": "GUANABARA - MKL FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO - RESP. LIMITADA",
+        "cnpj": "69.984.140/0001-48",
+        "registration": "28697",
+        "processNumber": "SRE/3686/2026",
+        "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+        "volume": 250000000,
+        "date": "2026-11-26",
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Oferta Encerrada",
+        "publications": []
+      },
+      {
+        "id": "778f421a2b2d3d3c",
+        "market": "FIDC",
+        "name": "DAYCOVAL POUPA CLT FIDC RESPONSABILIDADE LIMITADA",
+        "cnpj": "69.291.382/0001-56",
+        "registration": "28696",
+        "processNumber": "SRE/3774/2026",
+        "leader": "BANCO DAYCOVAL S.A.",
+        "volume": 50000000,
+        "date": "2026-11-24",
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "publications": []
+      },
+      {
+        "id": "c7e0a0d5bb3f0d32",
+        "market": "FIDC",
+        "name": "APG SAFIRA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE RESPONSABILIDADE LIMITADA",
+        "cnpj": "65.216.273/0001-13",
+        "registration": "28649",
+        "processNumber": "SRE/3794/2026",
+        "leader": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+        "volume": 15000000,
+        "date": "2026-11-25",
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "publications": []
+      }
+    ],
+    "byAudience": [
+      {
+        "name": "Profissional",
+        "count": 5
+      },
+      {
+        "name": "Qualificado",
+        "count": 1
+      }
+    ],
+    "byRite": [
+      {
+        "name": "Automático",
+        "count": 6
+      }
+    ],
+    "byStatus": [
+      {
+        "name": "Registro Concedido",
+        "count": 4
+      },
+      {
+        "name": "Oferta Encerrada",
+        "count": 1
+      },
+      {
+        "name": "Oferta Revogada",
+        "count": 1
+      }
+    ],
+    "byMarket": [
+      {
+        "name": "FIDC",
+        "count": 5
+      },
+      {
+        "name": "FIAGRO",
+        "count": 1
+      }
+    ],
+    "professionalShare": 0.8333333333333334,
+    "top3Concentration": 0.8333333333333334,
+    "busiestDays": [
+      {
+        "date": "2026-11-24",
+        "count": 2
+      },
+      {
+        "date": "2026-11-25",
+        "count": 2
+      },
+      {
+        "date": "2026-11-26",
+        "count": 2
+      }
+    ],
+    "themeSignals": [
+      {
+        "name": "Agronegócio",
+        "count": 1
+      },
+      {
+        "name": "Consignado",
+        "count": 1
+      }
+    ]
+  },
+  "prior": {
     "period": {
       "start": "2026-11-16",
       "end": "2026-11-22"
@@ -256,299 +436,25 @@
       }
     ]
   },
-  "prior": {
-    "period": {
-      "start": "2026-11-09",
-      "end": "2026-11-15"
-    },
-    "offers": 30,
-    "offersWithVolume": 30,
-    "volume": 13810235835.34,
-    "averageTicket": 460341194.51133335,
-    "leaders": 17,
-    "topLeaders": [
-      {
-        "name": "BANCO DAYCOVAL S.A.",
-        "cnpj": "62.232.889/0001-90",
-        "count": 5,
-        "volume": 245000000
-      },
-      {
-        "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "cnpj": "04.845.753/0001-59",
-        "count": 4,
-        "volume": 2077000000
-      },
-      {
-        "name": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-        "cnpj": "22.610.500/0001-88",
-        "count": 3,
-        "volume": 350000000
-      },
-      {
-        "name": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-        "cnpj": "62.285.390/0001-40",
-        "count": 3,
-        "volume": 90000000
-      },
-      {
-        "name": "BARU DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-        "cnpj": "58.006.471/0001-97",
-        "count": 2,
-        "volume": 125000000
-      },
-      {
-        "name": "TERRA INVESTIMENTOS DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
-        "cnpj": "03.751.794/0001-13",
-        "count": 2,
-        "volume": 99041391.98
-      },
-      {
-        "name": "BTG PACTUAL INVESTMENT BANKING LTDA.",
-        "cnpj": "46.482.072/0001-13",
-        "count": 1,
-        "volume": 10000000000
-      },
-      {
-        "name": "OLIVEIRA TRUST DTVM S.A.",
-        "cnpj": "36.113.876/0001-91",
-        "count": 1,
-        "volume": 300000000
-      },
-      {
-        "name": "XP INVESTIMENTOS CCTVM S.A.",
-        "cnpj": "02.332.886/0001-04",
-        "count": 1,
-        "volume": 143500000
-      },
-      {
-        "name": "INVESTCOOP ASSET MANAGEMENT LTDA.",
-        "cnpj": "31.681.693/0001-59",
-        "count": 1,
-        "volume": 100315000
-      }
-    ],
-    "topOffers": [
-      {
-        "id": "4c3200af91d57353",
-        "market": "FIAGRO",
-        "name": "FIAGRO BTG PACTUAL II RESPONSABILIDADE LIMITADA",
-        "cnpj": "68.816.734/0001-87",
-        "registration": "27799",
-        "processNumber": "SRE/2866/2026",
-        "leader": "BTG PACTUAL INVESTMENT BANKING LTDA.",
-        "volume": 10000000000,
-        "date": "2026-11-10",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "publications": []
-      },
-      {
-        "id": "9ec297adda443104",
-        "market": "FIAGRO",
-        "name": "FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS OPEA AGRO INSUMOS RESPONSABILIDADE LIMI",
-        "cnpj": "47.936.340/0001-92",
-        "registration": "28676",
-        "processNumber": "SRE/3670/2026",
-        "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "volume": 1360000000,
-        "date": "2026-11-12",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "publications": []
-      },
-      {
-        "id": "1d27b417b60f24d7",
-        "market": "FIAGRO",
-        "name": "MKL - USIMATERRAS FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO - RESP LIMITADA",
-        "cnpj": "69.433.932/0001-24",
-        "registration": "28538",
-        "processNumber": "SRE/3541/2026",
-        "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "volume": 600000000,
-        "date": "2026-11-09",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "publications": []
-      },
-      {
-        "id": "bbcfb0cc4fe16a05",
-        "market": "FIDC",
-        "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS BULLLA CARTÕES RESPONSABILIDADE LIMITADA",
-        "cnpj": "46.655.552/0001-39",
-        "registration": "28642",
-        "processNumber": "SRE/3634/2026",
-        "leader": "OLIVEIRA TRUST DTVM S.A.",
-        "volume": 300000000,
-        "date": "2026-11-09",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "publications": []
-      },
-      {
-        "id": "3cc0276667ddf5ac",
-        "market": "FIDC",
-        "name": "MCP FRONTIER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE RESPONSABILIDADE LIMITADA",
-        "cnpj": "69.554.272/0001-30",
-        "registration": "28563",
-        "processNumber": "SRE/3629/2026",
-        "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-        "volume": 200000000,
-        "date": "2026-11-09",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "publications": []
-      },
-      {
-        "id": "769eeafc22bde026",
-        "market": "FII",
-        "name": "RJDI GROWTH FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA",
-        "cnpj": "69.434.567/0001-72",
-        "registration": "28648",
-        "processNumber": "SRE/3638/2026",
-        "leader": "XP INVESTIMENTOS CCTVM S.A.",
-        "volume": 143500000,
-        "date": "2026-11-10",
-        "rite": "Automático",
-        "audience": "Qualificado",
-        "status": "Registro Concedido",
-        "publications": []
-      },
-      {
-        "id": "c4d61ef7cb340738",
-        "market": "FIAGRO",
-        "name": "RUIZ FIAGRO - RESPONSABILIDADE LIMITADA",
-        "cnpj": "69.464.003/0001-82",
-        "registration": "28682",
-        "processNumber": "SRE/3668/2026",
-        "leader": "BARU DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-        "volume": 115000000,
-        "date": "2026-11-12",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "publications": []
-      },
-      {
-        "id": "8926dc0089287b6b",
-        "market": "FIDC",
-        "name": "ANTECIPA SAÚDE FIDC DE CRÉDITO CORPORATIVO RESPONSABILIDADE LIMITADA",
-        "cnpj": "67.013.556/0001-93",
-        "registration": "28677",
-        "processNumber": "SRE/3669/2026",
-        "leader": "INVESTCOOP ASSET MANAGEMENT LTDA.",
-        "volume": 100315000,
-        "date": "2026-11-12",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "publications": []
-      }
-    ],
-    "byAudience": [
-      {
-        "name": "Profissional",
-        "count": 27
-      },
-      {
-        "name": "Qualificado",
-        "count": 3
-      }
-    ],
-    "byRite": [
-      {
-        "name": "Automático",
-        "count": 30
-      }
-    ],
-    "byStatus": [
-      {
-        "name": "Registro Concedido",
-        "count": 28
-      },
-      {
-        "name": "Oferta Encerrada",
-        "count": 2
-      }
-    ],
-    "byMarket": [
-      {
-        "name": "FIDC",
-        "count": 19
-      },
-      {
-        "name": "FII",
-        "count": 7
-      },
-      {
-        "name": "FIAGRO",
-        "count": 4
-      }
-    ],
-    "professionalShare": 0.9,
-    "top3Concentration": 0.4,
-    "busiestDays": [
-      {
-        "date": "2026-11-09",
-        "count": 8
-      },
-      {
-        "date": "2026-11-10",
-        "count": 8
-      },
-      {
-        "date": "2026-11-12",
-        "count": 5
-      }
-    ],
-    "themeSignals": [
-      {
-        "name": "Agronegócio",
-        "count": 4
-      },
-      {
-        "name": "Consignado",
-        "count": 1
-      },
-      {
-        "name": "Escritórios",
-        "count": 1
-      }
-    ]
-  },
   "changes": {
-    "offersPct": -60,
-    "volumePct": -93.7094835708241
+    "offersPct": -50,
+    "volumePct": 36.98075196942301
   },
   "benchmarks": {
     "prior4Average": {
-      "offers": 40.75,
-      "volume": 7893435509.3825,
-      "leaders": 20.5,
-      "professionalShare": 0.9017616137364036,
-      "top3Concentration": 0.3984102732001892
+      "offers": 31,
+      "volume": 6274397322.775001,
+      "leaders": 16.5,
+      "professionalShare": 0.885830241187384,
+      "top3Concentration": 0.4253710575139147
     },
     "currentVsPrior4Average": {
-      "offersPct": -70.5521472392638,
-      "volumePct": -88.99420723590657
+      "offersPct": -80.64516129032258,
+      "volumePct": -81.03403585184984
     }
   },
   "history": {
     "weeks": [
-      {
-        "period": {
-          "start": "2026-09-28",
-          "end": "2026-10-04"
-        },
-        "offers": 40,
-        "volume": 5745307090.54,
-        "leaders": 17
-      },
       {
         "period": {
           "start": "2026-10-05",
@@ -611,33 +517,42 @@
         "offers": 12,
         "volume": 868735154.13,
         "leaders": 9
+      },
+      {
+        "period": {
+          "start": "2026-11-23",
+          "end": "2026-11-29"
+        },
+        "offers": 6,
+        "volume": 1189999946.75,
+        "leaders": 4
       }
     ]
   },
   "observations": [
-    "Atividade semanal de 12 ofertas ALL, 60,0% abaixo da semana anterior.",
-    "Volume informado de R$ 868.735.154 em 11 ofertas com valor positivo; ticket médio de R$ 78.975.923.",
-    "Contra a média das quatro semanas anteriores, o volume ficou 89,0% abaixo e a quantidade de ofertas 70,6% abaixo.",
-    "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. liderou por quantidade de registros (2); os três coordenadores mais presentes concentraram 50,0% das ofertas da semana.",
-    "91,7% das ofertas da semana foram destinadas a investidores profissionais, conforme o campo oficial de público-alvo.",
-    "Sinais de tema pela denominação dos veículos: Consignado (3), Agronegócio (2). Esta leitura é indicativa e não substitui a estratégia descrita nos documentos da oferta."
+    "Atividade semanal de 6 ofertas ALL, 50,0% abaixo da semana anterior.",
+    "Volume informado de R$ 1.189.999.947 em 5 ofertas com valor positivo; ticket médio de R$ 237.999.989.",
+    "Contra a média das quatro semanas anteriores, o volume ficou 81,0% abaixo e a quantidade de ofertas 80,6% abaixo.",
+    "ITAU BBA ASSESSORIA FINANCEIRA S.A liderou por quantidade de registros (3); os três coordenadores mais presentes concentraram 83,3% das ofertas da semana.",
+    "83,3% das ofertas da semana foram destinadas a investidores profissionais, conforme o campo oficial de público-alvo.",
+    "Sinais de tema pela denominação dos veículos: Agronegócio (1), Consignado (1). Esta leitura é indicativa e não substitui a estratégia descrita nos documentos da oferta."
   ],
   "methodology": "Semana fechada de segunda a domingo. São consideradas as datas oficiais usadas pelo Radar: registro e, quando ausente, requerimento/protocolo. Volumes semanais somam somente valores positivos informados na base CVM. O benchmark de 4 semanas usa as quatro semanas completas anteriores à semana analisada. Sinais de tema, quando exibidos, usam apenas termos da denominação e são marcados como indicativos.",
   "sources": {
     "cvm": {
       "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
       "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-      "updatedAt": "2026-11-27T08:00:39.901478"
+      "updatedAt": "2026-11-30T08:01:17.670864"
     },
     "bcb": {
       "name": "Banco Central do Brasil — SGS",
       "url": "https://www.bcb.gov.br/estatisticas/indecoreestruturacao",
-      "updatedAt": "2026-11-27T19:58:00.157Z"
+      "updatedAt": "2026-12-01T00:05:12.593Z"
     },
     "anbima": {
       "name": "ANBIMA — Quadro de Indicadores",
       "url": "https://www.anbima.com.br/informacoes/indicadores/",
-      "updatedAt": "27/11/2026 09:31"
+      "updatedAt": "30/11/2026 18:16"
     }
   },
   "macro": {
@@ -646,23 +561,15 @@
       "label": "Taxa Selic anualizada",
       "unit": "%",
       "latest": {
-        "date": "2026-11-26",
+        "date": "2026-11-30",
         "value": 13.65
       },
       "previous": {
-        "date": "2026-11-25",
+        "date": "2026-11-27",
         "value": 13.65
       },
       "change": 0,
       "history": [
-        {
-          "date": "2026-10-28",
-          "value": 13.65
-        },
-        {
-          "date": "2026-10-29",
-          "value": 13.65
-        },
         {
           "date": "2026-10-30",
           "value": 13.65
@@ -733,6 +640,14 @@
         },
         {
           "date": "2026-11-26",
+          "value": 13.65
+        },
+        {
+          "date": "2026-11-27",
+          "value": 13.65
+        },
+        {
+          "date": "2026-11-30",
           "value": 13.65
         }
       ]
@@ -1028,26 +943,26 @@
   },
   "anbima": {
     "selicEstimate": {
-      "date": "27/11/2026",
+      "date": "30/11/2026",
       "value": 13.65,
       "label": "Estimativa Selic",
       "unit": "% a.a."
     },
     "selicBc": {
-      "date": "26/11/2026",
+      "date": "30/11/2026",
       "value": 13.65,
       "label": "Selic BCB",
       "unit": "% a.a."
     },
     "diB3": {
-      "date": "26/11/2026",
+      "date": "30/11/2026",
       "value": 13.65,
       "label": "DI-B3",
       "unit": "% a.a."
     },
     "dollarSell": {
-      "date": "26/11/2026",
-      "value": 5.7446,
+      "date": "30/11/2026",
+      "value": 5.5501,
       "label": "Dólar comercial venda",
       "unit": "R$/US$"
     },
@@ -1059,7 +974,7 @@
     },
     "igpmProjection": {
       "date": null,
-      "value": 0.97,
+      "value": 0.53,
       "label": "IGP-M projetado",
       "unit": "%"
     }
@@ -1089,10 +1004,10 @@
     }
   ],
   "intelligence": {
-    "month": "2026-10",
+    "month": "2026-11",
     "brief": {
-      "headline": "Oferta primária forte encontra funding ainda seletivo.",
-      "summary": "O Radar lê a competência 2026-10 combinando atividade primária, amplitude de participantes, concentração e funding. A direção é inferida por sinais convergentes; nenhum índice isolado é tratado como previsão.",
+      "headline": "FIAGRO lidera a pressão relativa de oferta; funding define a capacidade de absorção.",
+      "summary": "O Radar lê a competência 2026-11 combinando atividade primária, amplitude de participantes, concentração e funding. A direção é inferida por sinais convergentes; nenhum índice isolado é tratado como previsão.",
       "watch": [
         "Se o IROP sobe junto com IRBD, a expansão é mais disseminada; se sobe com concentração alta, a leitura é mais dependente de poucos participantes.",
         "IRFC abaixo de 50 indica que o ambiente de funding ainda exige seletividade na interpretação de um pipeline forte.",
@@ -1102,12 +1017,12 @@
     "theses": [
       {
         "id": "capital-competition",
-        "title": "Mais ofertas competindo por capital seletivo",
-        "statement": "O pipeline primário está relativamente forte, mas o ambiente de funding não acompanha na mesma intensidade. A leitura Radar é de maior competição por atenção e capital, não de excesso comprovado de recursos.",
+        "title": "Oferta e funding precisam ser lidos juntos",
+        "statement": "A força do mercado primário não deve ser interpretada isoladamente. O Radar cruza pipeline, breadth, concentração e funding antes de inferir pressão competitiva.",
         "evidence": [
           {
             "label": "IROP agregado",
-            "value": 83.5763888888889,
+            "value": 55.3125,
             "source": "Metodologia Radar / CVM"
           },
           {
@@ -1117,12 +1032,12 @@
           },
           {
             "label": "IRBD",
-            "value": 89.58333333333333,
+            "value": 54.86111111111111,
             "source": "Metodologia Radar / CVM"
           },
           {
             "label": "IRCC",
-            "value": 12.28124383847117,
+            "value": 27.619564666114286,
             "source": "Metodologia Radar / CVM"
           }
         ],
@@ -1148,21 +1063,21 @@
       {
         "id": "leading-vertical",
         "title": "FIAGRO lidera a pressão relativa de oferta",
-        "statement": "Na competência 2026-10, FIAGRO apresenta o maior IROP entre as três verticais. Isso mede intensidade relativa do pipeline na própria história do segmento; não significa maior retorno, melhor qualidade ou captação garantida.",
+        "statement": "Na competência 2026-11, FIAGRO apresenta o maior IROP entre as três verticais. Isso mede intensidade relativa do pipeline na própria história do segmento; não significa maior retorno, melhor qualidade ou captação garantida.",
         "evidence": [
           {
             "label": "IROP FIAGRO",
-            "value": 91.45833333333334,
+            "value": 72.08333333333333,
             "source": "Metodologia Radar / CVM"
           },
           {
             "label": "IRBD FIAGRO",
-            "value": 91.66666666666667,
+            "value": 62.5,
             "source": "Metodologia Radar / CVM"
           },
           {
             "label": "IRPM FIAGRO",
-            "value": 73.2811274509804,
+            "value": 59.718627450980385,
             "source": "Metodologia Radar / CVM + BCB"
           },
           {
@@ -1197,7 +1112,7 @@
         "evidence": [
           {
             "label": "IROP FII",
-            "value": 70.10416666666667,
+            "value": 47.5,
             "source": "Metodologia Radar / CVM"
           },
           {
@@ -1207,12 +1122,12 @@
           },
           {
             "label": "IRCC FII",
-            "value": 5.517819111845403,
+            "value": 29.015206861493205,
             "source": "Metodologia Radar / CVM"
           },
           {
             "label": "Cenário base anual",
-            "value": 66280611485.41,
+            "value": 63612197836.93,
             "source": "Cenário Radar"
           }
         ],
@@ -1240,19 +1155,19 @@
     "directions": [
       {
         "market": "FIDC",
-        "headline": "Pipeline forte, capital ainda seletivo",
-        "statement": "A atividade de ofertas está elevada em relação à própria história recente, enquanto as condições de funding permanecem menos favoráveis. Isso tende a aumentar a importância de estrutura, documentação, diferenciação e janela de distribuição.",
+        "headline": "Mercado em leitura intermediária",
+        "statement": "Oferta primária e funding precisam ser lidos em conjunto antes de inferir expansão ou retração.",
         "scores": {
-          "IROP": 89.16666666666669,
-          "IRBD": 95.83333333333334,
-          "IRCC": 4.985048223385263,
+          "IROP": 46.354166666666664,
+          "IRBD": 47.916666666666664,
+          "IRCC": 10.216909655895623,
           "IRFC": 30.86764705882353,
-          "IRPM": 71.67696078431374
+          "IRPM": 41.70821078431372
         },
         "bands": {
-          "offer": "alto",
+          "offer": "intermediário",
           "funding": "baixo",
-          "pulse": "alto",
+          "pulse": "intermediário",
           "concentration": "baixo"
         }
       },
@@ -1261,32 +1176,32 @@
         "headline": "Pipeline forte, capital ainda seletivo",
         "statement": "A atividade de ofertas está elevada em relação à própria história recente, enquanto as condições de funding permanecem menos favoráveis. Isso tende a aumentar a importância de estrutura, documentação, diferenciação e janela de distribuição.",
         "scores": {
-          "IROP": 91.45833333333334,
-          "IRBD": 91.66666666666667,
-          "IRCC": 26.34086418018284,
+          "IROP": 72.08333333333333,
+          "IRBD": 62.5,
+          "IRCC": 43.62657748095404,
           "IRFC": 30.86764705882353,
-          "IRPM": 73.2811274509804
+          "IRPM": 59.718627450980385
         },
         "bands": {
           "offer": "alto",
           "funding": "baixo",
-          "pulse": "alto",
-          "concentration": "baixo"
+          "pulse": "intermediário",
+          "concentration": "intermediário"
         }
       },
       {
         "market": "FII",
-        "headline": "Pipeline forte, capital ainda seletivo",
-        "statement": "A atividade de ofertas está elevada em relação à própria história recente, enquanto as condições de funding permanecem menos favoráveis. Isso tende a aumentar a importância de estrutura, documentação, diferenciação e janela de distribuição.",
+        "headline": "Mercado em leitura intermediária",
+        "statement": "Oferta primária e funding precisam ser lidos em conjunto antes de inferir expansão ou retração.",
         "scores": {
-          "IROP": 70.10416666666667,
-          "IRBD": 81.25,
-          "IRCC": 5.517819111845403,
+          "IROP": 47.5,
+          "IRBD": 54.16666666666667,
+          "IRCC": 29.015206861493205,
           "IRFC": 30.86764705882353,
-          "IRPM": 58.33321078431372
+          "IRPM": 42.51029411764706
         },
         "bands": {
-          "offer": "alto",
+          "offer": "intermediário",
           "funding": "baixo",
           "pulse": "intermediário",
           "concentration": "baixo"
