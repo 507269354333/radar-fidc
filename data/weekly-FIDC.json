@@ -1,7 +1,28 @@
 {
-  "generatedAt": "2026-12-04T19:43:43.873Z",
+  "generatedAt": "2026-12-08T00:31:59.790Z",
   "market": "FIDC",
   "current": {
+    "period": {
+      "start": "2026-11-30",
+      "end": "2026-12-06"
+    },
+    "offers": 0,
+    "offersWithVolume": 0,
+    "volume": 0,
+    "averageTicket": null,
+    "leaders": 0,
+    "topLeaders": [],
+    "topOffers": [],
+    "byAudience": [],
+    "byRite": [],
+    "byStatus": [],
+    "byMarket": [],
+    "professionalShare": null,
+    "top3Concentration": null,
+    "busiestDays": [],
+    "themeSignals": []
+  },
+  "prior": {
     "period": {
       "start": "2026-11-23",
       "end": "2026-11-29"
@@ -154,225 +175,25 @@
       }
     ]
   },
-  "prior": {
-    "period": {
-      "start": "2026-11-16",
-      "end": "2026-11-22"
-    },
-    "offers": 7,
-    "offersWithVolume": 6,
-    "volume": 608750000,
-    "averageTicket": 101458333.33333333,
-    "leaders": 6,
-    "topLeaders": [
-      {
-        "name": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-        "cnpj": "62.285.390/0001-40",
-        "count": 2,
-        "volume": 269750000
-      },
-      {
-        "name": "BANCO DAYCOVAL S.A.",
-        "cnpj": "62.232.889/0001-90",
-        "count": 1,
-        "volume": 230000000
-      },
-      {
-        "name": "HEMERA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
-        "cnpj": "39.669.186/0001-01",
-        "count": 1,
-        "volume": 40000000
-      },
-      {
-        "name": "TRINUS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-        "cnpj": "02.276.653/0001-23",
-        "count": 1,
-        "volume": 35000000
-      },
-      {
-        "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "cnpj": "04.845.753/0001-59",
-        "count": 1,
-        "volume": 34000000
-      },
-      {
-        "name": "BANCO SANTANDER (BRASIL) S.A.",
-        "cnpj": "90.400.888/0001-42",
-        "count": 1,
-        "volume": 0
-      }
-    ],
-    "topOffers": [
-      {
-        "id": "5a109f7566828ea7",
-        "market": "FIDC",
-        "name": "QUALI INSS RECEIVABLES I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
-        "cnpj": "70.112.307/0001-60",
-        "registration": "28690",
-        "processNumber": "SRE/3692/2026",
-        "leader": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-        "volume": 243750000,
-        "date": "2026-11-16",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "publications": []
-      },
-      {
-        "id": "a869e79d0255e79a",
-        "market": "FIDC",
-        "name": "CONSIGNADOS IX FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
-        "cnpj": "59.086.325/0001-81",
-        "registration": "28693",
-        "processNumber": "SRE/3706/2026",
-        "leader": "BANCO DAYCOVAL S.A.",
-        "volume": 230000000,
-        "date": "2026-11-17",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "publications": []
-      },
-      {
-        "id": "dc1558bdabf73581",
-        "market": "FIDC",
-        "name": "LEPTA SPECIAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-        "cnpj": "55.586.406/0001-90",
-        "registration": "28703",
-        "processNumber": "SRE/3691/2026",
-        "leader": "HEMERA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
-        "volume": 40000000,
-        "date": "2026-11-16",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "publications": []
-      },
-      {
-        "id": "645cd4d9ac9d512d",
-        "market": "FIDC",
-        "name": "TD I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE RESPONSABILIDADE LIMITADA",
-        "cnpj": "63.679.664/0001-49",
-        "registration": "28667",
-        "processNumber": "SRE/3712/2026",
-        "leader": "TRINUS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-        "volume": 35000000,
-        "date": "2026-11-18",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "publications": []
-      },
-      {
-        "id": "e7c727a7f6272a94",
-        "market": "FIDC",
-        "name": "SERUM FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RECEBIVEIS COMERCIAIS RESPONSABILIDADE LIMITADA",
-        "cnpj": "68.931.082/0001-21",
-        "registration": "28600",
-        "processNumber": "SRE/3596/2026",
-        "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "volume": 34000000,
-        "date": "2026-11-16",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "publications": []
-      },
-      {
-        "id": "1c6c31066abef24e",
-        "market": "FIDC",
-        "name": "ESTÍMULO BRASIL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS IS DE RESPONSABILIDADE LIMITADA",
-        "cnpj": "42.336.359/0001-84",
-        "registration": "28704",
-        "processNumber": "SRE/3693/2026",
-        "leader": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-        "volume": 26000000,
-        "date": "2026-11-16",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "publications": []
-      }
-    ],
-    "byAudience": [
-      {
-        "name": "Profissional",
-        "count": 7
-      }
-    ],
-    "byRite": [
-      {
-        "name": "Automático",
-        "count": 7
-      }
-    ],
-    "byStatus": [
-      {
-        "name": "Registro Concedido",
-        "count": 6
-      },
-      {
-        "name": "Aguardando Bookbuilding",
-        "count": 1
-      }
-    ],
-    "byMarket": [
-      {
-        "name": "FIDC",
-        "count": 7
-      }
-    ],
-    "professionalShare": 1,
-    "top3Concentration": 0.5714285714285714,
-    "busiestDays": [
-      {
-        "date": "2026-11-16",
-        "count": 4
-      },
-      {
-        "date": "2026-11-17",
-        "count": 2
-      },
-      {
-        "date": "2026-11-18",
-        "count": 1
-      }
-    ],
-    "themeSignals": [
-      {
-        "name": "Consignado",
-        "count": 3
-      }
-    ]
-  },
   "changes": {
-    "offersPct": -28.57142857142857,
-    "volumePct": 54.41477564681725
+    "offersPct": -100,
+    "volumePct": -100
   },
   "benchmarks": {
     "prior4Average": {
-      "offers": 20.25,
-      "volume": 2008921525.405,
-      "leaders": 12.5,
-      "professionalShare": 0.9455508139718666,
-      "top3Concentration": 0.4741160333265596
+      "offers": 12.25,
+      "volume": 881057160.0550001,
+      "leaders": 8.25,
+      "professionalShare": 0.90906432748538,
+      "top3Concentration": 0.5862781954887217
     },
     "currentVsPrior4Average": {
-      "offersPct": -75.30864197530865,
-      "volumePct": -53.2087274260006
+      "offersPct": -100,
+      "volumePct": -100
     }
   },
   "history": {
     "weeks": [
-      {
-        "period": {
-          "start": "2026-10-05",
-          "end": "2026-10-11"
-        },
-        "offers": 47,
-        "volume": 3467950000.21,
-        "leaders": 21
-      },
       {
         "period": {
           "start": "2026-10-12",
@@ -435,33 +256,37 @@
         "offers": 5,
         "volume": 939999946.75,
         "leaders": 4
+      },
+      {
+        "period": {
+          "start": "2026-11-30",
+          "end": "2026-12-06"
+        },
+        "offers": 0,
+        "volume": 0,
+        "leaders": 0
       }
     ]
   },
   "observations": [
-    "Atividade semanal de 5 ofertas FIDC, 28,6% abaixo da semana anterior.",
-    "Volume informado de R$ 939.999.947 em 4 ofertas com valor positivo; ticket médio de R$ 234.999.987.",
-    "Contra a média das quatro semanas anteriores, o volume ficou 53,2% abaixo e a quantidade de ofertas 75,3% abaixo.",
-    "ITAU BBA ASSESSORIA FINANCEIRA S.A liderou por quantidade de registros (2); os três coordenadores mais presentes concentraram 80,0% das ofertas da semana.",
-    "80,0% das ofertas da semana foram destinadas a investidores profissionais, conforme o campo oficial de público-alvo.",
-    "Sinais de tema pela denominação dos veículos: Consignado (1). Esta leitura é indicativa e não substitui a estratégia descrita nos documentos da oferta."
+    "Nenhuma oferta FIDC com data de registro/requerimento foi identificada no período semanal selecionado."
   ],
   "methodology": "Semana fechada de segunda a domingo. São consideradas as datas oficiais usadas pelo Radar: registro e, quando ausente, requerimento/protocolo. Volumes semanais somam somente valores positivos informados na base CVM. O benchmark de 4 semanas usa as quatro semanas completas anteriores à semana analisada. Sinais de tema, quando exibidos, usam apenas termos da denominação e são marcados como indicativos.",
   "sources": {
     "cvm": {
       "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
       "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-      "updatedAt": "2026-12-04T08:00:39.730979"
+      "updatedAt": "2026-12-07T08:01:20.794690"
     },
     "bcb": {
       "name": "Banco Central do Brasil — SGS",
       "url": "https://www.bcb.gov.br/estatisticas/indecoreestruturacao",
-      "updatedAt": "2026-12-04T19:43:43.835Z"
+      "updatedAt": "2026-12-08T00:31:59.685Z"
     },
     "anbima": {
       "name": "ANBIMA — Quadro de Indicadores",
       "url": "https://www.anbima.com.br/informacoes/indicadores/",
-      "updatedAt": "04/12/2026 09:40"
+      "updatedAt": "07/12/2026 17:11"
     }
   },
   "macro": {
@@ -470,23 +295,15 @@
       "label": "Taxa Selic anualizada",
       "unit": "%",
       "latest": {
-        "date": "2026-12-03",
+        "date": "2026-12-07",
         "value": 13.65
       },
       "previous": {
-        "date": "2026-12-02",
+        "date": "2026-12-04",
         "value": 13.65
       },
       "change": 0,
       "history": [
-        {
-          "date": "2026-11-05",
-          "value": 13.65
-        },
-        {
-          "date": "2026-11-06",
-          "value": 13.65
-        },
         {
           "date": "2026-11-09",
           "value": 13.65
@@ -557,6 +374,14 @@
         },
         {
           "date": "2026-12-03",
+          "value": 13.65
+        },
+        {
+          "date": "2026-12-04",
+          "value": 13.65
+        },
+        {
+          "date": "2026-12-07",
           "value": 13.65
         }
       ]
@@ -852,26 +677,26 @@
   },
   "anbima": {
     "selicEstimate": {
-      "date": "04/12/2026",
+      "date": "07/12/2026",
       "value": 13.65,
       "label": "Estimativa Selic",
       "unit": "% a.a."
     },
     "selicBc": {
-      "date": "03/12/2026",
+      "date": "07/12/2026",
       "value": 13.65,
       "label": "Selic BCB",
       "unit": "% a.a."
     },
     "diB3": {
-      "date": "03/12/2026",
+      "date": "07/12/2026",
       "value": 13.65,
       "label": "DI-B3",
       "unit": "% a.a."
     },
     "dollarSell": {
-      "date": "03/12/2026",
-      "value": 5.6065,
+      "date": "07/12/2026",
+      "value": 5.6706,
       "label": "Dólar comercial venda",
       "unit": "R$/US$"
     },
