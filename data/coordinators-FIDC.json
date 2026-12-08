@@ -1,10 +1,10 @@
 {
   "market": "FIDC",
-  "generatedAt": "2026-12-08T00:31:59.819Z",
+  "generatedAt": "2026-12-08T22:25:15.740Z",
   "source": {
     "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "updatedAt": "2026-12-07T08:01:20.794690"
+    "updatedAt": "2026-12-08T08:00:49.433660"
   },
   "coordinators": [
     {
@@ -267,7 +267,7 @@
           "date": "2026-10-29",
           "rite": "Automático",
           "audience": "Profissional",
-          "status": "Registro Concedido",
+          "status": "Oferta Encerrada",
           "publications": []
         },
         {
@@ -1818,10 +1818,10 @@
       "name": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
       "cnpj": "22.610.500/0001-88",
       "stats12m": {
-        "offers": 59,
-        "volume": 2910359873.81,
-        "offersWithVolume": 59,
-        "averageTicket": 49328133.454406776
+        "offers": 58,
+        "volume": 2830359873.81,
+        "offersWithVolume": 58,
+        "averageTicket": 48799308.16913793
       },
       "byMonth": [
         {
@@ -1906,8 +1906,8 @@
         },
         {
           "month": "2026-10",
-          "count": 13,
-          "volume": 522028962.53
+          "count": 12,
+          "volume": 442028962.53
         },
         {
           "month": "2026-11",
@@ -2039,22 +2039,6 @@
           "leaderCnpj": "22.610.500/0001-88",
           "volume": 80000000.08,
           "date": "2026-10-14",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "5dbe1a50f04a620e",
-          "market": "FIDC",
-          "name": "GLOBAL WELLNESS FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "67.623.999/0001-04",
-          "registration": "28318",
-          "processNumber": "SRE/3338/2026",
-          "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "22.610.500/0001-88",
-          "volume": 80000000,
-          "date": "2026-10-13",
           "rite": "Automático",
           "audience": "Profissional",
           "status": "Registro Concedido",
@@ -2395,13 +2379,29 @@
           "audience": "Profissional",
           "status": "Registro Concedido",
           "publications": []
+        },
+        {
+          "id": "9138b3b5a0d07b14",
+          "market": "FIDC",
+          "name": "MAIS TRABALHADOR FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "66.571.531/0001-42",
+          "registration": "26520",
+          "processNumber": "SRE/1705/2026",
+          "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "22.610.500/0001-88",
+          "volume": 75000000,
+          "date": "2026-05-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
         }
       ],
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 165,
-          "volume": 11298333073.809996
+          "count": 164,
+          "volume": 11218333073.809996
         },
         {
           "market": "FIAGRO",
@@ -9118,7 +9118,7 @@
           "date": "2026-10-28",
           "rite": "Automático",
           "audience": "Profissional",
-          "status": "Registro Concedido",
+          "status": "Oferta Encerrada",
           "publications": []
         },
         {

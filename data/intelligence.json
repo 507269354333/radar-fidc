@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "generatedAt": "2026-12-08T00:31:59.781Z",
+  "generatedAt": "2026-12-08T22:25:15.685Z",
   "brief": {
     "headline": "FIAGRO lidera a pressão relativa de oferta; funding define a capacidade de absorção.",
     "summary": "O Radar lê a competência 2026-11 combinando atividade primária, amplitude de participantes, concentração e funding. A direção é inferida por sinais convergentes; nenhum índice isolado é tratado como previsão.",
@@ -215,18 +215,18 @@
       "scenarios": [
         {
           "label": "Conservador",
-          "volume": 60036638533.30749,
-          "offers": 729
+          "volume": 59956638533.30749,
+          "offers": 728
         },
         {
           "label": "Base",
-          "volume": 61708423667.75998,
-          "offers": 758
+          "volume": 61628423667.75998,
+          "offers": 757
         },
         {
           "label": "Expansão",
-          "volume": 65863962201.937485,
-          "offers": 807
+          "volume": 65763962201.937485,
+          "offers": 806
         }
       ],
       "method": "Cenários usam volume analítico ajustado: realizado no ano sem outliers estatísticos + p25/mediana/p75 dos 12 meses encerrados no mês de referência para os meses restantes. Não são previsão de captação efetiva."
@@ -617,14 +617,14 @@
         "label": "Estimativa Selic",
         "value": 13.65,
         "unit": "% a.a.",
-        "date": "07/12/2026",
+        "date": "08/12/2026",
         "source": "ANBIMA"
       },
       {
         "label": "DI-B3",
         "value": 13.65,
         "unit": "% a.a.",
-        "date": "07/12/2026",
+        "date": "08/12/2026",
         "source": "ANBIMA"
       },
       {
@@ -636,9 +636,9 @@
       },
       {
         "label": "Dólar venda",
-        "value": 5.6706,
+        "value": 5.7726,
         "unit": "R$/US$",
-        "date": "07/12/2026",
+        "date": "08/12/2026",
         "source": "ANBIMA"
       }
     ],
@@ -647,7 +647,7 @@
         "label": "Selic",
         "value": 13.65,
         "unit": "%",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "source": "BCB / SGS"
       },
       {
@@ -868,30 +868,30 @@
         "projection": {
           "year": 2026,
           "actualThrough": "2026-11",
-          "officialActualVolume": 75173147962.46002,
-          "adjustedActualVolume": 57373147962.459984,
-          "actualOffers": 699,
+          "officialActualVolume": 75093147962.46002,
+          "adjustedActualVolume": 57293147962.459984,
+          "actualOffers": 698,
           "remainingMonths": 1,
           "scenarios": [
             {
               "label": "Conservador",
-              "volume": 60036638533.30749,
-              "offers": 729,
+              "volume": 59956638533.30749,
+              "offers": 728,
               "monthlyVolumeAssumption": 2663490570.8475003,
               "monthlyOfferAssumption": 29.75
             },
             {
               "label": "Base",
-              "volume": 61708423667.75998,
-              "offers": 758,
+              "volume": 61628423667.75998,
+              "offers": 757,
               "monthlyVolumeAssumption": 4335275705.299999,
               "monthlyOfferAssumption": 59
             },
             {
               "label": "Expansão",
-              "volume": 65863962201.937485,
-              "offers": 807,
-              "monthlyVolumeAssumption": 8490814239.477501,
+              "volume": 65763962201.937485,
+              "offers": 806,
+              "monthlyVolumeAssumption": 8470814239.477501,
               "monthlyOfferAssumption": 107.5
             }
           ],
@@ -1550,30 +1550,30 @@
         "projection": {
           "year": 2026,
           "actualThrough": "2026-11",
-          "officialActualVolume": 182065397861.72003,
-          "adjustedActualVolume": 134265397861.71999,
-          "actualOffers": 971,
+          "officialActualVolume": 181985397861.72003,
+          "adjustedActualVolume": 134185397861.71999,
+          "actualOffers": 970,
           "remainingMonths": 1,
           "scenarios": [
             {
               "label": "Conservador",
-              "volume": 139946478222.02,
-              "offers": 1016,
+              "volume": 139866478222.02,
+              "offers": 1015,
               "monthlyVolumeAssumption": 5681080360.3,
               "monthlyOfferAssumption": 44.25
             },
             {
               "label": "Base",
-              "volume": 145009734792.50497,
-              "offers": 1058,
+              "volume": 144929734792.50497,
+              "offers": 1057,
               "monthlyVolumeAssumption": 10744336930.784998,
               "monthlyOfferAssumption": 86
             },
             {
               "label": "Expansão",
-              "volume": 153350052176.32748,
-              "offers": 1119,
-              "monthlyVolumeAssumption": 19084654314.6075,
+              "volume": 153250052176.32748,
+              "offers": 1118,
+              "monthlyVolumeAssumption": 19064654314.6075,
               "monthlyOfferAssumption": 147.75
             }
           ],
@@ -1706,23 +1706,23 @@
       "qualitative": "Sim, como camada posterior e separada. A interpretação Radar explica mecanismos, contexto regulatório, confirmação e invalidação; ela não altera retrospectivamente o score.",
       "caveat": "Os índices são proprietários, não oficiais e ainda constroem track record histórico. Não devem ser apresentados como modelos preditivos validados de longo prazo."
     },
-    "generatedAt": "2026-12-08T00:31:59.781Z"
+    "generatedAt": "2026-12-08T22:25:15.685Z"
   },
   "sources": {
     "cvm": {
       "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
       "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-      "updatedAt": "2026-12-07T08:01:20.794690"
+      "updatedAt": "2026-12-08T08:00:49.433660"
     },
     "bcb": {
       "name": "Banco Central do Brasil — SGS",
       "url": "https://www.bcb.gov.br/estatisticas/indecoreestruturacao",
-      "updatedAt": "2026-12-08T00:31:59.685Z"
+      "updatedAt": "2026-12-08T22:25:15.070Z"
     },
     "anbima": {
       "name": "ANBIMA — Quadro de Indicadores",
       "url": "https://www.anbima.com.br/informacoes/indicadores/",
-      "updatedAt": "07/12/2026 17:11"
+      "updatedAt": "08/12/2026 17:11"
     }
   },
   "methodology": "Inteligência Radar = dado oficial + índices proprietários + mecanismo econômico + critérios de confirmação/invalidação. A camada regulatória descreve primeiro o conteúdo observado na fonte oficial, separa a interpretação operacional do Radar e organiza aplicabilidade, gap, processo, evidência e monitoramento. Cenários não são promessa de resultado, previsão garantida nem recomendação de investimento."

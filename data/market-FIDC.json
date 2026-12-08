@@ -1,9 +1,9 @@
 {
   "source": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
   "sourceUrl": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-  "sourceUpdatedAt": "2026-12-07T08:01:20.794690",
+  "sourceUpdatedAt": "2026-12-08T08:00:49.433660",
   "market": "FIDC",
-  "count": 4672,
+  "count": 4671,
   "analytics": {
     "latestMonth": "2026-11",
     "offersInMonth": 49,
@@ -187,9 +187,9 @@
       },
       {
         "month": "2026-10",
-        "count": 165,
-        "volume": 15693055708.61,
-        "withVolume": 165
+        "count": 164,
+        "volume": 15613055708.61,
+        "withVolume": 164
       },
       {
         "month": "2026-11",
@@ -199,9 +199,9 @@
       }
     ],
     "trailing12": {
-      "offers": 861,
-      "volume": 91194010577.30005,
-      "offersWithVolume": 857,
+      "offers": 860,
+      "volume": 91114010577.30005,
+      "offersWithVolume": 856,
       "leaders": 62,
       "topLeaders": [
         {
@@ -225,8 +225,8 @@
         {
           "name": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
           "cnpj": "22.610.500/0001-88",
-          "count": 59,
-          "volume": 2910359873.81
+          "count": 58,
+          "volume": 2830359873.81
         },
         {
           "name": "BRL TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
@@ -702,5 +702,5 @@
     ]
   },
   "methodology": "Ofertas FIDC identificadas exclusivamente pelos campos oficiais de tipo de fundo/ativo/valor mobiliário da CVM. FIAGRO prevalece sobre classificações históricas FIAGRO-FIDC/FII. Linhas de classes ou séries são consolidadas pelo número oficial da oferta ou processo; volumes somam somente componentes distintos.",
-  "updatedAt": "2026-12-08T00:31:59.784Z"
+  "updatedAt": "2026-12-08T22:25:15.689Z"
 }
