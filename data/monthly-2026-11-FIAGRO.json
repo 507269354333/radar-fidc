@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "market": "FIAGRO",
-  "generatedAt": "2026-12-08T22:25:15.796Z",
+  "generatedAt": "2026-12-10T01:31:02.727Z",
   "title": "Carta Mensal Radar - 2026-11",
   "aggregate": {
     "current": {
@@ -1544,19 +1544,15 @@
       "label": "Taxa Selic anualizada",
       "unit": "%",
       "latest": {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "value": 13.65
       },
       "previous": {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "value": 13.65
       },
       "change": 0,
       "history": [
-        {
-          "date": "2026-11-10",
-          "value": 13.65
-        },
         {
           "date": "2026-11-11",
           "value": 13.65
@@ -1631,6 +1627,10 @@
         },
         {
           "date": "2026-12-08",
+          "value": 13.65
+        },
+        {
+          "date": "2026-12-09",
           "value": 13.65
         }
       ]
@@ -1926,26 +1926,26 @@
   },
   "anbima": {
     "selicEstimate": {
-      "date": "08/12/2026",
+      "date": "09/12/2026",
       "value": 13.65,
       "label": "Estimativa Selic",
       "unit": "% a.a."
     },
     "selicBc": {
-      "date": "08/12/2026",
+      "date": "09/12/2026",
       "value": 13.65,
       "label": "Selic BCB",
       "unit": "% a.a."
     },
     "diB3": {
-      "date": "08/12/2026",
+      "date": "09/12/2026",
       "value": 13.65,
       "label": "DI-B3",
       "unit": "% a.a."
     },
     "dollarSell": {
-      "date": "08/12/2026",
-      "value": 5.7726,
+      "date": "09/12/2026",
+      "value": 5.6853,
       "label": "Dólar comercial venda",
       "unit": "R$/US$"
     },
@@ -1991,7 +1991,7 @@
         "evidence": [
           {
             "label": "IROP agregado",
-            "value": 55.3125,
+            "value": 54.96527777777777,
             "source": "Metodologia Radar / CVM"
           },
           {
@@ -2001,12 +2001,12 @@
           },
           {
             "label": "IRBD",
-            "value": 54.86111111111111,
+            "value": 53.47222222222223,
             "source": "Metodologia Radar / CVM"
           },
           {
             "label": "IRCC",
-            "value": 27.619564666114286,
+            "value": 27.64308883262174,
             "source": "Metodologia Radar / CVM"
           }
         ],
@@ -2127,11 +2127,11 @@
         "headline": "Mercado em leitura intermediária",
         "statement": "Oferta primária e funding precisam ser lidos em conjunto antes de inferir expansão ou retração.",
         "scores": {
-          "IROP": 46.354166666666664,
-          "IRBD": 47.916666666666664,
-          "IRCC": 10.216909655895623,
+          "IROP": 45.3125,
+          "IRBD": 43.75,
+          "IRCC": 10.287482155417967,
           "IRFC": 30.86764705882353,
-          "IRPM": 41.70821078431372
+          "IRPM": 40.97904411764706
         },
         "bands": {
           "offer": "intermediário",
@@ -2181,25 +2181,25 @@
       {
         "market": "FIDC",
         "current": {
-          "IROP": 46.354166666666664,
-          "IRPM": 41.70821078431372,
+          "IROP": 45.3125,
+          "IRPM": 40.97904411764706,
           "IRFC": 30.86764705882353
         },
         "scenarios": [
           {
             "label": "Conservador",
             "volume": 59956638533.30749,
-            "offers": 728
+            "offers": 727
           },
           {
             "label": "Base",
             "volume": 61628423667.75998,
-            "offers": 757
+            "offers": 756
           },
           {
             "label": "Expansão",
             "volume": 65763962201.937485,
-            "offers": 806
+            "offers": 805
           }
         ],
         "method": "Cenários usam volume analítico ajustado: realizado no ano sem outliers estatísticos + p25/mediana/p75 dos 12 meses encerrados no mês de referência para os meses restantes. Não são previsão de captação efetiva."

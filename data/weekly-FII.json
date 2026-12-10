@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:25:15.701Z",
+  "generatedAt": "2026-12-10T01:31:02.624Z",
   "market": "FII",
   "current": {
     "period": {
@@ -144,17 +144,17 @@
     "cvm": {
       "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
       "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-      "updatedAt": "2026-12-08T08:00:49.433660"
+      "updatedAt": "2026-12-09T08:00:38.162349"
     },
     "bcb": {
       "name": "Banco Central do Brasil — SGS",
       "url": "https://www.bcb.gov.br/estatisticas/indecoreestruturacao",
-      "updatedAt": "2026-12-08T22:25:15.070Z"
+      "updatedAt": "2026-12-10T01:31:02.577Z"
     },
     "anbima": {
       "name": "ANBIMA — Quadro de Indicadores",
       "url": "https://www.anbima.com.br/informacoes/indicadores/",
-      "updatedAt": "08/12/2026 17:11"
+      "updatedAt": "09/12/2026 17:06"
     }
   },
   "macro": {
@@ -163,19 +163,15 @@
       "label": "Taxa Selic anualizada",
       "unit": "%",
       "latest": {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "value": 13.65
       },
       "previous": {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "value": 13.65
       },
       "change": 0,
       "history": [
-        {
-          "date": "2026-11-10",
-          "value": 13.65
-        },
         {
           "date": "2026-11-11",
           "value": 13.65
@@ -250,6 +246,10 @@
         },
         {
           "date": "2026-12-08",
+          "value": 13.65
+        },
+        {
+          "date": "2026-12-09",
           "value": 13.65
         }
       ]
@@ -545,26 +545,26 @@
   },
   "anbima": {
     "selicEstimate": {
-      "date": "08/12/2026",
+      "date": "09/12/2026",
       "value": 13.65,
       "label": "Estimativa Selic",
       "unit": "% a.a."
     },
     "selicBc": {
-      "date": "08/12/2026",
+      "date": "09/12/2026",
       "value": 13.65,
       "label": "Selic BCB",
       "unit": "% a.a."
     },
     "diB3": {
-      "date": "08/12/2026",
+      "date": "09/12/2026",
       "value": 13.65,
       "label": "DI-B3",
       "unit": "% a.a."
     },
     "dollarSell": {
-      "date": "08/12/2026",
-      "value": 5.7726,
+      "date": "09/12/2026",
+      "value": 5.6853,
       "label": "Dólar comercial venda",
       "unit": "R$/US$"
     },
@@ -585,10 +585,10 @@
   "marketComparison": [
     {
       "market": "FIDC",
-      "count": 4671,
-      "latestMonth": "2026-11",
-      "offersInMonth": 49,
-      "volumeInMonth": 3524228640.2200003
+      "count": 4672,
+      "latestMonth": "2026-12",
+      "offersInMonth": 2,
+      "volumeInMonth": 457000000.64
     },
     {
       "market": "FIAGRO",
@@ -624,7 +624,7 @@
         "evidence": [
           {
             "label": "IROP agregado",
-            "value": 55.3125,
+            "value": 54.96527777777777,
             "source": "Metodologia Radar / CVM"
           },
           {
@@ -634,12 +634,12 @@
           },
           {
             "label": "IRBD",
-            "value": 54.86111111111111,
+            "value": 53.47222222222223,
             "source": "Metodologia Radar / CVM"
           },
           {
             "label": "IRCC",
-            "value": 27.619564666114286,
+            "value": 27.64308883262174,
             "source": "Metodologia Radar / CVM"
           }
         ],
@@ -760,11 +760,11 @@
         "headline": "Mercado em leitura intermediária",
         "statement": "Oferta primária e funding precisam ser lidos em conjunto antes de inferir expansão ou retração.",
         "scores": {
-          "IROP": 46.354166666666664,
-          "IRBD": 47.916666666666664,
-          "IRCC": 10.216909655895623,
+          "IROP": 45.3125,
+          "IRBD": 43.75,
+          "IRCC": 10.287482155417967,
           "IRFC": 30.86764705882353,
-          "IRPM": 41.70821078431372
+          "IRPM": 40.97904411764706
         },
         "bands": {
           "offer": "intermediário",

@@ -13,11 +13,11 @@
       "offerPressure": {
         "code": "IROP",
         "name": "Índice Radar de Oferta Primária",
-        "score": 46.354166666666664,
+        "score": 45.3125,
         "components": {
           "volume": 45.83333333333333,
           "quantity": 45.83333333333333,
-          "breadth": 47.916666666666664
+          "breadth": 43.75
         },
         "interpretation": "intermediária",
         "education": {
@@ -38,15 +38,15 @@
             "Uma janela de 12 meses captura o ciclo recente, não um ciclo econômico completo.",
             "Não mede qualidade de crédito, retorno ou atratividade de uma oferta."
           ],
-          "score": 46.354166666666664,
+          "score": 45.3125,
           "band": "faixa intermediária",
-          "currentReading": "A intensidade das ofertas está intermediária frente à janela recente. Score 46/100, faixa intermediária."
+          "currentReading": "A intensidade das ofertas está intermediária frente à janela recente. Score 45/100, faixa intermediária."
         }
       },
       "breadth": {
         "code": "IRBD",
         "name": "Índice Radar de Breadth",
-        "score": 47.916666666666664,
+        "score": 43.75,
         "interpretation": "mediana",
         "education": {
           "code": "IRBD",
@@ -65,16 +65,16 @@
             "Não mede concentração de volume sozinho; isso é função do IRCC.",
             "Participante distinto não significa estratégia, qualidade ou porte distintos."
           ],
-          "score": 47.916666666666664,
+          "score": 43.75,
           "band": "faixa intermediária",
-          "currentReading": "A amplitude é mediana: a atividade não está nem particularmente disseminada nem estreita. Score 48/100, faixa intermediária."
+          "currentReading": "A amplitude é mediana: a atividade não está nem particularmente disseminada nem estreita. Score 44/100, faixa intermediária."
         }
       },
       "concentration": {
         "code": "IRCC",
         "name": "Índice Radar de Concentração",
-        "score": 10.216909655895623,
-        "countHHI": 5.390297902189877,
+        "score": 10.287482155417967,
+        "countHHI": 5.531442901234566,
         "volumeHHI": 15.043521409601368,
         "interpretation": "baixa",
         "education": {
@@ -94,7 +94,7 @@
             "Concentração não é sinônimo de problema concorrencial.",
             "O índice não mede participação econômica fora das ofertas capturadas pelo Radar."
           ],
-          "score": 10.216909655895623,
+          "score": 10.287482155417967,
           "band": "faixa baixa",
           "currentReading": "A concentração está baixa: a atividade observada está relativamente distribuída entre coordenadores. Score 10/100, faixa baixa."
         }
@@ -165,7 +165,7 @@
       "pulse": {
         "code": "IRPM",
         "name": "Índice Radar de Pulso de Mercado",
-        "score": 41.70821078431372,
+        "score": 40.97904411764706,
         "interpretation": "equilibrado",
         "education": {
           "code": "IRPM",
@@ -185,9 +185,9 @@
             "Não substitui análise de cada vertical ou operação.",
             "Ainda está construindo histórico de validação fora da amostra."
           ],
-          "score": 41.70821078431372,
+          "score": 40.97904411764706,
           "band": "faixa intermediária",
-          "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 42/100, faixa intermediária."
+          "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 41/100, faixa intermediária."
         }
       },
       "projection": {
@@ -195,27 +195,27 @@
         "actualThrough": "2026-11",
         "officialActualVolume": 75093147962.46002,
         "adjustedActualVolume": 57293147962.459984,
-        "actualOffers": 698,
+        "actualOffers": 697,
         "remainingMonths": 1,
         "scenarios": [
           {
             "label": "Conservador",
             "volume": 59956638533.30749,
-            "offers": 728,
+            "offers": 727,
             "monthlyVolumeAssumption": 2663490570.8475003,
             "monthlyOfferAssumption": 29.75
           },
           {
             "label": "Base",
             "volume": 61628423667.75998,
-            "offers": 757,
+            "offers": 756,
             "monthlyVolumeAssumption": 4335275705.299999,
-            "monthlyOfferAssumption": 59
+            "monthlyOfferAssumption": 58.5
           },
           {
             "label": "Expansão",
             "volume": 65763962201.937485,
-            "offers": 806,
+            "offers": 805,
             "monthlyVolumeAssumption": 8470814239.477501,
             "monthlyOfferAssumption": 107.5
           }
@@ -697,11 +697,11 @@
       "offerPressure": {
         "code": "IROP",
         "name": "Índice Radar de Oferta Primária - 3 mercados",
-        "score": 55.3125,
+        "score": 54.96527777777777,
         "components": {
           "volume": 54.166666666666664,
           "quantity": 56.94444444444445,
-          "breadth": 54.86111111111111
+          "breadth": 53.47222222222223
         },
         "interpretation": "intermediária",
         "education": {
@@ -722,7 +722,7 @@
             "Uma janela de 12 meses captura o ciclo recente, não um ciclo econômico completo.",
             "Não mede qualidade de crédito, retorno ou atratividade de uma oferta."
           ],
-          "score": 55.3125,
+          "score": 54.96527777777777,
           "band": "faixa intermediária",
           "currentReading": "A intensidade das ofertas está intermediária frente à janela recente. Score 55/100, faixa intermediária."
         }
@@ -730,7 +730,7 @@
       "breadth": {
         "code": "IRBD",
         "name": "Índice Radar de Breadth - 3 mercados",
-        "score": 54.86111111111111,
+        "score": 53.47222222222223,
         "interpretation": "mediana",
         "education": {
           "code": "IRBD",
@@ -749,15 +749,15 @@
             "Não mede concentração de volume sozinho; isso é função do IRCC.",
             "Participante distinto não significa estratégia, qualidade ou porte distintos."
           ],
-          "score": 54.86111111111111,
+          "score": 53.47222222222223,
           "band": "faixa intermediária",
-          "currentReading": "A amplitude é mediana: a atividade não está nem particularmente disseminada nem estreita. Score 55/100, faixa intermediária."
+          "currentReading": "A amplitude é mediana: a atividade não está nem particularmente disseminada nem estreita. Score 53/100, faixa intermediária."
         }
       },
       "concentration": {
         "code": "IRCC",
         "name": "Índice Radar de Concentração - 3 mercados",
-        "score": 27.619564666114286,
+        "score": 27.64308883262174,
         "interpretation": "baixa",
         "education": {
           "code": "IRCC",
@@ -776,7 +776,7 @@
             "Concentração não é sinônimo de problema concorrencial.",
             "O índice não mede participação econômica fora das ofertas capturadas pelo Radar."
           ],
-          "score": 27.619564666114286,
+          "score": 27.64308883262174,
           "band": "faixa baixa",
           "currentReading": "A concentração está baixa: a atividade observada está relativamente distribuída entre coordenadores. Score 28/100, faixa baixa próximo da transição para a faixa intermediária."
         }
@@ -847,7 +847,7 @@
       "pulse": {
         "code": "IRPM",
         "name": "Índice Radar de Pulso de Mercado - 3 mercados",
-        "score": 47.97904411764705,
+        "score": 47.7359885620915,
         "interpretation": "equilibrado",
         "education": {
           "code": "IRPM",
@@ -867,7 +867,7 @@
             "Não substitui análise de cada vertical ou operação.",
             "Ainda está construindo histórico de validação fora da amostra."
           ],
-          "score": 47.97904411764705,
+          "score": 47.7359885620915,
           "band": "faixa intermediária",
           "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 48/100, faixa intermediária."
         }
@@ -877,27 +877,27 @@
         "actualThrough": "2026-11",
         "officialActualVolume": 181985397861.72003,
         "adjustedActualVolume": 134185397861.71999,
-        "actualOffers": 970,
+        "actualOffers": 969,
         "remainingMonths": 1,
         "scenarios": [
           {
             "label": "Conservador",
             "volume": 139866478222.02,
-            "offers": 1015,
+            "offers": 1014,
             "monthlyVolumeAssumption": 5681080360.3,
             "monthlyOfferAssumption": 44.25
           },
           {
             "label": "Base",
             "volume": 144929734792.50497,
-            "offers": 1057,
+            "offers": 1056,
             "monthlyVolumeAssumption": 10744336930.784998,
-            "monthlyOfferAssumption": 86
+            "monthlyOfferAssumption": 85.5
           },
           {
             "label": "Expansão",
             "volume": 153250052176.32748,
-            "offers": 1118,
+            "offers": 1117,
             "monthlyVolumeAssumption": 19064654314.6075,
             "monthlyOfferAssumption": 147.75
           }
@@ -1031,5 +1031,5 @@
     "qualitative": "Sim, como camada posterior e separada. A interpretação Radar explica mecanismos, contexto regulatório, confirmação e invalidação; ela não altera retrospectivamente o score.",
     "caveat": "Os índices são proprietários, não oficiais e ainda constroem track record histórico. Não devem ser apresentados como modelos preditivos validados de longo prazo."
   },
-  "generatedAt": "2026-12-08T22:25:15.723Z"
+  "generatedAt": "2026-12-10T01:31:02.649Z"
 }

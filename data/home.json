@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T22:25:15.726Z",
+  "generatedAt": "2026-12-10T01:31:02.650Z",
   "macro": {
-    "generatedAt": "2026-12-08T08:23:37.751Z",
+    "generatedAt": "2026-12-09T07:46:53.064Z",
     "items": [
       {
         "key": "selic",
@@ -12,7 +12,7 @@
         "display": "13,65%",
         "change": 0,
         "changePct": 0,
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "source": "BCB / SGS",
         "status": "ok",
         "deltaDisplay": "+0 p.p."
@@ -50,11 +50,11 @@
         "label": "USD/BRL",
         "fullLabel": "Dólar / Real",
         "category": "Câmbio",
-        "value": 5.6706,
-        "display": "R$ 5,6706",
-        "change": -0.022799999999999265,
-        "changePct": -0.40046369480449817,
-        "date": "2026-12-07",
+        "value": 5.7726,
+        "display": "R$ 5,7726",
+        "change": 0.10199999999999942,
+        "changePct": 1.7987514548724937,
+        "date": "2026-12-08",
         "source": "BCB / PTAX",
         "status": "ok"
       },
@@ -166,99 +166,41 @@
   "overview": {
     "source": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "sourceUrl": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "sourceUpdatedAt": "2026-12-08T08:00:49.433660",
-    "count": 4671,
+    "sourceUpdatedAt": "2026-12-09T08:00:38.162349",
+    "count": 4672,
     "analytics": {
-      "latestMonth": "2026-11",
-      "offersInMonth": 49,
-      "volumeInMonth": 3524228640.2200003,
-      "offersWithVolumeInMonth": 45,
-      "leadersInMonth": 20,
+      "latestMonth": "2026-12",
+      "offersInMonth": 2,
+      "volumeInMonth": 457000000.64,
+      "offersWithVolumeInMonth": 2,
+      "leadersInMonth": 2,
       "byRite": [
         {
           "name": "Automático",
-          "count": 49
+          "count": 2
         }
       ],
       "byAudience": [
         {
           "name": "Profissional",
-          "count": 45
-        },
-        {
-          "name": "Qualificado",
-          "count": 4
+          "count": 2
         }
       ],
       "topLeaders": [
         {
-          "name": "BANCO DAYCOVAL S.A.",
-          "cnpj": "62.232.889/0001-90",
-          "count": 10,
-          "volume": 749300000
-        },
-        {
-          "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "cnpj": "04.845.753/0001-59",
-          "count": 7,
-          "volume": 1250999946.75
-        },
-        {
-          "name": "HEMERA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
-          "cnpj": "39.669.186/0001-01",
-          "count": 6,
-          "volume": 79763693.47
+          "name": "BANCO BRADESCO BBI S.A.",
+          "cnpj": "06.271.464/0001-19",
+          "count": 1,
+          "volume": 440000000
         },
         {
           "name": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
           "cnpj": "62.285.390/0001-40",
-          "count": 5,
-          "volume": 369750000
-        },
-        {
-          "name": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "cnpj": "22.610.500/0001-88",
-          "count": 3,
-          "volume": 290000000
-        },
-        {
-          "name": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "cnpj": "41.592.532/0001-42",
-          "count": 2,
-          "volume": 22500000
-        },
-        {
-          "name": "ACTUAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "cnpj": "44.782.130/0001-07",
-          "count": 2,
-          "volume": 15000000
-        },
-        {
-          "name": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "cnpj": "24.361.690/0001-72",
-          "count": 2,
-          "volume": 3600000
-        },
-        {
-          "name": "OLIVEIRA TRUST DTVM S.A.",
-          "cnpj": "36.113.876/0001-91",
           "count": 1,
-          "volume": 300000000
-        },
-        {
-          "name": "NOVA S.R.M. ADMINISTRAÇÃO DE RECURSOS E FINANÇAS S/A",
-          "cnpj": "11.504.852/0001-32",
-          "count": 1,
-          "volume": 150000000
+          "volume": 17000000.64
         }
       ],
       "byMonth": [
-        {
-          "month": "2025-05",
-          "count": 38,
-          "volume": 3001439263.95,
-          "withVolume": 38
-        },
         {
           "month": "2025-06",
           "count": 33,
@@ -357,113 +299,119 @@
         },
         {
           "month": "2026-11",
-          "count": 49,
+          "count": 48,
           "volume": 3524228640.2200003,
           "withVolume": 45
+        },
+        {
+          "month": "2026-12",
+          "count": 2,
+          "volume": 457000000.64,
+          "withVolume": 2
         }
       ],
       "trailing12": {
-        "offers": 860,
-        "volume": 91114010577.30005,
-        "offersWithVolume": 856,
-        "leaders": 62,
+        "offers": 699,
+        "volume": 75550147963.1,
+        "offersWithVolume": 696,
+        "leaders": 56,
         "topLeaders": [
           {
             "name": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
             "cnpj": "62.285.390/0001-40",
-            "count": 183,
-            "volume": 9286889692.14
+            "count": 147,
+            "volume": 7970239682.200002
           },
           {
             "name": "HEMERA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
             "cnpj": "39.669.186/0001-01",
-            "count": 114,
-            "volume": 3420725612.8199997
+            "count": 99,
+            "volume": 3036752752.7999997
           },
           {
             "name": "BANCO DAYCOVAL S.A.",
             "cnpj": "62.232.889/0001-90",
-            "count": 67,
-            "volume": 5144680513.599999
+            "count": 60,
+            "volume": 4759182000.7
           },
           {
             "name": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
             "cnpj": "22.610.500/0001-88",
-            "count": 58,
-            "volume": 2830359873.81
+            "count": 46,
+            "volume": 2400859873.81
           },
           {
             "name": "BRL TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
             "cnpj": "13.486.793/0001-42",
-            "count": 31,
-            "volume": 1392803997.88
+            "count": 30,
+            "volume": 1141303997.88
           },
           {
-            "name": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+            "name": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
             "cnpj": "24.361.690/0001-72",
-            "count": 30,
-            "volume": 986851698.28
+            "count": 26,
+            "volume": 690851698.28
           },
           {
             "name": "TERRA INVESTIMENTOS DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
             "cnpj": "03.751.794/0001-13",
-            "count": 30,
-            "volume": 529530000
-          },
-          {
-            "name": "PLANNER CORRETORA DE VALORES S.A.",
-            "cnpj": "00.806.535/0001-54",
-            "count": 27,
-            "volume": 337503656.39
+            "count": 24,
+            "volume": 273420000
           },
           {
             "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
             "cnpj": "04.845.753/0001-59",
-            "count": 25,
-            "volume": 11006695005.75
+            "count": 20,
+            "volume": 9989775005.75
+          },
+          {
+            "name": "PLANNER CORRETORA DE VALORES S.A.",
+            "cnpj": "00.806.535/0001-54",
+            "count": 20,
+            "volume": 301502616.89
           },
           {
             "name": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
             "cnpj": "59.281.253/0001-23",
-            "count": 23,
-            "volume": 3190896157.3999996
+            "count": 19,
+            "volume": 2899896157.3999996
           },
           {
             "name": "GALAPAGOS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. - GLPG DTVM",
             "cnpj": "28.650.236/0001-92",
-            "count": 22,
-            "volume": 1123000390.53
-          },
-          {
-            "name": "ID CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-            "cnpj": "16.695.922/0001-09",
-            "count": 19,
-            "volume": 229097000.59
+            "count": 17,
+            "volume": 903000390.53
           },
           {
             "name": "ACTUAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
             "cnpj": "44.782.130/0001-07",
-            "count": 18,
-            "volume": 375600000
+            "count": 17,
+            "volume": 315600000
           },
           {
-            "name": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-            "cnpj": "27.652.684/0001-62",
-            "count": 17,
-            "volume": 511000000
+            "name": "ID CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+            "cnpj": "16.695.922/0001-09",
+            "count": 15,
+            "volume": 173097000.59
           },
           {
             "name": "BANCO BRADESCO BBI S.A.",
             "cnpj": "06.271.464/0001-19",
-            "count": 16,
-            "volume": 13880043000
+            "count": 14,
+            "volume": 13745043000
+          },
+          {
+            "name": "BANCO VOTORANTIM S.A.",
+            "cnpj": "59.588.111/0001-03",
+            "count": 11,
+            "volume": 6285013000
           }
         ]
       },
       "dataQuality": {
         "rule": "volume > 100x a mediana positiva dos últimos 12 meses",
-        "medianPositiveVolume": 26000000,
-        "outlierCount": 5,
+        "medianPositiveVolume": 25000000.04,
+        "outlierCount": 4,
         "outliers": [
           {
             "id": "2d469cdadcf56a18",
@@ -492,17 +440,58 @@
             "date": "2026-10-28",
             "volume": 3300000000,
             "leader": "BANCO VOTORANTIM S.A."
-          },
-          {
-            "id": "12bb8dbba421873c",
-            "name": "FIDC SANTANDER AUTO LOANS I SEGMENTO FINANCEIRO - RESPONSABILIDADE LIMITADA",
-            "date": "2025-12-11",
-            "volume": 3000000000,
-            "leader": "BANCO SANTANDER (BRASIL) S.A."
           }
         ]
       },
       "latestOffers": [
+        {
+          "id": "9d822fd681e438bd",
+          "market": "FIDC",
+          "name": "CREDERE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "19.153.705/0001-77",
+          "registration": "28688",
+          "processNumber": "SRE/3947/2026",
+          "leader": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "62.285.390/0001-40",
+          "volume": 17000000.64,
+          "volumeComponents": 1,
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "date": "2026-12-08",
+          "dateBasis": "registro",
+          "securities": [
+            "Cotas de FIDC"
+          ],
+          "publications": [],
+          "sourceFile": "oferta_resolucao_160.csv",
+          "sourceRows": 1,
+          "distinctComponents": 1
+        },
+        {
+          "id": "85fc9d268de018b2",
+          "market": "FIDC",
+          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS CRÉDITO CONSIGNADO PRIVADO PAKETÁ II DE RESP LIMITADA",
+          "cnpj": "69.969.128/0001-64",
+          "registration": "28604",
+          "processNumber": "SRE/3621/2026",
+          "leader": "BANCO BRADESCO BBI S.A.",
+          "leaderCnpj": "06.271.464/0001-19",
+          "volume": 440000000,
+          "volumeComponents": 1,
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "date": "2026-12-08",
+          "dateBasis": "registro",
+          "securities": [
+            "Cotas de FIDC"
+          ],
+          "publications": [],
+          "sourceFile": "oferta_resolucao_160.csv",
+          "sourceRows": 1,
+          "distinctComponents": 1
+        },
         {
           "id": "cfe52c962e5633fd",
           "market": "FIDC",
@@ -564,7 +553,7 @@
           "volumeComponents": 1,
           "rite": "Automático",
           "audience": "Profissional",
-          "status": "Registro Concedido",
+          "status": "Oferta Encerrada",
           "date": "2026-11-25",
           "dateBasis": "registro",
           "securities": [
@@ -814,54 +803,6 @@
           "sourceFile": "oferta_resolucao_160.csv",
           "sourceRows": 1,
           "distinctComponents": 1
-        },
-        {
-          "id": "930571beed941fb9",
-          "market": "FIDC",
-          "name": "GALLERIA HOME EQUITY FIDC",
-          "cnpj": "37.294.759/0001-34",
-          "registration": "28664",
-          "processNumber": "SRE/3656/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 87000000,
-          "volumeComponents": 1,
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "date": "2026-11-13",
-          "dateBasis": "registro",
-          "securities": [
-            "Cotas de FIDC"
-          ],
-          "publications": [],
-          "sourceFile": "oferta_resolucao_160.csv",
-          "sourceRows": 1,
-          "distinctComponents": 1
-        },
-        {
-          "id": "c904baca292199c1",
-          "market": "FIDC",
-          "name": "MERCANTIL DE CRÉDITO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTI OPEN I",
-          "cnpj": "26.199.650/0001-00",
-          "registration": "28680",
-          "processNumber": "SRE/3682/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 3500000,
-          "volumeComponents": 1,
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "date": "2026-11-13",
-          "dateBasis": "registro",
-          "securities": [
-            "Cotas de FIDC"
-          ],
-          "publications": [],
-          "sourceFile": "oferta_resolucao_160.csv",
-          "sourceRows": 1,
-          "distinctComponents": 1
         }
       ]
     },
@@ -978,7 +919,7 @@
         "offerPressure": {
           "code": "IROP",
           "name": "Índice Radar de Oferta Primária",
-          "score": 46.354166666666664,
+          "score": 45.3125,
           "interpretation": "intermediária",
           "education": {
             "code": "IROP",
@@ -998,9 +939,9 @@
               "Uma janela de 12 meses captura o ciclo recente, não um ciclo econômico completo.",
               "Não mede qualidade de crédito, retorno ou atratividade de uma oferta."
             ],
-            "score": 46.354166666666664,
+            "score": 45.3125,
             "band": "faixa intermediária",
-            "currentReading": "A intensidade das ofertas está intermediária frente à janela recente. Score 46/100, faixa intermediária."
+            "currentReading": "A intensidade das ofertas está intermediária frente à janela recente. Score 45/100, faixa intermediária."
           }
         }
       },
@@ -1096,7 +1037,7 @@
         "pulse": {
           "code": "IRPM",
           "name": "Índice Radar de Pulso de Mercado - 3 mercados",
-          "score": 47.97904411764705,
+          "score": 47.7359885620915,
           "interpretation": "equilibrado",
           "education": {
             "code": "IRPM",
@@ -1116,7 +1057,7 @@
               "Não substitui análise de cada vertical ou operação.",
               "Ainda está construindo histórico de validação fora da amostra."
             ],
-            "score": 47.97904411764705,
+            "score": 47.7359885620915,
             "band": "faixa intermediária",
             "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 48/100, faixa intermediária."
           }
