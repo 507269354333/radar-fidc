@@ -1,19 +1,25 @@
 {
   "source": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
   "sourceUrl": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-  "sourceUpdatedAt": "2026-12-09T08:00:38.162349",
+  "sourceUpdatedAt": "2026-12-10T08:00:39.352693",
   "overall": {
     "count": 6422,
     "latestMonth": "2026-12",
-    "offersInMonth": 2,
-    "volumeInMonth": 457000000.64,
-    "leadersInMonth": 2,
+    "offersInMonth": 3,
+    "volumeInMonth": 803500000.64,
+    "leadersInMonth": 3,
     "topLeaders": [
       {
         "name": "BANCO BRADESCO BBI S.A.",
         "cnpj": "06.271.464/0001-19",
         "count": 1,
         "volume": 440000000
+      },
+      {
+        "name": "BANCO SANTANDER (BRASIL) S.A.",
+        "cnpj": "90.400.888/0001-42",
+        "count": 1,
+        "volume": 346500000
       },
       {
         "name": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
@@ -27,8 +33,8 @@
         "market": "FIDC",
         "count": 4672,
         "latestMonth": "2026-12",
-        "offersInMonth": 2,
-        "volumeInMonth": 457000000.64
+        "offersInMonth": 3,
+        "volumeInMonth": 803500000.64
       },
       {
         "market": "FIAGRO",
@@ -52,20 +58,20 @@
       "count": 4672,
       "analytics": {
         "latestMonth": "2026-12",
-        "offersInMonth": 2,
-        "volumeInMonth": 457000000.64,
-        "offersWithVolumeInMonth": 2,
-        "leadersInMonth": 2,
+        "offersInMonth": 3,
+        "volumeInMonth": 803500000.64,
+        "offersWithVolumeInMonth": 3,
+        "leadersInMonth": 3,
         "byRite": [
           {
             "name": "Automático",
-            "count": 2
+            "count": 3
           }
         ],
         "byAudience": [
           {
             "name": "Profissional",
-            "count": 2
+            "count": 3
           }
         ],
         "topLeaders": [
@@ -74,6 +80,12 @@
             "cnpj": "06.271.464/0001-19",
             "count": 1,
             "volume": 440000000
+          },
+          {
+            "name": "BANCO SANTANDER (BRASIL) S.A.",
+            "cnpj": "90.400.888/0001-42",
+            "count": 1,
+            "volume": 346500000
           },
           {
             "name": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
@@ -181,21 +193,21 @@
           },
           {
             "month": "2026-11",
-            "count": 48,
+            "count": 47,
             "volume": 3524228640.2200003,
             "withVolume": 45
           },
           {
             "month": "2026-12",
-            "count": 2,
-            "volume": 457000000.64,
-            "withVolume": 2
+            "count": 3,
+            "volume": 803500000.64,
+            "withVolume": 3
           }
         ],
         "trailing12": {
           "offers": 699,
-          "volume": 75550147963.1,
-          "offersWithVolume": 696,
+          "volume": 75896647963.1,
+          "offersWithVolume": 697,
           "leaders": 56,
           "topLeaders": [
             {
@@ -292,7 +304,7 @@
         },
         "dataQuality": {
           "rule": "volume > 100x a mediana positiva dos últimos 12 meses",
-          "medianPositiveVolume": 25000000.04,
+          "medianPositiveVolume": 25000000.08,
           "outlierCount": 4,
           "outliers": [
             {
@@ -326,6 +338,30 @@
           ]
         },
         "latestOffers": [
+          {
+            "id": "4dc223502a406898",
+            "market": "FIDC",
+            "name": "PARANA BANCO CONSIGNADO INSS V FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESP LIMITADA",
+            "cnpj": "69.740.980/0001-65",
+            "registration": "28705",
+            "processNumber": "SRE/3702/2026",
+            "leader": "BANCO SANTANDER (BRASIL) S.A.",
+            "leaderCnpj": "90.400.888/0001-42",
+            "volume": 346500000,
+            "volumeComponents": 1,
+            "rite": "Automático",
+            "audience": "Profissional",
+            "status": "Registro Concedido",
+            "date": "2026-12-09",
+            "dateBasis": "registro",
+            "securities": [
+              "Cotas de FIDC"
+            ],
+            "publications": [],
+            "sourceFile": "oferta_resolucao_160.csv",
+            "sourceRows": 1,
+            "distinctComponents": 1
+          },
           {
             "id": "9d822fd681e438bd",
             "market": "FIDC",
@@ -534,30 +570,6 @@
             "status": "Registro Concedido",
             "date": "2026-11-17",
             "dateBasis": "registro",
-            "securities": [
-              "Cotas de FIDC"
-            ],
-            "publications": [],
-            "sourceFile": "oferta_resolucao_160.csv",
-            "sourceRows": 1,
-            "distinctComponents": 1
-          },
-          {
-            "id": "4dc223502a406898",
-            "market": "FIDC",
-            "name": "PARANA BANCO CONSIGNADO INSS V FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESP LIMITADA",
-            "cnpj": "69.740.980/0001-65",
-            "registration": "28705",
-            "processNumber": "SRE/3702/2026",
-            "leader": "BANCO SANTANDER (BRASIL) S.A.",
-            "leaderCnpj": "90.400.888/0001-42",
-            "volume": 0,
-            "volumeComponents": 1,
-            "rite": "Automático",
-            "audience": "Profissional",
-            "status": "Aguardando Bookbuilding",
-            "date": "2026-11-17",
-            "dateBasis": "requerimento",
             "securities": [
               "Cotas de FIDC"
             ],
@@ -2012,5 +2024,5 @@
       "methodology": "Ofertas FII identificadas exclusivamente pelos campos oficiais de tipo de fundo/ativo/valor mobiliário da CVM. FIAGRO prevalece sobre classificações históricas FIAGRO-FIDC/FII. Linhas de classes ou séries são consolidadas pelo número oficial da oferta ou processo; volumes somam somente componentes distintos."
     }
   },
-  "updatedAt": "2026-12-10T01:31:02.612Z"
+  "updatedAt": "2026-12-11T04:25:31.354Z"
 }

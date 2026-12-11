@@ -1,18 +1,18 @@
 {
   "month": "2026-11",
   "market": "ALL",
-  "generatedAt": "2026-12-10T01:31:02.765Z",
+  "generatedAt": "2026-12-11T04:25:31.527Z",
   "title": "Carta Mensal Radar - 2026-11",
   "aggregate": {
     "current": {
       "month": "2026-11",
-      "offers": 80,
+      "offers": 79,
       "offersWithVolume": 77,
       "registeredVolume": 19212443629.7,
       "analyticalVolume": 9212443629.7,
       "averageTicket": null,
-      "issuers": 74,
-      "leaders": 29,
+      "issuers": 73,
+      "leaders": 28,
       "topLeaders": [
         {
           "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
@@ -309,7 +309,7 @@
       "byAudience": [
         {
           "name": "Profissional",
-          "count": 68
+          "count": 67
         },
         {
           "name": "Qualificado",
@@ -323,7 +323,7 @@
       "byRite": [
         {
           "name": "Automático",
-          "count": 80
+          "count": 79
         }
       ]
     },
@@ -654,7 +654,7 @@
       "previousAvailableMonth": "2026-10"
     },
     "changes": {
-      "offersPct": -61.72248803827751,
+      "offersPct": -62.20095693779905,
       "officialVolumePct": -28.833279332365336,
       "analyticalVolumePct": -61.123003839588705
     },
@@ -677,11 +677,11 @@
       "offerPressure": {
         "code": "IROP",
         "name": "Índice Radar de Oferta Primária - 3 mercados",
-        "score": 54.96527777777777,
+        "score": 54.791666666666664,
         "components": {
           "volume": 54.166666666666664,
           "quantity": 56.94444444444445,
-          "breadth": 53.47222222222223
+          "breadth": 52.77777777777777
         },
         "interpretation": "intermediária",
         "education": {
@@ -702,7 +702,7 @@
             "Uma janela de 12 meses captura o ciclo recente, não um ciclo econômico completo.",
             "Não mede qualidade de crédito, retorno ou atratividade de uma oferta."
           ],
-          "score": 54.96527777777777,
+          "score": 54.791666666666664,
           "band": "faixa intermediária",
           "currentReading": "A intensidade das ofertas está intermediária frente à janela recente. Score 55/100, faixa intermediária."
         }
@@ -710,7 +710,7 @@
       "breadth": {
         "code": "IRBD",
         "name": "Índice Radar de Breadth - 3 mercados",
-        "score": 53.47222222222223,
+        "score": 52.77777777777777,
         "interpretation": "mediana",
         "education": {
           "code": "IRBD",
@@ -729,7 +729,7 @@
             "Não mede concentração de volume sozinho; isso é função do IRCC.",
             "Participante distinto não significa estratégia, qualidade ou porte distintos."
           ],
-          "score": 53.47222222222223,
+          "score": 52.77777777777777,
           "band": "faixa intermediária",
           "currentReading": "A amplitude é mediana: a atividade não está nem particularmente disseminada nem estreita. Score 53/100, faixa intermediária."
         }
@@ -737,7 +737,7 @@
       "concentration": {
         "code": "IRCC",
         "name": "Índice Radar de Concentração - 3 mercados",
-        "score": 27.64308883262174,
+        "score": 27.666068464652636,
         "interpretation": "baixa",
         "education": {
           "code": "IRCC",
@@ -756,7 +756,7 @@
             "Concentração não é sinônimo de problema concorrencial.",
             "O índice não mede participação econômica fora das ofertas capturadas pelo Radar."
           ],
-          "score": 27.64308883262174,
+          "score": 27.666068464652636,
           "band": "faixa baixa",
           "currentReading": "A concentração está baixa: a atividade observada está relativamente distribuída entre coordenadores. Score 28/100, faixa baixa próximo da transição para a faixa intermediária."
         }
@@ -827,7 +827,7 @@
       "pulse": {
         "code": "IRPM",
         "name": "Índice Radar de Pulso de Mercado - 3 mercados",
-        "score": 47.7359885620915,
+        "score": 47.614460784313714,
         "interpretation": "equilibrado",
         "education": {
           "code": "IRPM",
@@ -847,7 +847,7 @@
             "Não substitui análise de cada vertical ou operação.",
             "Ainda está construindo histórico de validação fora da amostra."
           ],
-          "score": 47.7359885620915,
+          "score": 47.614460784313714,
           "band": "faixa intermediária",
           "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 48/100, faixa intermediária."
         }
@@ -857,27 +857,27 @@
         "actualThrough": "2026-11",
         "officialActualVolume": 181985397861.72003,
         "adjustedActualVolume": 134185397861.71999,
-        "actualOffers": 969,
+        "actualOffers": 968,
         "remainingMonths": 1,
         "scenarios": [
           {
             "label": "Conservador",
             "volume": 139866478222.02,
-            "offers": 1014,
+            "offers": 1013,
             "monthlyVolumeAssumption": 5681080360.3,
             "monthlyOfferAssumption": 44.25
           },
           {
             "label": "Base",
             "volume": 144929734792.50497,
-            "offers": 1056,
+            "offers": 1054,
             "monthlyVolumeAssumption": 10744336930.784998,
-            "monthlyOfferAssumption": 85.5
+            "monthlyOfferAssumption": 85
           },
           {
             "label": "Expansão",
             "volume": 153250052176.32748,
-            "offers": 1117,
+            "offers": 1116,
             "monthlyVolumeAssumption": 19064654314.6075,
             "monthlyOfferAssumption": 147.75
           }
@@ -891,13 +891,13 @@
     "FIDC": {
       "current": {
         "month": "2026-11",
-        "offers": 48,
+        "offers": 47,
         "offersWithVolume": 45,
         "registeredVolume": 3524228640.2200003,
         "analyticalVolume": 3524228640.2200003,
         "averageTicket": 78316192.00488889,
-        "issuers": 47,
-        "leaders": 19,
+        "issuers": 46,
+        "leaders": 18,
         "topLeaders": [
           {
             "name": "BANCO DAYCOVAL S.A.",
@@ -1183,7 +1183,7 @@
         "byAudience": [
           {
             "name": "Profissional",
-            "count": 44
+            "count": 43
           },
           {
             "name": "Qualificado",
@@ -1193,7 +1193,7 @@
         "byRite": [
           {
             "name": "Automático",
-            "count": 48
+            "count": 47
           }
         ]
       },
@@ -1520,7 +1520,7 @@
         "calendarGap": 0
       },
       "changes": {
-        "offersPct": -70.73170731707317,
+        "offersPct": -71.34146341463415,
         "officialVolumePct": -77.4276816403305,
         "analyticalVolumePct": -71.37811503804326
       },
@@ -1536,11 +1536,11 @@
         "offerPressure": {
           "code": "IROP",
           "name": "Índice Radar de Oferta Primária",
-          "score": 45.3125,
+          "score": 44.791666666666664,
           "components": {
             "volume": 45.83333333333333,
             "quantity": 45.83333333333333,
-            "breadth": 43.75
+            "breadth": 41.666666666666664
           },
           "interpretation": "intermediária",
           "education": {
@@ -1561,7 +1561,7 @@
               "Uma janela de 12 meses captura o ciclo recente, não um ciclo econômico completo.",
               "Não mede qualidade de crédito, retorno ou atratividade de uma oferta."
             ],
-            "score": 45.3125,
+            "score": 44.791666666666664,
             "band": "faixa intermediária",
             "currentReading": "A intensidade das ofertas está intermediária frente à janela recente. Score 45/100, faixa intermediária."
           }
@@ -1569,7 +1569,7 @@
         "breadth": {
           "code": "IRBD",
           "name": "Índice Radar de Breadth",
-          "score": 43.75,
+          "score": 41.666666666666664,
           "interpretation": "mediana",
           "education": {
             "code": "IRBD",
@@ -1588,16 +1588,16 @@
               "Não mede concentração de volume sozinho; isso é função do IRCC.",
               "Participante distinto não significa estratégia, qualidade ou porte distintos."
             ],
-            "score": 43.75,
+            "score": 41.666666666666664,
             "band": "faixa intermediária",
-            "currentReading": "A amplitude é mediana: a atividade não está nem particularmente disseminada nem estreita. Score 44/100, faixa intermediária."
+            "currentReading": "A amplitude é mediana: a atividade não está nem particularmente disseminada nem estreita. Score 42/100, faixa intermediária."
           }
         },
         "concentration": {
           "code": "IRCC",
           "name": "Índice Radar de Concentração",
-          "score": 10.287482155417967,
-          "countHHI": 5.531442901234566,
+          "score": 10.356421051510665,
+          "countHHI": 5.669320693419961,
           "volumeHHI": 15.043521409601368,
           "interpretation": "baixa",
           "education": {
@@ -1617,7 +1617,7 @@
               "Concentração não é sinônimo de problema concorrencial.",
               "O índice não mede participação econômica fora das ofertas capturadas pelo Radar."
             ],
-            "score": 10.287482155417967,
+            "score": 10.356421051510665,
             "band": "faixa baixa",
             "currentReading": "A concentração está baixa: a atividade observada está relativamente distribuída entre coordenadores. Score 10/100, faixa baixa."
           }
@@ -1688,7 +1688,7 @@
         "pulse": {
           "code": "IRPM",
           "name": "Índice Radar de Pulso de Mercado",
-          "score": 40.97904411764706,
+          "score": 40.61446078431372,
           "interpretation": "equilibrado",
           "education": {
             "code": "IRPM",
@@ -1708,7 +1708,7 @@
               "Não substitui análise de cada vertical ou operação.",
               "Ainda está construindo histórico de validação fora da amostra."
             ],
-            "score": 40.97904411764706,
+            "score": 40.61446078431372,
             "band": "faixa intermediária",
             "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 41/100, faixa intermediária."
           }
@@ -1718,27 +1718,27 @@
           "actualThrough": "2026-11",
           "officialActualVolume": 75093147962.46002,
           "adjustedActualVolume": 57293147962.459984,
-          "actualOffers": 697,
+          "actualOffers": 696,
           "remainingMonths": 1,
           "scenarios": [
             {
               "label": "Conservador",
               "volume": 59956638533.30749,
-              "offers": 727,
+              "offers": 726,
               "monthlyVolumeAssumption": 2663490570.8475003,
               "monthlyOfferAssumption": 29.75
             },
             {
               "label": "Base",
               "volume": 61628423667.75998,
-              "offers": 756,
+              "offers": 754,
               "monthlyVolumeAssumption": 4335275705.299999,
-              "monthlyOfferAssumption": 58.5
+              "monthlyOfferAssumption": 58
             },
             {
               "label": "Expansão",
               "volume": 65763962201.937485,
-              "offers": 805,
+              "offers": 804,
               "monthlyVolumeAssumption": 8470814239.477501,
               "monthlyOfferAssumption": 107.5
             }
@@ -1748,7 +1748,7 @@
         "methodology": "Escala 0-100. IROP: 40% percentil do volume analítico ajustado, 35% quantidade de ofertas e 25% breadth de emissores/coordenadores nos últimos 12 meses. Outliers >100x a mediana são preservados no dado oficial, mas isolados dos índices e cenários. IRCC usa HHI normalizado por quantidade e volume ajustado. IRFC combina Selic, spread PJ, inadimplência PJ e crescimento trimestral do saldo PJ, reponderando componentes disponíveis. IRPM = 70% IROP + 30% IRFC. Volume registrado não equivale a captação efetiva."
       },
       "editorial": [
-        "A quantidade de ofertas FIDC ficou 70,7% abaixo da última competência disponível (2026-10).",
+        "A quantidade de ofertas FIDC ficou 71,3% abaixo da última competência disponível (2026-10).",
         "O volume analítico ajustado ficou 71,4% abaixo da última competência disponível. O volume oficial continua reportado separadamente.",
         "BANCO DAYCOVAL S.A. liderou o mês por quantidade, com 10 ofertas.",
         "O IROP encerrou em 45/100 (intermediária); o IRPM ficou em 41/100 (equilibrado)."
@@ -3494,19 +3494,15 @@
       "label": "Taxa Selic anualizada",
       "unit": "%",
       "latest": {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "value": 13.65
       },
       "previous": {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "value": 13.65
       },
       "change": 0,
       "history": [
-        {
-          "date": "2026-11-11",
-          "value": 13.65
-        },
         {
           "date": "2026-11-12",
           "value": 13.65
@@ -3581,6 +3577,10 @@
         },
         {
           "date": "2026-12-09",
+          "value": 13.65
+        },
+        {
+          "date": "2026-12-10",
           "value": 13.65
         }
       ]
@@ -3876,26 +3876,26 @@
   },
   "anbima": {
     "selicEstimate": {
-      "date": "09/12/2026",
+      "date": "10/12/2026",
       "value": 13.65,
       "label": "Estimativa Selic",
       "unit": "% a.a."
     },
     "selicBc": {
-      "date": "09/12/2026",
+      "date": "10/12/2026",
       "value": 13.65,
       "label": "Selic BCB",
       "unit": "% a.a."
     },
     "diB3": {
-      "date": "09/12/2026",
+      "date": "10/12/2026",
       "value": 13.65,
       "label": "DI-B3",
       "unit": "% a.a."
     },
     "dollarSell": {
-      "date": "09/12/2026",
-      "value": 5.6853,
+      "date": "10/12/2026",
+      "value": 5.7344,
       "label": "Dólar comercial venda",
       "unit": "R$/US$"
     },
@@ -3907,7 +3907,7 @@
     },
     "igpmProjection": {
       "date": null,
-      "value": 0.53,
+      "value": 0.91,
       "label": "IGP-M projetado",
       "unit": "%"
     }
@@ -3941,7 +3941,7 @@
         "evidence": [
           {
             "label": "IROP agregado",
-            "value": 54.96527777777777,
+            "value": 54.791666666666664,
             "source": "Metodologia Radar / CVM"
           },
           {
@@ -3951,12 +3951,12 @@
           },
           {
             "label": "IRBD",
-            "value": 53.47222222222223,
+            "value": 52.77777777777777,
             "source": "Metodologia Radar / CVM"
           },
           {
             "label": "IRCC",
-            "value": 27.64308883262174,
+            "value": 27.666068464652636,
             "source": "Metodologia Radar / CVM"
           }
         ],
@@ -4077,11 +4077,11 @@
         "headline": "Mercado em leitura intermediária",
         "statement": "Oferta primária e funding precisam ser lidos em conjunto antes de inferir expansão ou retração.",
         "scores": {
-          "IROP": 45.3125,
-          "IRBD": 43.75,
-          "IRCC": 10.287482155417967,
+          "IROP": 44.791666666666664,
+          "IRBD": 41.666666666666664,
+          "IRCC": 10.356421051510665,
           "IRFC": 30.86764705882353,
-          "IRPM": 40.97904411764706
+          "IRPM": 40.61446078431372
         },
         "bands": {
           "offer": "intermediário",
@@ -4131,25 +4131,25 @@
       {
         "market": "FIDC",
         "current": {
-          "IROP": 45.3125,
-          "IRPM": 40.97904411764706,
+          "IROP": 44.791666666666664,
+          "IRPM": 40.61446078431372,
           "IRFC": 30.86764705882353
         },
         "scenarios": [
           {
             "label": "Conservador",
             "volume": 59956638533.30749,
-            "offers": 727
+            "offers": 726
           },
           {
             "label": "Base",
             "volume": 61628423667.75998,
-            "offers": 756
+            "offers": 754
           },
           {
             "label": "Expansão",
             "volume": 65763962201.937485,
-            "offers": 805
+            "offers": 804
           }
         ],
         "method": "Cenários usam volume analítico ajustado: realizado no ano sem outliers estatísticos + p25/mediana/p75 dos 12 meses encerrados no mês de referência para os meses restantes. Não são previsão de captação efetiva."

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T01:31:02.624Z",
+  "generatedAt": "2026-12-11T04:25:31.367Z",
   "market": "FII",
   "current": {
     "period": {
@@ -144,17 +144,17 @@
     "cvm": {
       "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
       "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-      "updatedAt": "2026-12-09T08:00:38.162349"
+      "updatedAt": "2026-12-10T08:00:39.352693"
     },
     "bcb": {
       "name": "Banco Central do Brasil — SGS",
       "url": "https://www.bcb.gov.br/estatisticas/indecoreestruturacao",
-      "updatedAt": "2026-12-10T01:31:02.577Z"
+      "updatedAt": "2026-12-11T04:25:30.910Z"
     },
     "anbima": {
       "name": "ANBIMA — Quadro de Indicadores",
       "url": "https://www.anbima.com.br/informacoes/indicadores/",
-      "updatedAt": "09/12/2026 17:06"
+      "updatedAt": "10/12/2026 19:50"
     }
   },
   "macro": {
@@ -163,19 +163,15 @@
       "label": "Taxa Selic anualizada",
       "unit": "%",
       "latest": {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "value": 13.65
       },
       "previous": {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "value": 13.65
       },
       "change": 0,
       "history": [
-        {
-          "date": "2026-11-11",
-          "value": 13.65
-        },
         {
           "date": "2026-11-12",
           "value": 13.65
@@ -250,6 +246,10 @@
         },
         {
           "date": "2026-12-09",
+          "value": 13.65
+        },
+        {
+          "date": "2026-12-10",
           "value": 13.65
         }
       ]
@@ -545,26 +545,26 @@
   },
   "anbima": {
     "selicEstimate": {
-      "date": "09/12/2026",
+      "date": "10/12/2026",
       "value": 13.65,
       "label": "Estimativa Selic",
       "unit": "% a.a."
     },
     "selicBc": {
-      "date": "09/12/2026",
+      "date": "10/12/2026",
       "value": 13.65,
       "label": "Selic BCB",
       "unit": "% a.a."
     },
     "diB3": {
-      "date": "09/12/2026",
+      "date": "10/12/2026",
       "value": 13.65,
       "label": "DI-B3",
       "unit": "% a.a."
     },
     "dollarSell": {
-      "date": "09/12/2026",
-      "value": 5.6853,
+      "date": "10/12/2026",
+      "value": 5.7344,
       "label": "Dólar comercial venda",
       "unit": "R$/US$"
     },
@@ -576,7 +576,7 @@
     },
     "igpmProjection": {
       "date": null,
-      "value": 0.53,
+      "value": 0.91,
       "label": "IGP-M projetado",
       "unit": "%"
     }
@@ -587,8 +587,8 @@
       "market": "FIDC",
       "count": 4672,
       "latestMonth": "2026-12",
-      "offersInMonth": 2,
-      "volumeInMonth": 457000000.64
+      "offersInMonth": 3,
+      "volumeInMonth": 803500000.64
     },
     {
       "market": "FIAGRO",
@@ -624,7 +624,7 @@
         "evidence": [
           {
             "label": "IROP agregado",
-            "value": 54.96527777777777,
+            "value": 54.791666666666664,
             "source": "Metodologia Radar / CVM"
           },
           {
@@ -634,12 +634,12 @@
           },
           {
             "label": "IRBD",
-            "value": 53.47222222222223,
+            "value": 52.77777777777777,
             "source": "Metodologia Radar / CVM"
           },
           {
             "label": "IRCC",
-            "value": 27.64308883262174,
+            "value": 27.666068464652636,
             "source": "Metodologia Radar / CVM"
           }
         ],
@@ -760,11 +760,11 @@
         "headline": "Mercado em leitura intermediária",
         "statement": "Oferta primária e funding precisam ser lidos em conjunto antes de inferir expansão ou retração.",
         "scores": {
-          "IROP": 45.3125,
-          "IRBD": 43.75,
-          "IRCC": 10.287482155417967,
+          "IROP": 44.791666666666664,
+          "IRBD": 41.666666666666664,
+          "IRCC": 10.356421051510665,
           "IRFC": 30.86764705882353,
-          "IRPM": 40.97904411764706
+          "IRPM": 40.61446078431372
         },
         "bands": {
           "offer": "intermediário",
