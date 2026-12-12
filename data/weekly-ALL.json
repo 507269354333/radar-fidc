@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T04:25:31.376Z",
+  "generatedAt": "2026-12-12T04:13:16.360Z",
   "market": "ALL",
   "current": {
     "period": {
@@ -303,17 +303,17 @@
     "cvm": {
       "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
       "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-      "updatedAt": "2026-12-10T08:00:39.352693"
+      "updatedAt": "2026-12-11T08:00:42.059295"
     },
     "bcb": {
       "name": "Banco Central do Brasil — SGS",
       "url": "https://www.bcb.gov.br/estatisticas/indecoreestruturacao",
-      "updatedAt": "2026-12-11T04:25:30.910Z"
+      "updatedAt": "2026-12-12T04:13:15.887Z"
     },
     "anbima": {
       "name": "ANBIMA — Quadro de Indicadores",
       "url": "https://www.anbima.com.br/informacoes/indicadores/",
-      "updatedAt": "10/12/2026 19:50"
+      "updatedAt": "11/12/2026 15:44"
     }
   },
   "macro": {
@@ -322,19 +322,15 @@
       "label": "Taxa Selic anualizada",
       "unit": "%",
       "latest": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "value": 13.65
       },
       "previous": {
-        "date": "2026-12-09",
+        "date": "2026-12-10",
         "value": 13.65
       },
       "change": 0,
       "history": [
-        {
-          "date": "2026-11-12",
-          "value": 13.65
-        },
         {
           "date": "2026-11-13",
           "value": 13.65
@@ -409,6 +405,10 @@
         },
         {
           "date": "2026-12-10",
+          "value": 13.65
+        },
+        {
+          "date": "2026-12-11",
           "value": 13.65
         }
       ]
@@ -704,26 +704,26 @@
   },
   "anbima": {
     "selicEstimate": {
-      "date": "10/12/2026",
+      "date": "11/12/2026",
       "value": 13.65,
       "label": "Estimativa Selic",
       "unit": "% a.a."
     },
     "selicBc": {
-      "date": "10/12/2026",
+      "date": "11/12/2026",
       "value": 13.65,
       "label": "Selic BCB",
       "unit": "% a.a."
     },
     "diB3": {
-      "date": "10/12/2026",
+      "date": "11/12/2026",
       "value": 13.65,
       "label": "DI-B3",
       "unit": "% a.a."
     },
     "dollarSell": {
-      "date": "10/12/2026",
-      "value": 5.7344,
+      "date": "11/12/2026",
+      "value": 5.7407,
       "label": "Dólar comercial venda",
       "unit": "R$/US$"
     },
