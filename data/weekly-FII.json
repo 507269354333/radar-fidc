@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-12T04:13:16.348Z",
+  "generatedAt": "2026-12-15T08:40:29.812Z",
   "market": "FII",
   "current": {
     "period": {
-      "start": "2026-11-30",
-      "end": "2026-12-06"
+      "start": "2026-12-07",
+      "end": "2026-12-13"
     },
     "offers": 0,
     "offersWithVolume": 0,
@@ -24,8 +24,8 @@
   },
   "prior": {
     "period": {
-      "start": "2026-11-23",
-      "end": "2026-11-29"
+      "start": "2026-11-30",
+      "end": "2026-12-06"
     },
     "offers": 0,
     "offersWithVolume": 0,
@@ -49,11 +49,11 @@
   },
   "benchmarks": {
     "prior4Average": {
-      "offers": 6,
-      "volume": 774303747.3700001,
-      "leaders": 4,
-      "professionalShare": 0.5238095238095238,
-      "top3Concentration": 0.5535714285714286
+      "offers": 2.5,
+      "volume": 134378747.3675,
+      "leaders": 2.5,
+      "professionalShare": 0.34523809523809523,
+      "top3Concentration": 0.35714285714285715
     },
     "currentVsPrior4Average": {
       "offersPct": -100,
@@ -62,15 +62,6 @@
   },
   "history": {
     "weeks": [
-      {
-        "period": {
-          "start": "2026-10-12",
-          "end": "2026-10-18"
-        },
-        "offers": 2,
-        "volume": 619096000,
-        "leaders": 1
-      },
       {
         "period": {
           "start": "2026-10-19",
@@ -133,6 +124,15 @@
         "offers": 0,
         "volume": 0,
         "leaders": 0
+      },
+      {
+        "period": {
+          "start": "2026-12-07",
+          "end": "2026-12-13"
+        },
+        "offers": 0,
+        "volume": 0,
+        "leaders": 0
       }
     ]
   },
@@ -144,17 +144,17 @@
     "cvm": {
       "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
       "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-      "updatedAt": "2026-12-11T08:00:42.059295"
+      "updatedAt": "2026-12-14T08:01:28.379095"
     },
     "bcb": {
       "name": "Banco Central do Brasil — SGS",
       "url": "https://www.bcb.gov.br/estatisticas/indecoreestruturacao",
-      "updatedAt": "2026-12-12T04:13:15.887Z"
+      "updatedAt": "2026-12-15T08:40:29.173Z"
     },
     "anbima": {
       "name": "ANBIMA — Quadro de Indicadores",
       "url": "https://www.anbima.com.br/informacoes/indicadores/",
-      "updatedAt": "11/12/2026 15:44"
+      "updatedAt": "14/12/2026 14:46"
     }
   },
   "macro": {
@@ -163,19 +163,15 @@
       "label": "Taxa Selic anualizada",
       "unit": "%",
       "latest": {
-        "date": "2026-12-11",
+        "date": "2026-12-14",
         "value": 13.65
       },
       "previous": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "value": 13.65
       },
       "change": 0,
       "history": [
-        {
-          "date": "2026-11-13",
-          "value": 13.65
-        },
         {
           "date": "2026-11-16",
           "value": 13.65
@@ -250,6 +246,10 @@
         },
         {
           "date": "2026-12-11",
+          "value": 13.65
+        },
+        {
+          "date": "2026-12-14",
           "value": 13.65
         }
       ]
@@ -545,32 +545,32 @@
   },
   "anbima": {
     "selicEstimate": {
-      "date": "11/12/2026",
+      "date": "14/12/2026",
       "value": 13.65,
       "label": "Estimativa Selic",
       "unit": "% a.a."
     },
     "selicBc": {
-      "date": "11/12/2026",
+      "date": "14/12/2026",
       "value": 13.65,
       "label": "Selic BCB",
       "unit": "% a.a."
     },
     "diB3": {
-      "date": "11/12/2026",
+      "date": "14/12/2026",
       "value": 13.65,
       "label": "DI-B3",
       "unit": "% a.a."
     },
     "dollarSell": {
-      "date": "11/12/2026",
-      "value": 5.7407,
+      "date": "14/12/2026",
+      "value": 5.7686,
       "label": "Dólar comercial venda",
       "unit": "R$/US$"
     },
     "ipcaProjection": {
       "date": null,
-      "value": 0.34,
+      "value": 0.78,
       "label": "IPCA projetado",
       "unit": "%"
     },

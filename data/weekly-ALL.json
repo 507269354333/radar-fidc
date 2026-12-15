@@ -1,7 +1,127 @@
 {
-  "generatedAt": "2026-12-12T04:13:16.360Z",
+  "generatedAt": "2026-12-15T08:40:29.820Z",
   "market": "ALL",
   "current": {
+    "period": {
+      "start": "2026-12-07",
+      "end": "2026-12-13"
+    },
+    "offers": 3,
+    "offersWithVolume": 3,
+    "volume": 803500000.64,
+    "averageTicket": 267833333.54666665,
+    "leaders": 3,
+    "topLeaders": [
+      {
+        "name": "BANCO BRADESCO BBI S.A.",
+        "cnpj": "06.271.464/0001-19",
+        "count": 1,
+        "volume": 440000000
+      },
+      {
+        "name": "BANCO SANTANDER (BRASIL) S.A.",
+        "cnpj": "90.400.888/0001-42",
+        "count": 1,
+        "volume": 346500000
+      },
+      {
+        "name": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+        "cnpj": "62.285.390/0001-40",
+        "count": 1,
+        "volume": 17000000.64
+      }
+    ],
+    "topOffers": [
+      {
+        "id": "85fc9d268de018b2",
+        "market": "FIDC",
+        "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS CRÉDITO CONSIGNADO PRIVADO PAKETÁ II DE RESP LIMITADA",
+        "cnpj": "69.969.128/0001-64",
+        "registration": "28604",
+        "processNumber": "SRE/3621/2026",
+        "leader": "BANCO BRADESCO BBI S.A.",
+        "volume": 440000000,
+        "date": "2026-12-08",
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "publications": []
+      },
+      {
+        "id": "4dc223502a406898",
+        "market": "FIDC",
+        "name": "PARANA BANCO CONSIGNADO INSS V FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESP LIMITADA",
+        "cnpj": "69.740.980/0001-65",
+        "registration": "28705",
+        "processNumber": "SRE/3702/2026",
+        "leader": "BANCO SANTANDER (BRASIL) S.A.",
+        "volume": 346500000,
+        "date": "2026-12-09",
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "publications": []
+      },
+      {
+        "id": "9d822fd681e438bd",
+        "market": "FIDC",
+        "name": "CREDERE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+        "cnpj": "19.153.705/0001-77",
+        "registration": "28688",
+        "processNumber": "SRE/3947/2026",
+        "leader": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+        "volume": 17000000.64,
+        "date": "2026-12-08",
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "publications": []
+      }
+    ],
+    "byAudience": [
+      {
+        "name": "Profissional",
+        "count": 3
+      }
+    ],
+    "byRite": [
+      {
+        "name": "Automático",
+        "count": 3
+      }
+    ],
+    "byStatus": [
+      {
+        "name": "Registro Concedido",
+        "count": 3
+      }
+    ],
+    "byMarket": [
+      {
+        "name": "FIDC",
+        "count": 3
+      }
+    ],
+    "professionalShare": 1,
+    "top3Concentration": 1,
+    "busiestDays": [
+      {
+        "date": "2026-12-08",
+        "count": 2
+      },
+      {
+        "date": "2026-12-09",
+        "count": 1
+      }
+    ],
+    "themeSignals": [
+      {
+        "name": "Consignado",
+        "count": 2
+      }
+    ]
+  },
+  "prior": {
     "period": {
       "start": "2026-11-30",
       "end": "2026-12-06"
@@ -22,214 +142,25 @@
     "busiestDays": [],
     "themeSignals": []
   },
-  "prior": {
-    "period": {
-      "start": "2026-11-23",
-      "end": "2026-11-29"
-    },
-    "offers": 6,
-    "offersWithVolume": 5,
-    "volume": 1189999946.75,
-    "averageTicket": 237999989.35,
-    "leaders": 4,
-    "topLeaders": [
-      {
-        "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "cnpj": "04.845.753/0001-59",
-        "count": 3,
-        "volume": 1124999946.75
-      },
-      {
-        "name": "BANCO DAYCOVAL S.A.",
-        "cnpj": "62.232.889/0001-90",
-        "count": 1,
-        "volume": 50000000
-      },
-      {
-        "name": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-        "cnpj": "62.285.390/0001-40",
-        "count": 1,
-        "volume": 15000000
-      },
-      {
-        "name": "XP INVESTIMENTOS CCTVM S.A.",
-        "cnpj": "02.332.886/0001-04",
-        "count": 1,
-        "volume": 0
-      }
-    ],
-    "topOffers": [
-      {
-        "id": "b71dd22b340d7208",
-        "market": "FIDC",
-        "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS TURBI I DE RESPONSABILIDADE LIMITADA",
-        "cnpj": "49.936.440/0001-44",
-        "registration": "28402",
-        "processNumber": "SRE/3412/2026",
-        "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "volume": 500000000,
-        "date": "2026-11-25",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Oferta Encerrada",
-        "publications": []
-      },
-      {
-        "id": "7994e71a23f085f4",
-        "market": "FIDC",
-        "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS KINEA CRÉDITO ESTRUTURADO RESPONSABILIDADE LIMITADA",
-        "cnpj": "60.431.592/0001-28",
-        "registration": "28713",
-        "processNumber": "SRE/3696/2026",
-        "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "volume": 374999946.75,
-        "date": "2026-11-24",
-        "rite": "Automático",
-        "audience": "Qualificado",
-        "status": "Registro Concedido",
-        "publications": []
-      },
-      {
-        "id": "a4389d0c7f59fa5b",
-        "market": "FIAGRO",
-        "name": "GUANABARA - MKL FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO - RESP. LIMITADA",
-        "cnpj": "69.984.140/0001-48",
-        "registration": "28697",
-        "processNumber": "SRE/3686/2026",
-        "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "volume": 250000000,
-        "date": "2026-11-26",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Oferta Encerrada",
-        "publications": []
-      },
-      {
-        "id": "778f421a2b2d3d3c",
-        "market": "FIDC",
-        "name": "DAYCOVAL POUPA CLT FIDC RESPONSABILIDADE LIMITADA",
-        "cnpj": "69.291.382/0001-56",
-        "registration": "28696",
-        "processNumber": "SRE/3774/2026",
-        "leader": "BANCO DAYCOVAL S.A.",
-        "volume": 50000000,
-        "date": "2026-11-24",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "publications": []
-      },
-      {
-        "id": "c7e0a0d5bb3f0d32",
-        "market": "FIDC",
-        "name": "APG SAFIRA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE RESPONSABILIDADE LIMITADA",
-        "cnpj": "65.216.273/0001-13",
-        "registration": "28649",
-        "processNumber": "SRE/3794/2026",
-        "leader": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-        "volume": 15000000,
-        "date": "2026-11-25",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "publications": []
-      }
-    ],
-    "byAudience": [
-      {
-        "name": "Profissional",
-        "count": 5
-      },
-      {
-        "name": "Qualificado",
-        "count": 1
-      }
-    ],
-    "byRite": [
-      {
-        "name": "Automático",
-        "count": 6
-      }
-    ],
-    "byStatus": [
-      {
-        "name": "Registro Concedido",
-        "count": 3
-      },
-      {
-        "name": "Oferta Encerrada",
-        "count": 2
-      },
-      {
-        "name": "Oferta Revogada",
-        "count": 1
-      }
-    ],
-    "byMarket": [
-      {
-        "name": "FIDC",
-        "count": 5
-      },
-      {
-        "name": "FIAGRO",
-        "count": 1
-      }
-    ],
-    "professionalShare": 0.8333333333333334,
-    "top3Concentration": 0.8333333333333334,
-    "busiestDays": [
-      {
-        "date": "2026-11-24",
-        "count": 2
-      },
-      {
-        "date": "2026-11-25",
-        "count": 2
-      },
-      {
-        "date": "2026-11-26",
-        "count": 2
-      }
-    ],
-    "themeSignals": [
-      {
-        "name": "Agronegócio",
-        "count": 1
-      },
-      {
-        "name": "Consignado",
-        "count": 1
-      }
-    ]
-  },
   "changes": {
-    "offersPct": -100,
-    "volumePct": -100
+    "offersPct": null,
+    "volumePct": null
   },
   "benchmarks": {
     "prior4Average": {
-      "offers": 19.75,
-      "volume": 4803110907.425,
-      "leaders": 11,
-      "professionalShare": 0.8559185606060606,
-      "top3Concentration": 0.5618844696969697
+      "offers": 11.75,
+      "volume": 3967242734.055,
+      "leaders": 7.25,
+      "professionalShare": 0.6606060606060606,
+      "top3Concentration": 0.4446969696969697
     },
     "currentVsPrior4Average": {
-      "offersPct": -100,
-      "volumePct": -100
+      "offersPct": -74.46808510638297,
+      "volumePct": -79.74663879921646
     }
   },
   "history": {
     "weeks": [
-      {
-        "period": {
-          "start": "2026-10-12",
-          "end": "2026-10-18"
-        },
-        "offers": 32,
-        "volume": 5115907000.57,
-        "leaders": 16
-      },
       {
         "period": {
           "start": "2026-10-19",
@@ -292,28 +223,42 @@
         "offers": 0,
         "volume": 0,
         "leaders": 0
+      },
+      {
+        "period": {
+          "start": "2026-12-07",
+          "end": "2026-12-13"
+        },
+        "offers": 3,
+        "volume": 803500000.64,
+        "leaders": 3
       }
     ]
   },
   "observations": [
-    "Nenhuma oferta ALL com data de registro/requerimento foi identificada no período semanal selecionado."
+    "3 ofertas ALL identificadas na semana; não há base comparável suficiente para variação percentual.",
+    "Volume informado de R$ 803.500.001 em 3 ofertas com valor positivo; ticket médio de R$ 267.833.334.",
+    "Contra a média das quatro semanas anteriores, o volume ficou 79,7% abaixo e a quantidade de ofertas 74,5% abaixo.",
+    "BANCO BRADESCO BBI S.A. liderou por quantidade de registros (1); os três coordenadores mais presentes concentraram 100,0% das ofertas da semana.",
+    "100,0% das ofertas da semana foram destinadas a investidores profissionais, conforme o campo oficial de público-alvo.",
+    "Sinais de tema pela denominação dos veículos: Consignado (2). Esta leitura é indicativa e não substitui a estratégia descrita nos documentos da oferta."
   ],
   "methodology": "Semana fechada de segunda a domingo. São consideradas as datas oficiais usadas pelo Radar: registro e, quando ausente, requerimento/protocolo. Volumes semanais somam somente valores positivos informados na base CVM. O benchmark de 4 semanas usa as quatro semanas completas anteriores à semana analisada. Sinais de tema, quando exibidos, usam apenas termos da denominação e são marcados como indicativos.",
   "sources": {
     "cvm": {
       "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
       "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-      "updatedAt": "2026-12-11T08:00:42.059295"
+      "updatedAt": "2026-12-14T08:01:28.379095"
     },
     "bcb": {
       "name": "Banco Central do Brasil — SGS",
       "url": "https://www.bcb.gov.br/estatisticas/indecoreestruturacao",
-      "updatedAt": "2026-12-12T04:13:15.887Z"
+      "updatedAt": "2026-12-15T08:40:29.173Z"
     },
     "anbima": {
       "name": "ANBIMA — Quadro de Indicadores",
       "url": "https://www.anbima.com.br/informacoes/indicadores/",
-      "updatedAt": "11/12/2026 15:44"
+      "updatedAt": "14/12/2026 14:46"
     }
   },
   "macro": {
@@ -322,19 +267,15 @@
       "label": "Taxa Selic anualizada",
       "unit": "%",
       "latest": {
-        "date": "2026-12-11",
+        "date": "2026-12-14",
         "value": 13.65
       },
       "previous": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "value": 13.65
       },
       "change": 0,
       "history": [
-        {
-          "date": "2026-11-13",
-          "value": 13.65
-        },
         {
           "date": "2026-11-16",
           "value": 13.65
@@ -409,6 +350,10 @@
         },
         {
           "date": "2026-12-11",
+          "value": 13.65
+        },
+        {
+          "date": "2026-12-14",
           "value": 13.65
         }
       ]
@@ -704,32 +649,32 @@
   },
   "anbima": {
     "selicEstimate": {
-      "date": "11/12/2026",
+      "date": "14/12/2026",
       "value": 13.65,
       "label": "Estimativa Selic",
       "unit": "% a.a."
     },
     "selicBc": {
-      "date": "11/12/2026",
+      "date": "14/12/2026",
       "value": 13.65,
       "label": "Selic BCB",
       "unit": "% a.a."
     },
     "diB3": {
-      "date": "11/12/2026",
+      "date": "14/12/2026",
       "value": 13.65,
       "label": "DI-B3",
       "unit": "% a.a."
     },
     "dollarSell": {
-      "date": "11/12/2026",
-      "value": 5.7407,
+      "date": "14/12/2026",
+      "value": 5.7686,
       "label": "Dólar comercial venda",
       "unit": "R$/US$"
     },
     "ipcaProjection": {
       "date": null,
-      "value": 0.34,
+      "value": 0.78,
       "label": "IPCA projetado",
       "unit": "%"
     },

@@ -1,7 +1,28 @@
 {
-  "generatedAt": "2026-12-12T04:13:16.346Z",
+  "generatedAt": "2026-12-15T08:40:29.810Z",
   "market": "FIAGRO",
   "current": {
+    "period": {
+      "start": "2026-12-07",
+      "end": "2026-12-13"
+    },
+    "offers": 0,
+    "offersWithVolume": 0,
+    "volume": 0,
+    "averageTicket": null,
+    "leaders": 0,
+    "topLeaders": [],
+    "topOffers": [],
+    "byAudience": [],
+    "byRite": [],
+    "byStatus": [],
+    "byMarket": [],
+    "professionalShare": null,
+    "top3Concentration": null,
+    "busiestDays": [],
+    "themeSignals": []
+  },
+  "prior": {
     "period": {
       "start": "2026-11-30",
       "end": "2026-12-06"
@@ -22,91 +43,17 @@
     "busiestDays": [],
     "themeSignals": []
   },
-  "prior": {
-    "period": {
-      "start": "2026-11-23",
-      "end": "2026-11-29"
-    },
-    "offers": 1,
-    "offersWithVolume": 1,
-    "volume": 250000000,
-    "averageTicket": 250000000,
-    "leaders": 1,
-    "topLeaders": [
-      {
-        "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "cnpj": "04.845.753/0001-59",
-        "count": 1,
-        "volume": 250000000
-      }
-    ],
-    "topOffers": [
-      {
-        "id": "a4389d0c7f59fa5b",
-        "market": "FIAGRO",
-        "name": "GUANABARA - MKL FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO - RESP. LIMITADA",
-        "cnpj": "69.984.140/0001-48",
-        "registration": "28697",
-        "processNumber": "SRE/3686/2026",
-        "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "volume": 250000000,
-        "date": "2026-11-26",
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Oferta Encerrada",
-        "publications": []
-      }
-    ],
-    "byAudience": [
-      {
-        "name": "Profissional",
-        "count": 1
-      }
-    ],
-    "byRite": [
-      {
-        "name": "Automático",
-        "count": 1
-      }
-    ],
-    "byStatus": [
-      {
-        "name": "Oferta Encerrada",
-        "count": 1
-      }
-    ],
-    "byMarket": [
-      {
-        "name": "FIAGRO",
-        "count": 1
-      }
-    ],
-    "professionalShare": 1,
-    "top3Concentration": 1,
-    "busiestDays": [
-      {
-        "date": "2026-11-26",
-        "count": 1
-      }
-    ],
-    "themeSignals": [
-      {
-        "name": "Agronegócio",
-        "count": 1
-      }
-    ]
-  },
   "changes": {
-    "offersPct": -100,
-    "volumePct": -100
+    "offersPct": null,
+    "volumePct": null
   },
   "benchmarks": {
     "prior4Average": {
-      "offers": 2,
-      "volume": 3147750000,
-      "leaders": 1.75,
+      "offers": 1.75,
+      "volume": 3130250000,
+      "leaders": 1.5,
       "professionalShare": 0.75,
-      "top3Concentration": 1
+      "top3Concentration": 0.75
     },
     "currentVsPrior4Average": {
       "offersPct": -100,
@@ -115,15 +62,6 @@
   },
   "history": {
     "weeks": [
-      {
-        "period": {
-          "start": "2026-10-12",
-          "end": "2026-10-18"
-        },
-        "offers": 3,
-        "volume": 1810786000,
-        "leaders": 2
-      },
       {
         "period": {
           "start": "2026-10-19",
@@ -186,6 +124,15 @@
         "offers": 0,
         "volume": 0,
         "leaders": 0
+      },
+      {
+        "period": {
+          "start": "2026-12-07",
+          "end": "2026-12-13"
+        },
+        "offers": 0,
+        "volume": 0,
+        "leaders": 0
       }
     ]
   },
@@ -197,17 +144,17 @@
     "cvm": {
       "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
       "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-      "updatedAt": "2026-12-11T08:00:42.059295"
+      "updatedAt": "2026-12-14T08:01:28.379095"
     },
     "bcb": {
       "name": "Banco Central do Brasil — SGS",
       "url": "https://www.bcb.gov.br/estatisticas/indecoreestruturacao",
-      "updatedAt": "2026-12-12T04:13:15.887Z"
+      "updatedAt": "2026-12-15T08:40:29.173Z"
     },
     "anbima": {
       "name": "ANBIMA — Quadro de Indicadores",
       "url": "https://www.anbima.com.br/informacoes/indicadores/",
-      "updatedAt": "11/12/2026 15:44"
+      "updatedAt": "14/12/2026 14:46"
     }
   },
   "macro": {
@@ -216,19 +163,15 @@
       "label": "Taxa Selic anualizada",
       "unit": "%",
       "latest": {
-        "date": "2026-12-11",
+        "date": "2026-12-14",
         "value": 13.65
       },
       "previous": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "value": 13.65
       },
       "change": 0,
       "history": [
-        {
-          "date": "2026-11-13",
-          "value": 13.65
-        },
         {
           "date": "2026-11-16",
           "value": 13.65
@@ -303,6 +246,10 @@
         },
         {
           "date": "2026-12-11",
+          "value": 13.65
+        },
+        {
+          "date": "2026-12-14",
           "value": 13.65
         }
       ]
@@ -598,32 +545,32 @@
   },
   "anbima": {
     "selicEstimate": {
-      "date": "11/12/2026",
+      "date": "14/12/2026",
       "value": 13.65,
       "label": "Estimativa Selic",
       "unit": "% a.a."
     },
     "selicBc": {
-      "date": "11/12/2026",
+      "date": "14/12/2026",
       "value": 13.65,
       "label": "Selic BCB",
       "unit": "% a.a."
     },
     "diB3": {
-      "date": "11/12/2026",
+      "date": "14/12/2026",
       "value": 13.65,
       "label": "DI-B3",
       "unit": "% a.a."
     },
     "dollarSell": {
-      "date": "11/12/2026",
-      "value": 5.7407,
+      "date": "14/12/2026",
+      "value": 5.7686,
       "label": "Dólar comercial venda",
       "unit": "R$/US$"
     },
     "ipcaProjection": {
       "date": null,
-      "value": 0.34,
+      "value": 0.78,
       "label": "IPCA projetado",
       "unit": "%"
     },
