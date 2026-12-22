@@ -1,10 +1,10 @@
 {
   "market": "FIDC",
-  "generatedAt": "2026-12-21T20:15:12.820Z",
+  "generatedAt": "2026-12-22T17:58:41.889Z",
   "source": {
     "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "updatedAt": "2026-12-21T08:01:19.981715"
+    "updatedAt": "2026-12-22T12:15:49.813125"
   },
   "coordinators": [
     {
@@ -2313,7 +2313,7 @@
           "date": "2026-06-24",
           "rite": "Automático",
           "audience": "Profissional",
-          "status": "Registro Concedido",
+          "status": "Oferta Encerrada",
           "publications": []
         },
         {
@@ -4226,17 +4226,12 @@
       "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
       "cnpj": "04.845.753/0001-59",
       "stats12m": {
-        "offers": 20,
+        "offers": 21,
         "volume": 9989775005.75,
         "offersWithVolume": 19,
         "averageTicket": 525777631.8815789
       },
       "byMonth": [
-        {
-          "month": "2024-10",
-          "count": 2,
-          "volume": 455140000
-        },
         {
           "month": "2024-11",
           "count": 4,
@@ -4321,9 +4316,30 @@
           "month": "2026-11",
           "count": 7,
           "volume": 1250999946.75
+        },
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 0
         }
       ],
       "recentOffers": [
+        {
+          "id": "43bd87c791578656",
+          "market": "FIDC",
+          "name": "MEZZUS RECEBIVEIS DE CONSORCIO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS DE RESP LIMITADA",
+          "cnpj": "69.576.816/0001-64",
+          "registration": "29273",
+          "processNumber": "SRE/4194/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 0,
+          "date": "2026-12-21",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Aguardando Bookbuilding",
+          "publications": []
+        },
         {
           "id": "b71dd22b340d7208",
           "market": "FIDC",
@@ -4787,28 +4803,12 @@
           "audience": "Profissional",
           "status": "Oferta Encerrada",
           "publications": []
-        },
-        {
-          "id": "db03912f149a4ecf",
-          "market": "FIDC",
-          "name": "ITAÚ CRÉDITO ESTRUTURADO ALPES III CHAMADA DE CAPITAL FIDC RESPONSABILIDADE LIMITADA",
-          "cnpj": "62.014.120/0001-03",
-          "registration": "21756",
-          "processNumber": "SRE/2435/2025",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 300000000,
-          "date": "2025-08-08",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
         }
       ],
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 60,
+          "count": 61,
           "volume": 19365045005.75
         },
         {
@@ -10251,7 +10251,7 @@
         },
         {
           "market": "FII",
-          "count": 148,
+          "count": 149,
           "volume": 73288767466.95001
         }
       ]
@@ -19693,11 +19693,6 @@
           "volume": 5000000
         },
         {
-          "month": "2025-12",
-          "count": 1,
-          "volume": 500000000
-        },
-        {
           "month": "2026-06",
           "count": 1,
           "volume": 16000000
@@ -19736,22 +19731,6 @@
           "leaderCnpj": "13.673.855/0001-25",
           "volume": 16000000,
           "date": "2026-06-18",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "c04c78ade50233ec",
-          "market": "FIDC",
-          "name": "MCP FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE RESPONSABILIDADE LIMITADA",
-          "cnpj": "62.682.486/0001-42",
-          "registration": "24167",
-          "processNumber": "SRE/4544/2025",
-          "leader": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "13.673.855/0001-25",
-          "volume": 500000000,
-          "date": "2025-12-26",
           "rite": "Automático",
           "audience": "Profissional",
           "status": "Oferta Encerrada",
@@ -20354,8 +20333,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 24,
-          "volume": 1235961288.27
+          "count": 23,
+          "volume": 735961288.27
         },
         {
           "market": "FIAGRO",

@@ -1,25 +1,25 @@
 {
   "source": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
   "sourceUrl": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-  "sourceUpdatedAt": "2026-12-21T08:01:19.981715",
+  "sourceUpdatedAt": "2026-12-22T12:15:49.813125",
   "market": "FIDC",
   "count": 4672,
   "analytics": {
     "latestMonth": "2026-12",
-    "offersInMonth": 3,
+    "offersInMonth": 4,
     "volumeInMonth": 803500000.64,
     "offersWithVolumeInMonth": 3,
-    "leadersInMonth": 3,
+    "leadersInMonth": 4,
     "byRite": [
       {
         "name": "Automático",
-        "count": 3
+        "count": 4
       }
     ],
     "byAudience": [
       {
         "name": "Profissional",
-        "count": 3
+        "count": 4
       }
     ],
     "topLeaders": [
@@ -40,6 +40,12 @@
         "cnpj": "62.285.390/0001-40",
         "count": 1,
         "volume": 17000000.64
+      },
+      {
+        "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+        "cnpj": "04.845.753/0001-59",
+        "count": 1,
+        "volume": 0
       }
     ],
     "byMonth": [
@@ -75,9 +81,9 @@
       },
       {
         "month": "2025-12",
-        "count": 162,
-        "volume": 16020862614.84,
-        "withVolume": 162
+        "count": 161,
+        "volume": 15520862614.84,
+        "withVolume": 161
       },
       {
         "month": "2026-01",
@@ -147,13 +153,13 @@
       },
       {
         "month": "2026-12",
-        "count": 3,
+        "count": 4,
         "volume": 803500000.64,
         "withVolume": 3
       }
     ],
     "trailing12": {
-      "offers": 699,
+      "offers": 700,
       "volume": 75896647963.1,
       "offersWithVolume": 697,
       "leaders": 56,
@@ -203,7 +209,7 @@
         {
           "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
           "cnpj": "04.845.753/0001-59",
-          "count": 20,
+          "count": 21,
           "volume": 9989775005.75
         },
         {
@@ -286,6 +292,30 @@
       ]
     },
     "latestOffers": [
+      {
+        "id": "43bd87c791578656",
+        "market": "FIDC",
+        "name": "MEZZUS RECEBIVEIS DE CONSORCIO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS DE RESP LIMITADA",
+        "cnpj": "69.576.816/0001-64",
+        "registration": "29273",
+        "processNumber": "SRE/4194/2026",
+        "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+        "leaderCnpj": "04.845.753/0001-59",
+        "volume": 0,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Aguardando Bookbuilding",
+        "date": "2026-12-21",
+        "dateBasis": "requerimento",
+        "securities": [
+          "Cotas de FIDC"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
       {
         "id": "4dc223502a406898",
         "market": "FIDC",
@@ -621,33 +651,9 @@
         "sourceFile": "oferta_resolucao_160.csv",
         "sourceRows": 1,
         "distinctComponents": 1
-      },
-      {
-        "id": "e3bd0e93cbc02938",
-        "market": "FIDC",
-        "name": "CHIMERA ALTERNATIVE ASSETS XII SR FUNDO DE INVESTIMENTO EM COTAS DE FIDC RESP LIMITADA",
-        "cnpj": "61.085.704/0001-07",
-        "registration": "28695",
-        "processNumber": "SRE/3681/2026",
-        "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-        "leaderCnpj": "22.610.500/0001-88",
-        "volume": 50000000,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "date": "2026-11-13",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FIDC"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
       }
     ]
   },
   "methodology": "Ofertas FIDC identificadas exclusivamente pelos campos oficiais de tipo de fundo/ativo/valor mobiliário da CVM. FIAGRO prevalece sobre classificações históricas FIAGRO-FIDC/FII. Linhas de classes ou séries são consolidadas pelo número oficial da oferta ou processo; volumes somam somente componentes distintos.",
-  "updatedAt": "2026-12-21T20:15:12.762Z"
+  "updatedAt": "2026-12-22T17:58:41.846Z"
 }
