@@ -1,10 +1,10 @@
 {
   "market": "FIAGRO",
-  "generatedAt": "2026-12-22T17:58:41.890Z",
+  "generatedAt": "2026-12-23T17:54:41.859Z",
   "source": {
     "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "updatedAt": "2026-12-22T12:15:49.813125"
+    "updatedAt": "2026-12-23T08:00:41.786356"
   },
   "coordinators": [
     {
@@ -12,7 +12,7 @@
       "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
       "cnpj": "04.845.753/0001-59",
       "stats12m": {
-        "offers": 13,
+        "offers": 14,
         "volume": 5241284000,
         "offersWithVolume": 13,
         "averageTicket": 403175692.3076923
@@ -72,9 +72,30 @@
           "month": "2026-11",
           "count": 4,
           "volume": 2310000000
+        },
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 0
         }
       ],
       "recentOffers": [
+        {
+          "id": "d3e012ed1e9a87da",
+          "market": "FIAGRO",
+          "name": "COPLACANA FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO RESPONSABILIDADE LIMITADA",
+          "cnpj": "70.165.633/0001-35",
+          "registration": "29271",
+          "processNumber": "SRE/4200/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 0,
+          "date": "2026-12-22",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Aguardando Bookbuilding",
+          "publications": []
+        },
         {
           "id": "a4389d0c7f59fa5b",
           "market": "FIAGRO",
@@ -367,12 +388,12 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 61,
+          "count": 62,
           "volume": 19365045005.75
         },
         {
           "market": "FIAGRO",
-          "count": 18,
+          "count": 19,
           "volume": 5976284000
         },
         {
@@ -388,9 +409,9 @@
       "cnpj": "62.232.889/0001-90",
       "stats12m": {
         "offers": 11,
-        "volume": 816327400,
+        "volume": 829327400,
         "offersWithVolume": 11,
-        "averageTicket": 74211581.81818181
+        "averageTicket": 75393400
       },
       "byMonth": [
         {
@@ -467,9 +488,30 @@
           "month": "2026-10",
           "count": 4,
           "volume": 284015000
+        },
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 85000000
         }
       ],
       "recentOffers": [
+        {
+          "id": "2a2786f405cc8760",
+          "market": "FIAGRO",
+          "name": "AGRO CRÉDITO AGRÍCOLA II FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO - RESPONSABILI",
+          "cnpj": "68.932.034/0001-58",
+          "registration": "29292",
+          "processNumber": "SRE/4210/2026",
+          "leader": "BANCO DAYCOVAL S.A.",
+          "leaderCnpj": "62.232.889/0001-90",
+          "volume": 85000000,
+          "date": "2026-12-22",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "9391a77ecf39bf8a",
           "market": "FIAGRO",
@@ -815,8 +857,8 @@
         },
         {
           "market": "FIAGRO",
-          "count": 21,
-          "volume": 1819127400
+          "count": 22,
+          "volume": 1904127400
         },
         {
           "market": "FII",
@@ -1100,7 +1142,7 @@
         },
         {
           "market": "FII",
-          "count": 149,
+          "count": 150,
           "volume": 73288767466.95001
         }
       ]
@@ -1110,10 +1152,10 @@
       "name": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
       "cnpj": "59.281.253/0001-23",
       "stats12m": {
-        "offers": 7,
-        "volume": 995000465.44,
-        "offersWithVolume": 7,
-        "averageTicket": 142142923.63428572
+        "offers": 5,
+        "volume": 525000465.44,
+        "offersWithVolume": 5,
+        "averageTicket": 105000093.088
       },
       "byMonth": [
         {
@@ -1384,10 +1426,10 @@
       "name": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
       "cnpj": "22.610.500/0001-88",
       "stats12m": {
-        "offers": 7,
-        "volume": 159250000,
-        "offersWithVolume": 7,
-        "averageTicket": 22750000
+        "offers": 5,
+        "volume": 115250000,
+        "offersWithVolume": 5,
+        "averageTicket": 23050000
       },
       "byMonth": [
         {
@@ -1792,173 +1834,14 @@
       ]
     },
     {
-      "key": "CNPJ:28650236000192",
-      "name": "GALAPAGOS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. - GLPG DTVM",
-      "cnpj": "28.650.236/0001-92",
-      "stats12m": {
-        "offers": 6,
-        "volume": 220000186.17999998,
-        "offersWithVolume": 6,
-        "averageTicket": 36666697.696666665
-      },
-      "byMonth": [
-        {
-          "month": "2023-04",
-          "count": 1,
-          "volume": 100000000
-        },
-        {
-          "month": "2025-12",
-          "count": 3,
-          "volume": 120000186.17999999
-        },
-        {
-          "month": "2026-09",
-          "count": 3,
-          "volume": 100000000
-        }
-      ],
-      "recentOffers": [
-        {
-          "id": "985067df394484ef",
-          "market": "FIAGRO",
-          "name": "NPL AGRO FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO RESPONSABILIDADE LIMITADA",
-          "cnpj": "69.119.359/0001-89",
-          "registration": "27916",
-          "processNumber": "SRE/2969/2026",
-          "leader": "GALAPAGOS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. - GLPG DTVM",
-          "leaderCnpj": "28.650.236/0001-92",
-          "volume": 70000000,
-          "date": "2026-09-15",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "de4f2ed157cdc21e",
-          "market": "FIAGRO",
-          "name": "NPL AGRO FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO RESPONSABILIDADE LIMITADA",
-          "cnpj": "69.119.359/0001-89",
-          "registration": "27918",
-          "processNumber": "SRE/2970/2026",
-          "leader": "GALAPAGOS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. - GLPG DTVM",
-          "leaderCnpj": "28.650.236/0001-92",
-          "volume": 10000000,
-          "date": "2026-09-15",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "f45451bc7691f024",
-          "market": "FIAGRO",
-          "name": "NPL AGRO FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO RESPONSABILIDADE LIMITADA",
-          "cnpj": "69.119.359/0001-89",
-          "registration": "27921",
-          "processNumber": "SRE/2971/2026",
-          "leader": "GALAPAGOS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. - GLPG DTVM",
-          "leaderCnpj": "28.650.236/0001-92",
-          "volume": 20000000,
-          "date": "2026-09-15",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "c9730dc8a748834a",
-          "market": "FIAGRO",
-          "name": "FIAGRO CENTRO-OESTE - RESPONSABILIDADE LIMITADA",
-          "cnpj": "63.868.204/0001-69",
-          "registration": "23776",
-          "processNumber": "SRE/4181/2025",
-          "leader": "GLPG DTVM",
-          "leaderCnpj": "28.650.236/0001-92",
-          "volume": 6000000,
-          "date": "2025-12-11",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "9048a7f224c790b7",
-          "market": "FIAGRO",
-          "name": "FIAGRO CENTRO-OESTE - RESPONSABILIDADE LIMITADA",
-          "cnpj": "63.868.204/0001-69",
-          "registration": "23778",
-          "processNumber": "SRE/4183/2025",
-          "leader": "GLPG DTVM",
-          "leaderCnpj": "28.650.236/0001-92",
-          "volume": 74600130.21,
-          "date": "2025-12-11",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "bf771244ff4b4260",
-          "market": "FIAGRO",
-          "name": "FIAGRO CENTRO-OESTE - RESPONSABILIDADE LIMITADA",
-          "cnpj": "63.868.204/0001-69",
-          "registration": "23779",
-          "processNumber": "SRE/4184/2025",
-          "leader": "GLPG DTVM",
-          "leaderCnpj": "28.650.236/0001-92",
-          "volume": 39400055.97,
-          "date": "2025-12-11",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "86a5c1da04ea1a2c",
-          "market": "FIAGRO",
-          "name": "GALAPAGOS FOF INFRA FUNDO DE INVESTIMENTO EM PARTICIPAÇÕES EM INFRAESTRUTURA",
-          "cnpj": "50.284.286/0001-52",
-          "registration": "1373",
-          "processNumber": "SRE/0656/2023",
-          "leader": "BS2 DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "28.650.236/0001-92",
-          "volume": 100000000,
-          "date": "2023-04-17",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        }
-      ],
-      "byMarket": [
-        {
-          "market": "FIDC",
-          "count": 33,
-          "volume": 2378000390.5299997
-        },
-        {
-          "market": "FIAGRO",
-          "count": 7,
-          "volume": 320000186.17999995
-        },
-        {
-          "market": "FII",
-          "count": 19,
-          "volume": 1105738496.75
-        }
-      ]
-    },
-    {
       "key": "CNPJ:62285390000140",
       "name": "SINGULARE CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
       "cnpj": "62.285.390/0001-40",
       "stats12m": {
-        "offers": 4,
-        "volume": 791068282.63,
-        "offersWithVolume": 4,
-        "averageTicket": 197767070.6575
+        "offers": 3,
+        "volume": 783068281.55,
+        "offersWithVolume": 3,
+        "averageTicket": 261022760.51666665
       },
       "byMonth": [
         {
@@ -2155,10 +2038,10 @@
       "name": "BANCO VOTORANTIM S.A.",
       "cnpj": "59.588.111/0001-03",
       "stats12m": {
-        "offers": 4,
-        "volume": 356652000,
-        "offersWithVolume": 4,
-        "averageTicket": 89163000
+        "offers": 3,
+        "volume": 292900000,
+        "offersWithVolume": 3,
+        "averageTicket": 97633333.33333333
       },
       "byMonth": [
         {
@@ -2367,6 +2250,165 @@
       ]
     },
     {
+      "key": "CNPJ:28650236000192",
+      "name": "GALAPAGOS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. - GLPG DTVM",
+      "cnpj": "28.650.236/0001-92",
+      "stats12m": {
+        "offers": 3,
+        "volume": 100000000,
+        "offersWithVolume": 3,
+        "averageTicket": 33333333.333333332
+      },
+      "byMonth": [
+        {
+          "month": "2023-04",
+          "count": 1,
+          "volume": 100000000
+        },
+        {
+          "month": "2025-12",
+          "count": 3,
+          "volume": 120000186.17999999
+        },
+        {
+          "month": "2026-09",
+          "count": 3,
+          "volume": 100000000
+        }
+      ],
+      "recentOffers": [
+        {
+          "id": "985067df394484ef",
+          "market": "FIAGRO",
+          "name": "NPL AGRO FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO RESPONSABILIDADE LIMITADA",
+          "cnpj": "69.119.359/0001-89",
+          "registration": "27916",
+          "processNumber": "SRE/2969/2026",
+          "leader": "GALAPAGOS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. - GLPG DTVM",
+          "leaderCnpj": "28.650.236/0001-92",
+          "volume": 70000000,
+          "date": "2026-09-15",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "de4f2ed157cdc21e",
+          "market": "FIAGRO",
+          "name": "NPL AGRO FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO RESPONSABILIDADE LIMITADA",
+          "cnpj": "69.119.359/0001-89",
+          "registration": "27918",
+          "processNumber": "SRE/2970/2026",
+          "leader": "GALAPAGOS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. - GLPG DTVM",
+          "leaderCnpj": "28.650.236/0001-92",
+          "volume": 10000000,
+          "date": "2026-09-15",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "f45451bc7691f024",
+          "market": "FIAGRO",
+          "name": "NPL AGRO FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO RESPONSABILIDADE LIMITADA",
+          "cnpj": "69.119.359/0001-89",
+          "registration": "27921",
+          "processNumber": "SRE/2971/2026",
+          "leader": "GALAPAGOS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. - GLPG DTVM",
+          "leaderCnpj": "28.650.236/0001-92",
+          "volume": 20000000,
+          "date": "2026-09-15",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "c9730dc8a748834a",
+          "market": "FIAGRO",
+          "name": "FIAGRO CENTRO-OESTE - RESPONSABILIDADE LIMITADA",
+          "cnpj": "63.868.204/0001-69",
+          "registration": "23776",
+          "processNumber": "SRE/4181/2025",
+          "leader": "GLPG DTVM",
+          "leaderCnpj": "28.650.236/0001-92",
+          "volume": 6000000,
+          "date": "2025-12-11",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "9048a7f224c790b7",
+          "market": "FIAGRO",
+          "name": "FIAGRO CENTRO-OESTE - RESPONSABILIDADE LIMITADA",
+          "cnpj": "63.868.204/0001-69",
+          "registration": "23778",
+          "processNumber": "SRE/4183/2025",
+          "leader": "GLPG DTVM",
+          "leaderCnpj": "28.650.236/0001-92",
+          "volume": 74600130.21,
+          "date": "2025-12-11",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "bf771244ff4b4260",
+          "market": "FIAGRO",
+          "name": "FIAGRO CENTRO-OESTE - RESPONSABILIDADE LIMITADA",
+          "cnpj": "63.868.204/0001-69",
+          "registration": "23779",
+          "processNumber": "SRE/4184/2025",
+          "leader": "GLPG DTVM",
+          "leaderCnpj": "28.650.236/0001-92",
+          "volume": 39400055.97,
+          "date": "2025-12-11",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "86a5c1da04ea1a2c",
+          "market": "FIAGRO",
+          "name": "GALAPAGOS FOF INFRA FUNDO DE INVESTIMENTO EM PARTICIPAÇÕES EM INFRAESTRUTURA",
+          "cnpj": "50.284.286/0001-52",
+          "registration": "1373",
+          "processNumber": "SRE/0656/2023",
+          "leader": "BS2 DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "28.650.236/0001-92",
+          "volume": 100000000,
+          "date": "2023-04-17",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        }
+      ],
+      "byMarket": [
+        {
+          "market": "FIDC",
+          "count": 33,
+          "volume": 2378000390.5299997
+        },
+        {
+          "market": "FIAGRO",
+          "count": 7,
+          "volume": 320000186.17999995
+        },
+        {
+          "market": "FII",
+          "count": 19,
+          "volume": 1105738496.75
+        }
+      ]
+    },
+    {
       "key": "CNPJ:46482072000113",
       "name": "BTG PACTUAL INVESTMENT BANKING LTDA.",
       "cnpj": "46.482.072/0001-13",
@@ -2462,122 +2504,6 @@
       ]
     },
     {
-      "key": "CNPJ:33644196000106",
-      "name": "BANCO FATOR S/A",
-      "cnpj": "33.644.196/0001-06",
-      "stats12m": {
-        "offers": 2,
-        "volume": 549179000,
-        "offersWithVolume": 2,
-        "averageTicket": 274589500
-      },
-      "byMonth": [
-        {
-          "month": "2023-04",
-          "count": 1,
-          "volume": 100000000
-        },
-        {
-          "month": "2024-10",
-          "count": 1,
-          "volume": 120000000
-        },
-        {
-          "month": "2025-12",
-          "count": 1,
-          "volume": 27000000
-        },
-        {
-          "month": "2026-10",
-          "count": 1,
-          "volume": 522179000
-        }
-      ],
-      "recentOffers": [
-        {
-          "id": "8d0abd493f029762",
-          "market": "FIAGRO",
-          "name": "CASTANHEIRAS FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO - FIAGRO",
-          "cnpj": "65.567.347/0001-66",
-          "registration": "28440",
-          "processNumber": "SRE/3468/2026",
-          "leader": "BANCO FATOR S/A",
-          "leaderCnpj": "33.644.196/0001-06",
-          "volume": 522179000,
-          "date": "2026-10-23",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "d3e2d146d45e1626",
-          "market": "FIAGRO",
-          "name": "FLORINDO AGRO FIAGRO RESPONSABILIDADE LIMITADA",
-          "cnpj": "64.027.610/0001-61",
-          "registration": "23941",
-          "processNumber": "SRE/4396/2025",
-          "leader": "BANCO FATOR S/A",
-          "leaderCnpj": "33.644.196/0001-06",
-          "volume": 27000000,
-          "date": "2025-12-19",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "fd73d0f27086d20b",
-          "market": "FIAGRO",
-          "name": "PONTO RURAL FIAGRO - DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "57.131.490/0001-82",
-          "registration": "17629",
-          "processNumber": "SRE/3053/2024",
-          "leader": "BANCO FATOR S/A",
-          "leaderCnpj": "33.644.196/0001-06",
-          "volume": 120000000,
-          "date": "2024-10-02",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "a6d4e64a7168258b",
-          "market": "FIAGRO",
-          "name": "AGRICONNECTION FIAGRO - DIREITOS CREDITÓRIOS",
-          "cnpj": "50.089.559/0001-08",
-          "registration": "1429",
-          "processNumber": "SRE/0699/2023",
-          "leader": "BANCO FATOR S/A",
-          "leaderCnpj": "33.644.196/0001-06",
-          "volume": 100000000,
-          "date": "2023-04-20",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Oferta Encerrada",
-          "publications": []
-        }
-      ],
-      "byMarket": [
-        {
-          "market": "FIDC",
-          "count": 8,
-          "volume": 631589282.59
-        },
-        {
-          "market": "FIAGRO",
-          "count": 4,
-          "volume": 769179000
-        },
-        {
-          "market": "FII",
-          "count": 8,
-          "volume": 1208577439
-        }
-      ]
-    },
-    {
       "key": "CNPJ:55440852000191",
       "name": "MIVE CAPITAL MARKETS LTDA",
       "cnpj": "55.440.852/0001-91",
@@ -2648,143 +2574,6 @@
           "market": "FII",
           "count": 1,
           "volume": 125000000
-        }
-      ]
-    },
-    {
-      "key": "CNPJ:00806535000154",
-      "name": "PLANNER CORRETORA DE VALORES S.A.",
-      "cnpj": "00.806.535/0001-54",
-      "stats12m": {
-        "offers": 2,
-        "volume": 130000943,
-        "offersWithVolume": 2,
-        "averageTicket": 65000471.5
-      },
-      "byMonth": [
-        {
-          "month": "2023-05",
-          "count": 1,
-          "volume": 80000000
-        },
-        {
-          "month": "2025-01",
-          "count": 1,
-          "volume": 2500000
-        },
-        {
-          "month": "2025-03",
-          "count": 1,
-          "volume": 10000000
-        },
-        {
-          "month": "2025-12",
-          "count": 1,
-          "volume": 100000000
-        },
-        {
-          "month": "2026-10",
-          "count": 1,
-          "volume": 30000943
-        }
-      ],
-      "recentOffers": [
-        {
-          "id": "3788c7b2ef28c2cc",
-          "market": "FIAGRO",
-          "name": "FORTUNE CARBON REMOVAL FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO",
-          "cnpj": "63.550.475/0001-71",
-          "registration": "28164",
-          "processNumber": "SRE/3198/2026",
-          "leader": "PLANNER CORRETORA DE VALORES S.A.",
-          "leaderCnpj": "00.806.535/0001-54",
-          "volume": 30000943,
-          "date": "2026-10-01",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "da5ac33a93aa2746",
-          "market": "FIAGRO",
-          "name": "FORTUNE CARBON REMOVAL FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO",
-          "cnpj": "63.550.475/0001-71",
-          "registration": "24179",
-          "processNumber": "SRE/4563/2025",
-          "leader": "PLANNER CORRETORA DE VALORES S.A.",
-          "leaderCnpj": "00.806.535/0001-54",
-          "volume": 100000000,
-          "date": "2025-12-29",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "91182affbab92aa6",
-          "market": "FIAGRO",
-          "name": "MINAS AGRO FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO - FIAGRO - IMOBILIARIO - RES",
-          "cnpj": "59.693.395/0001-06",
-          "registration": "19844",
-          "processNumber": "SRE/0743/2025",
-          "leader": "PLANNER CORRETORA DE VALORES S.A.",
-          "leaderCnpj": "00.806.535/0001-54",
-          "volume": 10000000,
-          "date": "2025-03-17",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "a2891e63a8a559d4",
-          "market": "FIAGRO",
-          "name": "DOLOMONTI FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONGÓCIO - FIAGRO - PARTICIPAÇÕES",
-          "cnpj": "58.493.223/0001-18",
-          "registration": "19168",
-          "processNumber": "SRE/0136/2025",
-          "leader": "PLANNER CORRETORA DE VALORES S.A.",
-          "leaderCnpj": "00.806.535/0001-54",
-          "volume": 2500000,
-          "date": "2025-01-16",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "32676ca7a3657399",
-          "market": "FIAGRO",
-          "name": "AGILE INVESTE DESENVOLVIMENTO FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-          "cnpj": "49.640.601/0001-58",
-          "registration": "1796",
-          "processNumber": "SRE/1012/2023",
-          "leader": "PLANNER CORRETORA DE VALORES SA",
-          "leaderCnpj": "00.806.535/0001-54",
-          "volume": 80000000,
-          "date": "2023-05-29",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        }
-      ],
-      "byMarket": [
-        {
-          "market": "FIDC",
-          "count": 177,
-          "volume": 5146819826.01
-        },
-        {
-          "market": "FIAGRO",
-          "count": 5,
-          "volume": 222500943
-        },
-        {
-          "market": "FII",
-          "count": 37,
-          "volume": 3477211750.81
         }
       ]
     },
@@ -2954,6 +2743,122 @@
           "market": "FII",
           "count": 0,
           "volume": 0
+        }
+      ]
+    },
+    {
+      "key": "CNPJ:33644196000106",
+      "name": "BANCO FATOR S/A",
+      "cnpj": "33.644.196/0001-06",
+      "stats12m": {
+        "offers": 1,
+        "volume": 522179000,
+        "offersWithVolume": 1,
+        "averageTicket": 522179000
+      },
+      "byMonth": [
+        {
+          "month": "2023-04",
+          "count": 1,
+          "volume": 100000000
+        },
+        {
+          "month": "2024-10",
+          "count": 1,
+          "volume": 120000000
+        },
+        {
+          "month": "2025-12",
+          "count": 1,
+          "volume": 27000000
+        },
+        {
+          "month": "2026-10",
+          "count": 1,
+          "volume": 522179000
+        }
+      ],
+      "recentOffers": [
+        {
+          "id": "8d0abd493f029762",
+          "market": "FIAGRO",
+          "name": "CASTANHEIRAS FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO - FIAGRO",
+          "cnpj": "65.567.347/0001-66",
+          "registration": "28440",
+          "processNumber": "SRE/3468/2026",
+          "leader": "BANCO FATOR S/A",
+          "leaderCnpj": "33.644.196/0001-06",
+          "volume": 522179000,
+          "date": "2026-10-23",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "d3e2d146d45e1626",
+          "market": "FIAGRO",
+          "name": "FLORINDO AGRO FIAGRO RESPONSABILIDADE LIMITADA",
+          "cnpj": "64.027.610/0001-61",
+          "registration": "23941",
+          "processNumber": "SRE/4396/2025",
+          "leader": "BANCO FATOR S/A",
+          "leaderCnpj": "33.644.196/0001-06",
+          "volume": 27000000,
+          "date": "2025-12-19",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "fd73d0f27086d20b",
+          "market": "FIAGRO",
+          "name": "PONTO RURAL FIAGRO - DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "57.131.490/0001-82",
+          "registration": "17629",
+          "processNumber": "SRE/3053/2024",
+          "leader": "BANCO FATOR S/A",
+          "leaderCnpj": "33.644.196/0001-06",
+          "volume": 120000000,
+          "date": "2024-10-02",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "a6d4e64a7168258b",
+          "market": "FIAGRO",
+          "name": "AGRICONNECTION FIAGRO - DIREITOS CREDITÓRIOS",
+          "cnpj": "50.089.559/0001-08",
+          "registration": "1429",
+          "processNumber": "SRE/0699/2023",
+          "leader": "BANCO FATOR S/A",
+          "leaderCnpj": "33.644.196/0001-06",
+          "volume": 100000000,
+          "date": "2023-04-20",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Oferta Encerrada",
+          "publications": []
+        }
+      ],
+      "byMarket": [
+        {
+          "market": "FIDC",
+          "count": 8,
+          "volume": 631589282.59
+        },
+        {
+          "market": "FIAGRO",
+          "count": 4,
+          "volume": 769179000
+        },
+        {
+          "market": "FII",
+          "count": 8,
+          "volume": 1208577439
         }
       ]
     },
@@ -3333,168 +3238,120 @@
       ]
     },
     {
-      "key": "CNPJ:13673855000125",
-      "name": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "cnpj": "13.673.855/0001-25",
+      "key": "CNPJ:00806535000154",
+      "name": "PLANNER CORRETORA DE VALORES S.A.",
+      "cnpj": "00.806.535/0001-54",
       "stats12m": {
         "offers": 1,
-        "volume": 30000000,
+        "volume": 30000943,
         "offersWithVolume": 1,
-        "averageTicket": 30000000
+        "averageTicket": 30000943
       },
       "byMonth": [
         {
-          "month": "2023-07",
-          "count": 1,
-          "volume": 51652390.68
-        },
-        {
-          "month": "2023-10",
+          "month": "2023-05",
           "count": 1,
           "volume": 80000000
         },
         {
-          "month": "2024-06",
+          "month": "2025-01",
           "count": 1,
-          "volume": 30000000
+          "volume": 2500000
         },
         {
-          "month": "2025-08",
-          "count": 4,
-          "volume": 175500000
+          "month": "2025-03",
+          "count": 1,
+          "volume": 10000000
         },
         {
           "month": "2025-12",
           "count": 1,
-          "volume": 30000000
+          "volume": 100000000
+        },
+        {
+          "month": "2026-10",
+          "count": 1,
+          "volume": 30000943
         }
       ],
       "recentOffers": [
         {
-          "id": "ec50804b30b18f94",
+          "id": "3788c7b2ef28c2cc",
           "market": "FIAGRO",
-          "name": "INSUMOS MILENIO TERRAMAGNA FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS FIAGRO - DC",
-          "cnpj": "43.616.501/0001-00",
-          "registration": "23761",
-          "processNumber": "SRE/4172/2025",
-          "leader": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "13.673.855/0001-25",
-          "volume": 30000000,
-          "date": "2025-12-11",
+          "name": "FORTUNE CARBON REMOVAL FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO",
+          "cnpj": "63.550.475/0001-71",
+          "registration": "28164",
+          "processNumber": "SRE/3198/2026",
+          "leader": "PLANNER CORRETORA DE VALORES S.A.",
+          "leaderCnpj": "00.806.535/0001-54",
+          "volume": 30000943,
+          "date": "2026-10-01",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "da5ac33a93aa2746",
+          "market": "FIAGRO",
+          "name": "FORTUNE CARBON REMOVAL FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO",
+          "cnpj": "63.550.475/0001-71",
+          "registration": "24179",
+          "processNumber": "SRE/4563/2025",
+          "leader": "PLANNER CORRETORA DE VALORES S.A.",
+          "leaderCnpj": "00.806.535/0001-54",
+          "volume": 100000000,
+          "date": "2025-12-29",
           "rite": "Automático",
           "audience": "Profissional",
           "status": "Oferta Encerrada",
           "publications": []
         },
         {
-          "id": "2c4574e4c524cb80",
+          "id": "91182affbab92aa6",
           "market": "FIAGRO",
-          "name": "AGRODINAMICA INSUMOS FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS FIAGRO - DC",
-          "cnpj": "58.532.808/0001-08",
-          "registration": "21763",
-          "processNumber": "SRE/2437/2025",
-          "leader": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "13.673.855/0001-25",
-          "volume": 26500000,
-          "date": "2025-08-08",
+          "name": "MINAS AGRO FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO - FIAGRO - IMOBILIARIO - RES",
+          "cnpj": "59.693.395/0001-06",
+          "registration": "19844",
+          "processNumber": "SRE/0743/2025",
+          "leader": "PLANNER CORRETORA DE VALORES S.A.",
+          "leaderCnpj": "00.806.535/0001-54",
+          "volume": 10000000,
+          "date": "2025-03-17",
           "rite": "Automático",
           "audience": "Profissional",
           "status": "Oferta Encerrada",
           "publications": []
         },
         {
-          "id": "6d1d114c3e4b3b96",
+          "id": "a2891e63a8a559d4",
           "market": "FIAGRO",
-          "name": "CONCEITO INSUMOS FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS FIAGRO - DC",
-          "cnpj": "57.187.234/0001-07",
-          "registration": "21764",
-          "processNumber": "SRE/2439/2025",
-          "leader": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "13.673.855/0001-25",
-          "volume": 35000000,
-          "date": "2025-08-08",
+          "name": "DOLOMONTI FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONGÓCIO - FIAGRO - PARTICIPAÇÕES",
+          "cnpj": "58.493.223/0001-18",
+          "registration": "19168",
+          "processNumber": "SRE/0136/2025",
+          "leader": "PLANNER CORRETORA DE VALORES S.A.",
+          "leaderCnpj": "00.806.535/0001-54",
+          "volume": 2500000,
+          "date": "2025-01-16",
           "rite": "Automático",
           "audience": "Profissional",
           "status": "Oferta Encerrada",
           "publications": []
         },
         {
-          "id": "0ff68d6bb985cbd1",
+          "id": "32676ca7a3657399",
           "market": "FIAGRO",
-          "name": "INSUMOS MILENIO TERRAMAGNA FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS FIAGRO - DC",
-          "cnpj": "43.616.501/0001-00",
-          "registration": "21738",
-          "processNumber": "SRE/2422/2025",
-          "leader": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "13.673.855/0001-25",
-          "volume": 15000000,
-          "date": "2025-08-07",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "196973c956f0e1b7",
-          "market": "FIAGRO",
-          "name": "CULTTIVO CRÉDITO AGRÍCOLA FIAGRO - DIREITOS CREDITÓRIOS DE RESPONSABILIDADE LIMITADA",
-          "cnpj": "44.302.001/0001-66",
-          "registration": "21675",
-          "processNumber": "SRE/2362/2025",
-          "leader": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "13.673.855/0001-25",
-          "volume": 99000000,
-          "date": "2025-08-01",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "07d7bff1f342de8d",
-          "market": "FIAGRO",
-          "name": "EXA MÍDIA FUNDO DE INVESTIMENTO EM PARTICIPAÇÕES MULTIESTRATÉGIA",
-          "cnpj": "53.028.695/0001-86",
-          "registration": "16090",
-          "processNumber": "SRE/1688/2024",
-          "leader": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "13.673.855/0001-25",
-          "volume": 30000000,
-          "date": "2024-06-13",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "59c3a9ffab5f7b18",
-          "market": "FIAGRO",
-          "name": "AGROGALAXY FORNECEDORES FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS FIAGRO - DC",
-          "cnpj": "52.286.115/0001-98",
-          "registration": "3338",
-          "processNumber": "SRE/2386/2023",
-          "leader": "FRAM CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "13.673.855/0001-25",
+          "name": "AGILE INVESTE DESENVOLVIMENTO FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+          "cnpj": "49.640.601/0001-58",
+          "registration": "1796",
+          "processNumber": "SRE/1012/2023",
+          "leader": "PLANNER CORRETORA DE VALORES SA",
+          "leaderCnpj": "00.806.535/0001-54",
           "volume": 80000000,
-          "date": "2023-10-24",
+          "date": "2023-05-29",
           "rite": "Automático",
           "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "ac816f9f797dd8a2",
-          "market": "FIAGRO",
-          "name": "HIGH FUNDO DE INVESTIMENTO AGRO - FIAGRO - IMOBILIÁRIO",
-          "cnpj": "40.343.867/0001-64",
-          "registration": "2285",
-          "processNumber": "SRE/1441/2023",
-          "leader": "FRAM CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "13.673.855/0001-25",
-          "volume": 51652390.68,
-          "date": "2023-07-17",
-          "rite": "Automático",
-          "audience": "Qualificado",
           "status": "Oferta Encerrada",
           "publications": []
         }
@@ -3502,18 +3359,18 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 23,
-          "volume": 735961288.27
+          "count": 177,
+          "volume": 5146819826.01
         },
         {
           "market": "FIAGRO",
-          "count": 8,
-          "volume": 367152390.68
+          "count": 5,
+          "volume": 222500943
         },
         {
           "market": "FII",
-          "count": 45,
-          "volume": 1049383702.5400001
+          "count": 37,
+          "volume": 3477211750.81
         }
       ]
     },
@@ -4074,7 +3931,7 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 34,
+          "count": 35,
           "volume": 27562752000
         },
         {
@@ -4953,6 +4810,191 @@
           "market": "FII",
           "count": 7,
           "volume": 2204922289.53
+        }
+      ]
+    },
+    {
+      "key": "CNPJ:13673855000125",
+      "name": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+      "cnpj": "13.673.855/0001-25",
+      "stats12m": {
+        "offers": 0,
+        "volume": 0,
+        "offersWithVolume": 0,
+        "averageTicket": null
+      },
+      "byMonth": [
+        {
+          "month": "2023-07",
+          "count": 1,
+          "volume": 51652390.68
+        },
+        {
+          "month": "2023-10",
+          "count": 1,
+          "volume": 80000000
+        },
+        {
+          "month": "2024-06",
+          "count": 1,
+          "volume": 30000000
+        },
+        {
+          "month": "2025-08",
+          "count": 4,
+          "volume": 175500000
+        },
+        {
+          "month": "2025-12",
+          "count": 1,
+          "volume": 30000000
+        }
+      ],
+      "recentOffers": [
+        {
+          "id": "ec50804b30b18f94",
+          "market": "FIAGRO",
+          "name": "INSUMOS MILENIO TERRAMAGNA FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS FIAGRO - DC",
+          "cnpj": "43.616.501/0001-00",
+          "registration": "23761",
+          "processNumber": "SRE/4172/2025",
+          "leader": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "13.673.855/0001-25",
+          "volume": 30000000,
+          "date": "2025-12-11",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "2c4574e4c524cb80",
+          "market": "FIAGRO",
+          "name": "AGRODINAMICA INSUMOS FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS FIAGRO - DC",
+          "cnpj": "58.532.808/0001-08",
+          "registration": "21763",
+          "processNumber": "SRE/2437/2025",
+          "leader": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "13.673.855/0001-25",
+          "volume": 26500000,
+          "date": "2025-08-08",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "6d1d114c3e4b3b96",
+          "market": "FIAGRO",
+          "name": "CONCEITO INSUMOS FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS FIAGRO - DC",
+          "cnpj": "57.187.234/0001-07",
+          "registration": "21764",
+          "processNumber": "SRE/2439/2025",
+          "leader": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "13.673.855/0001-25",
+          "volume": 35000000,
+          "date": "2025-08-08",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "0ff68d6bb985cbd1",
+          "market": "FIAGRO",
+          "name": "INSUMOS MILENIO TERRAMAGNA FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS FIAGRO - DC",
+          "cnpj": "43.616.501/0001-00",
+          "registration": "21738",
+          "processNumber": "SRE/2422/2025",
+          "leader": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "13.673.855/0001-25",
+          "volume": 15000000,
+          "date": "2025-08-07",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "196973c956f0e1b7",
+          "market": "FIAGRO",
+          "name": "CULTTIVO CRÉDITO AGRÍCOLA FIAGRO - DIREITOS CREDITÓRIOS DE RESPONSABILIDADE LIMITADA",
+          "cnpj": "44.302.001/0001-66",
+          "registration": "21675",
+          "processNumber": "SRE/2362/2025",
+          "leader": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "13.673.855/0001-25",
+          "volume": 99000000,
+          "date": "2025-08-01",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "07d7bff1f342de8d",
+          "market": "FIAGRO",
+          "name": "EXA MÍDIA FUNDO DE INVESTIMENTO EM PARTICIPAÇÕES MULTIESTRATÉGIA",
+          "cnpj": "53.028.695/0001-86",
+          "registration": "16090",
+          "processNumber": "SRE/1688/2024",
+          "leader": "OSLO CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "13.673.855/0001-25",
+          "volume": 30000000,
+          "date": "2024-06-13",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "59c3a9ffab5f7b18",
+          "market": "FIAGRO",
+          "name": "AGROGALAXY FORNECEDORES FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS FIAGRO - DC",
+          "cnpj": "52.286.115/0001-98",
+          "registration": "3338",
+          "processNumber": "SRE/2386/2023",
+          "leader": "FRAM CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "13.673.855/0001-25",
+          "volume": 80000000,
+          "date": "2023-10-24",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "ac816f9f797dd8a2",
+          "market": "FIAGRO",
+          "name": "HIGH FUNDO DE INVESTIMENTO AGRO - FIAGRO - IMOBILIÁRIO",
+          "cnpj": "40.343.867/0001-64",
+          "registration": "2285",
+          "processNumber": "SRE/1441/2023",
+          "leader": "FRAM CAPITAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "13.673.855/0001-25",
+          "volume": 51652390.68,
+          "date": "2023-07-17",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Oferta Encerrada",
+          "publications": []
+        }
+      ],
+      "byMarket": [
+        {
+          "market": "FIDC",
+          "count": 24,
+          "volume": 1448461288.27
+        },
+        {
+          "market": "FIAGRO",
+          "count": 8,
+          "volume": 367152390.68
+        },
+        {
+          "market": "FII",
+          "count": 45,
+          "volume": 1049383702.5400001
         }
       ]
     },

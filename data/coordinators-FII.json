@@ -1,10 +1,10 @@
 {
   "market": "FII",
-  "generatedAt": "2026-12-22T17:58:41.892Z",
+  "generatedAt": "2026-12-23T17:54:41.860Z",
   "source": {
     "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "updatedAt": "2026-12-22T12:15:49.813125"
+    "updatedAt": "2026-12-23T08:00:41.786356"
   },
   "coordinators": [
     {
@@ -12,7 +12,7 @@
       "name": "XP INVESTIMENTOS CCTVM S.A.",
       "cnpj": "02.332.886/0001-04",
       "stats12m": {
-        "offers": 33,
+        "offers": 34,
         "volume": 16666890612.279999,
         "offersWithVolume": 32,
         "averageTicket": 520840331.63374996
@@ -105,11 +105,27 @@
         },
         {
           "month": "2026-12",
-          "count": 1,
+          "count": 2,
           "volume": 0
         }
       ],
       "recentOffers": [
+        {
+          "id": "9a44c1d8f4321b8f",
+          "market": "FII",
+          "name": "BGR PRIME ASSETS FUNDO DE INVESTIMENTO IMOBILIARIO - RESPONSABILIDADE LIMITADA",
+          "cnpj": "70.383.275/0001-37",
+          "registration": "29278",
+          "processNumber": "SRE/4201/2026",
+          "leader": "XP INVESTIMENTOS CCTVM S.A.",
+          "leaderCnpj": "02.332.886/0001-04",
+          "volume": 0,
+          "date": "2026-12-22",
+          "rite": "Automático",
+          "audience": "Público geral",
+          "status": "Aguardando Bookbuilding",
+          "publications": []
+        },
         {
           "id": "49ec606e7ff8d741",
           "market": "FII",
@@ -573,22 +589,6 @@
           "audience": "Profissional",
           "status": "Oferta Encerrada",
           "publications": []
-        },
-        {
-          "id": "8e4e3277deba54ff",
-          "market": "FII",
-          "name": "XP LOGISTICO PRIME YIELD II FUNDO DE INVESTIMENTO IMOBILIARIO - FII RESPONSABILIDADE LIMITADA",
-          "cnpj": "64.722.519/0001-66",
-          "registration": "24528",
-          "processNumber": "SRE/0280/2026",
-          "leader": "XP INVESTIMENTOS CCTVM S.A.",
-          "leaderCnpj": "02.332.886/0001-04",
-          "volume": 477750000,
-          "date": "2026-02-05",
-          "rite": "Automático",
-          "audience": "Público geral",
-          "status": "Oferta Encerrada",
-          "publications": []
         }
       ],
       "byMarket": [
@@ -604,7 +604,7 @@
         },
         {
           "market": "FII",
-          "count": 149,
+          "count": 150,
           "volume": 73288767466.95001
         }
       ]
@@ -3406,12 +3406,12 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 61,
+          "count": 62,
           "volume": 19365045005.75
         },
         {
           "market": "FIAGRO",
-          "count": 18,
+          "count": 19,
           "volume": 5976284000
         },
         {
@@ -4013,8 +4013,8 @@
         },
         {
           "market": "FIAGRO",
-          "count": 21,
-          "volume": 1819127400
+          "count": 22,
+          "volume": 1904127400
         },
         {
           "market": "FII",
@@ -8490,7 +8490,7 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 34,
+          "count": 35,
           "volume": 27562752000
         },
         {
@@ -14843,8 +14843,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 23,
-          "volume": 735961288.27
+          "count": 24,
+          "volume": 1448461288.27
         },
         {
           "market": "FIAGRO",
