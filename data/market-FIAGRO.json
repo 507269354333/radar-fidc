@@ -1,33 +1,39 @@
 {
   "source": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
   "sourceUrl": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-  "sourceUpdatedAt": "2026-12-23T08:00:41.786356",
+  "sourceUpdatedAt": "2026-12-24T08:00:45.763370",
   "market": "FIAGRO",
-  "count": 196,
+  "count": 198,
   "analytics": {
     "latestMonth": "2026-12",
-    "offersInMonth": 2,
-    "volumeInMonth": 85000000,
-    "offersWithVolumeInMonth": 1,
-    "leadersInMonth": 2,
+    "offersInMonth": 4,
+    "volumeInMonth": 280000000,
+    "offersWithVolumeInMonth": 3,
+    "leadersInMonth": 3,
     "byRite": [
       {
         "name": "Automático",
-        "count": 2
+        "count": 4
       }
     ],
     "byAudience": [
       {
         "name": "Profissional",
-        "count": 2
+        "count": 4
       }
     ],
     "topLeaders": [
       {
         "name": "BANCO DAYCOVAL S.A.",
         "cnpj": "62.232.889/0001-90",
+        "count": 2,
+        "volume": 210000000
+      },
+      {
+        "name": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
+        "cnpj": "59.281.253/0001-23",
         "count": 1,
-        "volume": 85000000
+        "volume": 70000000
       },
       {
         "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
@@ -141,15 +147,15 @@
       },
       {
         "month": "2026-12",
-        "count": 2,
-        "volume": 85000000,
-        "withVolume": 1
+        "count": 4,
+        "volume": 280000000,
+        "withVolume": 3
       }
     ],
     "trailing12": {
-      "offers": 67,
-      "volume": 49130680700.29,
-      "offersWithVolume": 66,
+      "offers": 69,
+      "volume": 49325680700.29,
+      "offersWithVolume": 68,
       "leaders": 21,
       "topLeaders": [
         {
@@ -161,8 +167,8 @@
         {
           "name": "BANCO DAYCOVAL S.A.",
           "cnpj": "62.232.889/0001-90",
-          "count": 11,
-          "volume": 829327400
+          "count": 12,
+          "volume": 954327400
         },
         {
           "name": "XP INVESTIMENTOS CCTVM S.A.",
@@ -173,8 +179,8 @@
         {
           "name": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
           "cnpj": "59.281.253/0001-23",
-          "count": 5,
-          "volume": 525000465.44
+          "count": 6,
+          "volume": 595000465.44
         },
         {
           "name": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
@@ -266,6 +272,54 @@
       ]
     },
     "latestOffers": [
+      {
+        "id": "52d8b87019eaac47",
+        "market": "FIAGRO",
+        "name": "FARM M V FUNDO DE INVEST NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO - FIAGRO RESPONSABILIDADE LIMITADA",
+        "cnpj": "65.951.954/0001-25",
+        "registration": "29339",
+        "processNumber": "SRE/4260/2026",
+        "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
+        "leaderCnpj": "59.281.253/0001-23",
+        "volume": 70000000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "date": "2026-12-23",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FIAGRO"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
+      {
+        "id": "ca10d1d9f6d6464f",
+        "market": "FIAGRO",
+        "name": "VALORA AGRO CAPITAL SOLUTIONS I FIAGRO - RESPONSABILIDADE LIMITADA",
+        "cnpj": "70.277.484/0001-04",
+        "registration": "29349",
+        "processNumber": "SRE/4268/2026",
+        "leader": "BANCO DAYCOVAL S.A.",
+        "leaderCnpj": "62.232.889/0001-90",
+        "volume": 125000000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "date": "2026-12-23",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FIAGRO"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
       {
         "id": "2a2786f405cc8760",
         "market": "FIAGRO",
@@ -577,57 +631,9 @@
         "sourceFile": "oferta_resolucao_160.csv",
         "sourceRows": 1,
         "distinctComponents": 1
-      },
-      {
-        "id": "85ca0c940cc703a9",
-        "market": "FIAGRO",
-        "name": "JB TERRAS I FIAGRO",
-        "cnpj": "68.814.231/0001-72",
-        "registration": "28479",
-        "processNumber": "SRE/3482/2026",
-        "leader": "OLIVEIRA TRUST DTVM S.A.",
-        "leaderCnpj": "36.113.876/0001-91",
-        "volume": 60000000,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "date": "2026-10-26",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FIAGRO"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
-      },
-      {
-        "id": "8d0abd493f029762",
-        "market": "FIAGRO",
-        "name": "CASTANHEIRAS FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO - FIAGRO",
-        "cnpj": "65.567.347/0001-66",
-        "registration": "28440",
-        "processNumber": "SRE/3468/2026",
-        "leader": "BANCO FATOR S/A",
-        "leaderCnpj": "33.644.196/0001-06",
-        "volume": 522179000,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Oferta Encerrada",
-        "date": "2026-10-23",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FIAGRO"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
       }
     ]
   },
   "methodology": "Ofertas FIAGRO identificadas exclusivamente pelos campos oficiais de tipo de fundo/ativo/valor mobiliário da CVM. FIAGRO prevalece sobre classificações históricas FIAGRO-FIDC/FII. Linhas de classes ou séries são consolidadas pelo número oficial da oferta ou processo; volumes somam somente componentes distintos.",
-  "updatedAt": "2026-12-23T17:54:41.813Z"
+  "updatedAt": "2026-12-24T17:46:08.097Z"
 }

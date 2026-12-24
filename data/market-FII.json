@@ -1,22 +1,26 @@
 {
   "source": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
   "sourceUrl": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-  "sourceUpdatedAt": "2026-12-23T08:00:41.786356",
+  "sourceUpdatedAt": "2026-12-24T08:00:45.763370",
   "market": "FII",
-  "count": 1558,
+  "count": 1560,
   "analytics": {
     "latestMonth": "2026-12",
-    "offersInMonth": 2,
-    "volumeInMonth": 0,
-    "offersWithVolumeInMonth": 0,
-    "leadersInMonth": 1,
+    "offersInMonth": 4,
+    "volumeInMonth": 937000000,
+    "offersWithVolumeInMonth": 3,
+    "leadersInMonth": 3,
     "byRite": [
       {
         "name": "Automático",
-        "count": 2
+        "count": 4
       }
     ],
     "byAudience": [
+      {
+        "name": "Profissional",
+        "count": 2
+      },
       {
         "name": "Público geral",
         "count": 2
@@ -27,7 +31,19 @@
         "name": "XP INVESTIMENTOS CCTVM S.A.",
         "cnpj": "02.332.886/0001-04",
         "count": 2,
-        "volume": 0
+        "volume": 850000000
+      },
+      {
+        "name": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+        "cnpj": "27.652.684/0001-62",
+        "count": 1,
+        "volume": 86000000
+      },
+      {
+        "name": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+        "cnpj": "13.486.793/0001-42",
+        "count": 1,
+        "volume": 1000000
       }
     ],
     "byMonth": [
@@ -135,22 +151,22 @@
       },
       {
         "month": "2026-12",
-        "count": 2,
-        "volume": 0,
-        "withVolume": 0
+        "count": 4,
+        "volume": 937000000,
+        "withVolume": 3
       }
     ],
     "trailing12": {
-      "offers": 209,
-      "volume": 57846569198.97,
-      "offersWithVolume": 207,
+      "offers": 211,
+      "volume": 58783569198.97,
+      "offersWithVolume": 210,
       "leaders": 37,
       "topLeaders": [
         {
           "name": "XP INVESTIMENTOS CCTVM S.A.",
           "cnpj": "02.332.886/0001-04",
           "count": 34,
-          "volume": 16666890612.279999
+          "volume": 17516890612.28
         },
         {
           "name": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
@@ -161,8 +177,8 @@
         {
           "name": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
           "cnpj": "13.486.793/0001-42",
-          "count": 19,
-          "volume": 6306452847.360001
+          "count": 20,
+          "volume": 6307452847.360001
         },
         {
           "name": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
@@ -213,6 +229,12 @@
           "volume": 3960023687.42
         },
         {
+          "name": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "cnpj": "27.652.684/0001-62",
+          "count": 5,
+          "volume": 1761013444
+        },
+        {
           "name": "PLANNER CORRETORA DE VALORES S.A.",
           "cnpj": "00.806.535/0001-54",
           "count": 5,
@@ -223,12 +245,6 @@
           "cnpj": "46.482.072/0001-13",
           "count": 4,
           "volume": 1909499985.15
-        },
-        {
-          "name": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "cnpj": "27.652.684/0001-62",
-          "count": 4,
-          "volume": 1675013444
         },
         {
           "name": "FINVEST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
@@ -246,21 +262,21 @@
     },
     "latestOffers": [
       {
-        "id": "9a44c1d8f4321b8f",
+        "id": "bdc53835f90d7f9f",
         "market": "FII",
-        "name": "BGR PRIME ASSETS FUNDO DE INVESTIMENTO IMOBILIARIO - RESPONSABILIDADE LIMITADA",
-        "cnpj": "70.383.275/0001-37",
-        "registration": "29278",
-        "processNumber": "SRE/4201/2026",
-        "leader": "XP INVESTIMENTOS CCTVM S.A.",
-        "leaderCnpj": "02.332.886/0001-04",
-        "volume": 0,
+        "name": "CENTRAL REAL ESTATE II FUNDO DE INVESTIMENTO IMOBILIARIO - RESPONSABILIDADE LIMITADA",
+        "cnpj": "70.745.649/0001-17",
+        "registration": "29342",
+        "processNumber": "SRE/4264/2026",
+        "leader": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+        "leaderCnpj": "13.486.793/0001-42",
+        "volume": 1000000,
         "volumeComponents": 1,
         "rite": "Automático",
-        "audience": "Público geral",
-        "status": "Aguardando Bookbuilding",
-        "date": "2026-12-22",
-        "dateBasis": "requerimento",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "date": "2026-12-23",
+        "dateBasis": "registro",
         "securities": [
           "Cotas de FII"
         ],
@@ -278,12 +294,60 @@
         "processNumber": "SRE/4198/2026",
         "leader": "XP INVESTIMENTOS CCTVM S.A.",
         "leaderCnpj": "02.332.886/0001-04",
+        "volume": 850000000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Público geral",
+        "status": "Registro Concedido",
+        "date": "2026-12-23",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FII"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
+      {
+        "id": "2ca461721758be31",
+        "market": "FII",
+        "name": "MATRIZ FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+        "cnpj": "68.132.550/0001-06",
+        "registration": "29293",
+        "processNumber": "SRE/4229/2026",
+        "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+        "leaderCnpj": "27.652.684/0001-62",
+        "volume": 86000000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "date": "2026-12-23",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FII"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
+      {
+        "id": "9a44c1d8f4321b8f",
+        "market": "FII",
+        "name": "BGR PRIME ASSETS FUNDO DE INVESTIMENTO IMOBILIARIO - RESPONSABILIDADE LIMITADA",
+        "cnpj": "70.383.275/0001-37",
+        "registration": "29278",
+        "processNumber": "SRE/4201/2026",
+        "leader": "XP INVESTIMENTOS CCTVM S.A.",
+        "leaderCnpj": "02.332.886/0001-04",
         "volume": 0,
         "volumeComponents": 1,
         "rite": "Automático",
         "audience": "Público geral",
         "status": "Aguardando Bookbuilding",
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "dateBasis": "requerimento",
         "securities": [
           "Cotas de FII"
@@ -556,57 +620,9 @@
         "sourceFile": "oferta_resolucao_160.csv",
         "sourceRows": 1,
         "distinctComponents": 1
-      },
-      {
-        "id": "7f2f67c1abc7240e",
-        "market": "FII",
-        "name": "TESSELA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-        "cnpj": "69.900.302/0001-12",
-        "registration": "28607",
-        "processNumber": "SRE/3606/2026",
-        "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-        "leaderCnpj": "22.610.500/0001-88",
-        "volume": 40000000,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "date": "2026-11-06",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FII"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
-      },
-      {
-        "id": "10c57c3b2acc191d",
-        "market": "FII",
-        "name": "TESSELA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-        "cnpj": "69.900.302/0001-12",
-        "registration": "28608",
-        "processNumber": "SRE/3607/2026",
-        "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-        "leaderCnpj": "22.610.500/0001-88",
-        "volume": 57000000,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "date": "2026-11-06",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FII"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
       }
     ]
   },
   "methodology": "Ofertas FII identificadas exclusivamente pelos campos oficiais de tipo de fundo/ativo/valor mobiliário da CVM. FIAGRO prevalece sobre classificações históricas FIAGRO-FIDC/FII. Linhas de classes ou séries são consolidadas pelo número oficial da oferta ou processo; volumes somam somente componentes distintos.",
-  "updatedAt": "2026-12-23T17:54:41.813Z"
+  "updatedAt": "2026-12-24T17:46:08.097Z"
 }

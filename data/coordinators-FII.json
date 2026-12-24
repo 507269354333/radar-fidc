@@ -1,10 +1,10 @@
 {
   "market": "FII",
-  "generatedAt": "2026-12-23T17:54:41.860Z",
+  "generatedAt": "2026-12-24T17:46:08.144Z",
   "source": {
     "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "updatedAt": "2026-12-23T08:00:41.786356"
+    "updatedAt": "2026-12-24T08:00:45.763370"
   },
   "coordinators": [
     {
@@ -13,9 +13,9 @@
       "cnpj": "02.332.886/0001-04",
       "stats12m": {
         "offers": 34,
-        "volume": 16666890612.279999,
-        "offersWithVolume": 32,
-        "averageTicket": 520840331.63374996
+        "volume": 17516890612.28,
+        "offersWithVolume": 33,
+        "averageTicket": 530814867.03878784
       },
       "byMonth": [
         {
@@ -106,10 +106,26 @@
         {
           "month": "2026-12",
           "count": 2,
-          "volume": 0
+          "volume": 850000000
         }
       ],
       "recentOffers": [
+        {
+          "id": "49ec606e7ff8d741",
+          "market": "FII",
+          "name": "HSI LOG AAA FUNDO DE INVESTIMENTO IMOBILIARIO",
+          "cnpj": "70.531.026/0001-41",
+          "registration": "29277",
+          "processNumber": "SRE/4198/2026",
+          "leader": "XP INVESTIMENTOS CCTVM S.A.",
+          "leaderCnpj": "02.332.886/0001-04",
+          "volume": 850000000,
+          "date": "2026-12-23",
+          "rite": "Automático",
+          "audience": "Público geral",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "9a44c1d8f4321b8f",
           "market": "FII",
@@ -121,22 +137,6 @@
           "leaderCnpj": "02.332.886/0001-04",
           "volume": 0,
           "date": "2026-12-22",
-          "rite": "Automático",
-          "audience": "Público geral",
-          "status": "Aguardando Bookbuilding",
-          "publications": []
-        },
-        {
-          "id": "49ec606e7ff8d741",
-          "market": "FII",
-          "name": "HSI LOG AAA FUNDO DE INVESTIMENTO IMOBILIARIO",
-          "cnpj": "70.531.026/0001-41",
-          "registration": "29277",
-          "processNumber": "SRE/4198/2026",
-          "leader": "XP INVESTIMENTOS CCTVM S.A.",
-          "leaderCnpj": "02.332.886/0001-04",
-          "volume": 0,
-          "date": "2026-12-21",
           "rite": "Automático",
           "audience": "Público geral",
           "status": "Aguardando Bookbuilding",
@@ -605,7 +605,7 @@
         {
           "market": "FII",
           "count": 150,
-          "volume": 73288767466.95001
+          "volume": 74138767466.95001
         }
       ]
     },
@@ -901,7 +901,7 @@
           "date": "2026-09-01",
           "rite": "Automático",
           "audience": "Qualificado",
-          "status": "Registro Concedido",
+          "status": "Oferta Encerrada",
           "publications": []
         },
         {
@@ -1201,8 +1201,8 @@
         },
         {
           "market": "FIAGRO",
-          "count": 12,
-          "volume": 1755150465.44
+          "count": 13,
+          "volume": 1825150465.44
         },
         {
           "market": "FII",
@@ -1216,17 +1216,12 @@
       "name": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
       "cnpj": "13.486.793/0001-42",
       "stats12m": {
-        "offers": 19,
-        "volume": 6306452847.360001,
-        "offersWithVolume": 19,
-        "averageTicket": 331918570.91368425
+        "offers": 20,
+        "volume": 6307452847.360001,
+        "offersWithVolume": 20,
+        "averageTicket": 315372642.36800003
       },
       "byMonth": [
-        {
-          "month": "2023-12",
-          "count": 3,
-          "volume": 192058401.04
-        },
         {
           "month": "2024-01",
           "count": 1,
@@ -1311,9 +1306,30 @@
           "month": "2026-10",
           "count": 4,
           "volume": 188978000
+        },
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 1000000
         }
       ],
       "recentOffers": [
+        {
+          "id": "bdc53835f90d7f9f",
+          "market": "FII",
+          "name": "CENTRAL REAL ESTATE II FUNDO DE INVESTIMENTO IMOBILIARIO - RESPONSABILIDADE LIMITADA",
+          "cnpj": "70.745.649/0001-17",
+          "registration": "29342",
+          "processNumber": "SRE/4264/2026",
+          "leader": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "13.486.793/0001-42",
+          "volume": 1000000,
+          "date": "2026-12-23",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "2c93aedddf5d5b75",
           "market": "FII",
@@ -1777,22 +1793,6 @@
           "audience": "Profissional",
           "status": "Oferta Encerrada",
           "publications": []
-        },
-        {
-          "id": "17321013d2e0c0a7",
-          "market": "FII",
-          "name": "BRIO COINVESTIMENTO FRANCA FUNDO DE INVESTIMENTO IMOBILIARIO",
-          "cnpj": "57.976.696/0001-03",
-          "registration": "18213",
-          "processNumber": "SRE/3529/2024",
-          "leader": "BRL TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "13.486.793/0001-42",
-          "volume": 13000000,
-          "date": "2024-11-13",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
         }
       ],
       "byMarket": [
@@ -1808,8 +1808,8 @@
         },
         {
           "market": "FII",
-          "count": 149,
-          "volume": 27924614596.590004
+          "count": 150,
+          "volume": 27925614596.590004
         }
       ]
     },
@@ -2400,8 +2400,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 164,
-          "volume": 11218333073.809996
+          "count": 167,
+          "volume": 11318333073.809996
         },
         {
           "market": "FIAGRO",
@@ -3015,8 +3015,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 143,
-          "volume": 2066871934.23
+          "count": 145,
+          "volume": 2068871934.31
         },
         {
           "market": "FIAGRO",
@@ -3406,8 +3406,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 62,
-          "volume": 19365045005.75
+          "count": 63,
+          "volume": 19545045005.75
         },
         {
           "market": "FIAGRO",
@@ -4013,8 +4013,8 @@
         },
         {
           "market": "FIAGRO",
-          "count": 22,
-          "volume": 1904127400
+          "count": 23,
+          "volume": 2029127400
         },
         {
           "market": "FII",
@@ -4693,8 +4693,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 1077,
-          "volume": 57373270461.54996
+          "count": 1080,
+          "volume": 57389770461.54996
         },
         {
           "market": "FIAGRO",
@@ -5942,6 +5942,662 @@
       ]
     },
     {
+      "key": "CNPJ:27652684000162",
+      "name": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+      "cnpj": "27.652.684/0001-62",
+      "stats12m": {
+        "offers": 5,
+        "volume": 1761013444,
+        "offersWithVolume": 5,
+        "averageTicket": 352202688.8
+      },
+      "byMonth": [
+        {
+          "month": "2023-01",
+          "count": 1,
+          "volume": 125000043.48
+        },
+        {
+          "month": "2023-07",
+          "count": 1,
+          "volume": 124560000
+        },
+        {
+          "month": "2024-01",
+          "count": 1,
+          "volume": 68750000
+        },
+        {
+          "month": "2024-02",
+          "count": 1,
+          "volume": 62500000
+        },
+        {
+          "month": "2024-04",
+          "count": 1,
+          "volume": 124999993.7
+        },
+        {
+          "month": "2025-07",
+          "count": 1,
+          "volume": 120000000
+        },
+        {
+          "month": "2025-11",
+          "count": 1,
+          "volume": 36000000
+        },
+        {
+          "month": "2026-05",
+          "count": 1,
+          "volume": 450000000
+        },
+        {
+          "month": "2026-09",
+          "count": 1,
+          "volume": 180000000
+        },
+        {
+          "month": "2026-10",
+          "count": 1,
+          "volume": 1000000000
+        },
+        {
+          "month": "2026-11",
+          "count": 1,
+          "volume": 45013444
+        },
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 86000000
+        }
+      ],
+      "recentOffers": [
+        {
+          "id": "2ca461721758be31",
+          "market": "FII",
+          "name": "MATRIZ FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+          "cnpj": "68.132.550/0001-06",
+          "registration": "29293",
+          "processNumber": "SRE/4229/2026",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 86000000,
+          "date": "2026-12-23",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "6e56923c2881325e",
+          "market": "FII",
+          "name": "CLASSE RIZA TERRAX RENDA DI DE RESP LIMITADA DO FII RIZA TERRAX INSTITUCIONAL",
+          "cnpj": "61.090.977/0001-31",
+          "registration": "28617",
+          "processNumber": "SRE/3625/2026",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 45013444,
+          "date": "2026-11-09",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "7184f02a0a754d24",
+          "market": "FII",
+          "name": "SUNO IMÓVEIS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+          "cnpj": "69.323.500/0001-60",
+          "registration": "28382",
+          "processNumber": "SRE/3393/2026",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 1000000000,
+          "date": "2026-10-19",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "5ddcda8c50a0169d",
+          "market": "FII",
+          "name": "MATRIZ FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+          "cnpj": "68.132.550/0001-06",
+          "registration": "27749",
+          "processNumber": "SRE/2817/2026",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 180000000,
+          "date": "2026-09-02",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "4e3690b4b2c6614a",
+          "market": "FII",
+          "name": "LWTC FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+          "cnpj": "36.501.249/0001-28",
+          "registration": "26469",
+          "processNumber": "SRE/1648/2026",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 450000000,
+          "date": "2026-05-26",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "b989c95e2607b168",
+          "market": "FII",
+          "name": "RIZA ESTIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+          "cnpj": "63.574.892/0001-54",
+          "registration": "23374",
+          "processNumber": "SRE/3818/2025",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 36000000,
+          "date": "2025-11-21",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "ce64667d3438109d",
+          "market": "FII",
+          "name": "CORPORATE CHUCRI - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+          "cnpj": "61.762.309/0001-03",
+          "registration": "21627",
+          "processNumber": "SRE/2320/2025",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 120000000,
+          "date": "2025-07-30",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "4476c342a4da99c3",
+          "market": "FII",
+          "name": "MORE CRÉDITO IMOBILIÁRIO FII - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+          "cnpj": "51.192.125/0001-00",
+          "registration": "15435",
+          "processNumber": "SRE/1100/2024",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 124999993.7,
+          "date": "2024-04-19",
+          "rite": "Automático",
+          "audience": "Público geral",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "e9f1a1501092425b",
+          "market": "FII",
+          "name": "DAMA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+          "cnpj": "53.866.872/0001-01",
+          "registration": "14779",
+          "processNumber": "SRE/0537/2024",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 62500000,
+          "date": "2024-02-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "ff089011e28ac814",
+          "market": "FII",
+          "name": "ÁRTEMIS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+          "cnpj": "53.193.237/0001-00",
+          "registration": "4268",
+          "processNumber": "SRE/0062/2024",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 68750000,
+          "date": "2024-01-05",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "6e0afd0e649cc1ac",
+          "market": "FII",
+          "name": "MORE CRÉDITO IMOBILIÁRIO FII - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+          "cnpj": "51.192.125/0001-00",
+          "registration": "2233",
+          "processNumber": "SRE/1397/2023",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 124560000,
+          "date": "2023-07-11",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "d0a625450d7fc635",
+          "market": "FII",
+          "name": "MORE RECEBÍVEIS IMOBILIÁRIOS FII FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+          "cnpj": "40.102.474/0001-69",
+          "registration": "585",
+          "processNumber": "SRE/0069/2023",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 125000043.48,
+          "date": "2023-01-27",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "4520389c8377e00b",
+          "market": "FII",
+          "name": "BPGB-001 FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
+          "cnpj": "21.044.600/0001-21",
+          "registration": "",
+          "processNumber": "",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 40200000,
+          "date": "",
+          "rite": "ICVM 476",
+          "audience": "",
+          "status": "Dispensada de Registro",
+          "publications": [
+            {
+              "field": "Ultimo_Comunicado",
+              "label": "Ultimo Comunicado",
+              "value": "Comunicado de Encerramento",
+              "url": ""
+            },
+            {
+              "field": "Data_Comunicado",
+              "label": "Data Comunicado",
+              "value": "2017-03-02",
+              "url": ""
+            },
+            {
+              "field": "Data_Comunicado",
+              "label": "Data Comunicado",
+              "value": "2024-10-23",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "8f469497b7abd8ba",
+          "market": "FII",
+          "name": "CVPAR FUNDO DE INVESTIMENTO IMOBILIÁRIO DE CRI",
+          "cnpj": "38.294.329/0001-85",
+          "registration": "",
+          "processNumber": "",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 14000000,
+          "date": "",
+          "rite": "ICVM 476",
+          "audience": "",
+          "status": "Dispensada de Registro",
+          "publications": [
+            {
+              "field": "Ultimo_Comunicado",
+              "label": "Ultimo Comunicado",
+              "value": "Comunicado de Encerramento",
+              "url": ""
+            },
+            {
+              "field": "Data_Comunicado",
+              "label": "Data Comunicado",
+              "value": "2022-06-13",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "eea6655d33ca19a9",
+          "market": "FII",
+          "name": "CYRELA CRÉDITO - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+          "cnpj": "36.501.233/0001-15",
+          "registration": "",
+          "processNumber": "",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 63913900,
+          "date": "",
+          "rite": "ICVM 476",
+          "audience": "",
+          "status": "Dispensada de Registro",
+          "publications": [
+            {
+              "field": "Ultimo_Comunicado",
+              "label": "Ultimo Comunicado",
+              "value": "Comunicado de Encerramento",
+              "url": ""
+            },
+            {
+              "field": "Data_Comunicado",
+              "label": "Data Comunicado",
+              "value": "2021-08-17",
+              "url": ""
+            },
+            {
+              "field": "Data_Comunicado",
+              "label": "Data Comunicado",
+              "value": "2022-02-08",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "0586eba96decd014",
+          "market": "FII",
+          "name": "EZTB Fundo de Investimento Imobiliário - FII",
+          "cnpj": "18.312.285/0001-61",
+          "registration": "",
+          "processNumber": "",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 250000000,
+          "date": "",
+          "rite": "ICVM 476",
+          "audience": "",
+          "status": "Dispensada de Registro",
+          "publications": [
+            {
+              "field": "Ultimo_Comunicado",
+              "label": "Ultimo Comunicado",
+              "value": "Comunicado de Encerramento",
+              "url": ""
+            },
+            {
+              "field": "Data_Comunicado",
+              "label": "Data Comunicado",
+              "value": "2024-10-23",
+              "url": ""
+            },
+            {
+              "field": "Data_Comunicado",
+              "label": "Data Comunicado",
+              "value": "2017-09-15",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "2b98533d1b358dd7",
+          "market": "FII",
+          "name": "FATOR VERITA FUNDO DE INVESTIMENTO IMOBILIARIO",
+          "cnpj": "11.664.201/0001-00",
+          "registration": "",
+          "processNumber": "",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 299999893.44,
+          "date": "",
+          "rite": "ICVM 476",
+          "audience": "",
+          "status": "Dispensada de Registro",
+          "publications": [
+            {
+              "field": "Ultimo_Comunicado",
+              "label": "Ultimo Comunicado",
+              "value": "Comunicado de Encerramento",
+              "url": ""
+            },
+            {
+              "field": "Data_Comunicado",
+              "label": "Data Comunicado",
+              "value": "2022-04-11",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "e30e020f53ae530f",
+          "market": "FII",
+          "name": "FUNDO DE INVESTIMENTO IMOBILIÁRIO MOGNO CERTIFICADOS DE RECEBÍVEIS IMOBILIÁRIOS HIGH GRADE",
+          "cnpj": "35.652.204/0001-91",
+          "registration": "",
+          "processNumber": "",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 1170400,
+          "date": "",
+          "rite": "ICVM 476",
+          "audience": "",
+          "status": "Dispensada de Registro",
+          "publications": [
+            {
+              "field": "Ultimo_Comunicado",
+              "label": "Ultimo Comunicado",
+              "value": "Comunicado de Encerramento",
+              "url": ""
+            },
+            {
+              "field": "Data_Comunicado",
+              "label": "Data Comunicado",
+              "value": "2021-02-05",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "5a040dedccb45f8b",
+          "market": "FII",
+          "name": "FUNDO DE INVESTIMENTO IMOBILIARIO MOGNO FUNDO DE FUNDOS",
+          "cnpj": "29.216.463/0001-77",
+          "registration": "",
+          "processNumber": "",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 254496749.48000002,
+          "date": "",
+          "rite": "ICVM 476",
+          "audience": "",
+          "status": "Dispensada de Registro",
+          "publications": [
+            {
+              "field": "Ultimo_Comunicado",
+              "label": "Ultimo Comunicado",
+              "value": "Comunicado de Encerramento",
+              "url": ""
+            },
+            {
+              "field": "Data_Comunicado",
+              "label": "Data Comunicado",
+              "value": "2019-09-03",
+              "url": ""
+            },
+            {
+              "field": "Data_Comunicado",
+              "label": "Data Comunicado",
+              "value": "2020-06-23",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "010842081e481982",
+          "market": "FII",
+          "name": "FUNDO DE INVESTIMENTO IMOBILIARIO VERA CRUZ REAL ESTATE/RFM DESENVOLVIMENTO RESIDENCIAL",
+          "cnpj": "40.041.739/0001-66",
+          "registration": "",
+          "processNumber": "",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 0,
+          "date": "",
+          "rite": "ICVM 476",
+          "audience": "",
+          "status": "Dispensada de Registro",
+          "publications": [
+            {
+              "field": "Ultimo_Comunicado",
+              "label": "Ultimo Comunicado",
+              "value": "Comunicado de Encerramento",
+              "url": ""
+            },
+            {
+              "field": "Data_Comunicado",
+              "label": "Data Comunicado",
+              "value": "2021-05-20",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "1a4636d79bf6e9d3",
+          "market": "FII",
+          "name": "MALLS BRASIL PLURAL FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+          "cnpj": "26.499.833/0001-32",
+          "registration": "",
+          "processNumber": "",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 170087208.84,
+          "date": "",
+          "rite": "ICVM 476",
+          "audience": "",
+          "status": "Dispensada de Registro",
+          "publications": [
+            {
+              "field": "Ultimo_Comunicado",
+              "label": "Ultimo Comunicado",
+              "value": "Comunicado de Encerramento",
+              "url": ""
+            },
+            {
+              "field": "Data_Comunicado",
+              "label": "Data Comunicado",
+              "value": "2022-12-09",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "352812f46ae615a9",
+          "market": "FII",
+          "name": "PLURAL RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+          "cnpj": "36.501.210/0001-00",
+          "registration": "",
+          "processNumber": "",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 79999975,
+          "date": "",
+          "rite": "ICVM 476",
+          "audience": "",
+          "status": "Dispensada de Registro",
+          "publications": [
+            {
+              "field": "Ultimo_Comunicado",
+              "label": "Ultimo Comunicado",
+              "value": "Comunicado de Encerramento",
+              "url": ""
+            },
+            {
+              "field": "Data_Comunicado",
+              "label": "Data Comunicado",
+              "value": "2021-09-08",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "18750605d9d0b9ed",
+          "market": "FII",
+          "name": "SPA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
+          "cnpj": "18.311.024/0001-27",
+          "registration": "",
+          "processNumber": "",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 11270000,
+          "date": "",
+          "rite": "ICVM 476",
+          "audience": "",
+          "status": "Dispensada de Registro",
+          "publications": [
+            {
+              "field": "Ultimo_Comunicado",
+              "label": "Ultimo Comunicado",
+              "value": "Comunicado de Encerramento",
+              "url": ""
+            },
+            {
+              "field": "Data_Comunicado",
+              "label": "Data Comunicado",
+              "value": "2016-12-05",
+              "url": ""
+            }
+          ]
+        },
+        {
+          "id": "93ff6997f47af42a",
+          "market": "FII",
+          "name": "VRE HOTÉIS - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII HÍBRIDO GESTÃO ATIVA - HOTEL",
+          "cnpj": "18.308.516/0001-63",
+          "registration": "",
+          "processNumber": "",
+          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "27.652.684/0001-62",
+          "volume": 53094329.5,
+          "date": "",
+          "rite": "ICVM 476",
+          "audience": "",
+          "status": "Dispensada de Registro",
+          "publications": [
+            {
+              "field": "Ultimo_Comunicado",
+              "label": "Ultimo Comunicado",
+              "value": "Comunicado de Encerramento",
+              "url": ""
+            },
+            {
+              "field": "Data_Comunicado",
+              "label": "Data Comunicado",
+              "value": "2017-01-23",
+              "url": ""
+            }
+          ]
+        }
+      ],
+      "byMarket": [
+        {
+          "market": "FIDC",
+          "count": 26,
+          "volume": 1586049000
+        },
+        {
+          "market": "FIAGRO",
+          "count": 6,
+          "volume": 693208000
+        },
+        {
+          "market": "FII",
+          "count": 24,
+          "volume": 3661055937.44
+        }
+      ]
+    },
+    {
       "key": "CNPJ:00806535000154",
       "name": "PLANNER CORRETORA DE VALORES S.A.",
       "cnpj": "00.806.535/0001-54",
@@ -7120,641 +7776,6 @@
       ]
     },
     {
-      "key": "CNPJ:27652684000162",
-      "name": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-      "cnpj": "27.652.684/0001-62",
-      "stats12m": {
-        "offers": 4,
-        "volume": 1675013444,
-        "offersWithVolume": 4,
-        "averageTicket": 418753361
-      },
-      "byMonth": [
-        {
-          "month": "2023-01",
-          "count": 1,
-          "volume": 125000043.48
-        },
-        {
-          "month": "2023-07",
-          "count": 1,
-          "volume": 124560000
-        },
-        {
-          "month": "2024-01",
-          "count": 1,
-          "volume": 68750000
-        },
-        {
-          "month": "2024-02",
-          "count": 1,
-          "volume": 62500000
-        },
-        {
-          "month": "2024-04",
-          "count": 1,
-          "volume": 124999993.7
-        },
-        {
-          "month": "2025-07",
-          "count": 1,
-          "volume": 120000000
-        },
-        {
-          "month": "2025-11",
-          "count": 1,
-          "volume": 36000000
-        },
-        {
-          "month": "2026-05",
-          "count": 1,
-          "volume": 450000000
-        },
-        {
-          "month": "2026-09",
-          "count": 1,
-          "volume": 180000000
-        },
-        {
-          "month": "2026-10",
-          "count": 1,
-          "volume": 1000000000
-        },
-        {
-          "month": "2026-11",
-          "count": 1,
-          "volume": 45013444
-        }
-      ],
-      "recentOffers": [
-        {
-          "id": "6e56923c2881325e",
-          "market": "FII",
-          "name": "CLASSE RIZA TERRAX RENDA DI DE RESP LIMITADA DO FII RIZA TERRAX INSTITUCIONAL",
-          "cnpj": "61.090.977/0001-31",
-          "registration": "28617",
-          "processNumber": "SRE/3625/2026",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 45013444,
-          "date": "2026-11-09",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "7184f02a0a754d24",
-          "market": "FII",
-          "name": "SUNO IMÓVEIS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-          "cnpj": "69.323.500/0001-60",
-          "registration": "28382",
-          "processNumber": "SRE/3393/2026",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 1000000000,
-          "date": "2026-10-19",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "5ddcda8c50a0169d",
-          "market": "FII",
-          "name": "MATRIZ FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
-          "cnpj": "68.132.550/0001-06",
-          "registration": "27749",
-          "processNumber": "SRE/2817/2026",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 180000000,
-          "date": "2026-09-02",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "4e3690b4b2c6614a",
-          "market": "FII",
-          "name": "LWTC FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
-          "cnpj": "36.501.249/0001-28",
-          "registration": "26469",
-          "processNumber": "SRE/1648/2026",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 450000000,
-          "date": "2026-05-26",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "b989c95e2607b168",
-          "market": "FII",
-          "name": "RIZA ESTIA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-          "cnpj": "63.574.892/0001-54",
-          "registration": "23374",
-          "processNumber": "SRE/3818/2025",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 36000000,
-          "date": "2025-11-21",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "ce64667d3438109d",
-          "market": "FII",
-          "name": "CORPORATE CHUCRI - FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
-          "cnpj": "61.762.309/0001-03",
-          "registration": "21627",
-          "processNumber": "SRE/2320/2025",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 120000000,
-          "date": "2025-07-30",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "4476c342a4da99c3",
-          "market": "FII",
-          "name": "MORE CRÉDITO IMOBILIÁRIO FII - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-          "cnpj": "51.192.125/0001-00",
-          "registration": "15435",
-          "processNumber": "SRE/1100/2024",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 124999993.7,
-          "date": "2024-04-19",
-          "rite": "Automático",
-          "audience": "Público geral",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "e9f1a1501092425b",
-          "market": "FII",
-          "name": "DAMA FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-          "cnpj": "53.866.872/0001-01",
-          "registration": "14779",
-          "processNumber": "SRE/0537/2024",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 62500000,
-          "date": "2024-02-29",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "ff089011e28ac814",
-          "market": "FII",
-          "name": "ÁRTEMIS FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-          "cnpj": "53.193.237/0001-00",
-          "registration": "4268",
-          "processNumber": "SRE/0062/2024",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 68750000,
-          "date": "2024-01-05",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "6e0afd0e649cc1ac",
-          "market": "FII",
-          "name": "MORE CRÉDITO IMOBILIÁRIO FII - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-          "cnpj": "51.192.125/0001-00",
-          "registration": "2233",
-          "processNumber": "SRE/1397/2023",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 124560000,
-          "date": "2023-07-11",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "d0a625450d7fc635",
-          "market": "FII",
-          "name": "MORE RECEBÍVEIS IMOBILIÁRIOS FII FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-          "cnpj": "40.102.474/0001-69",
-          "registration": "585",
-          "processNumber": "SRE/0069/2023",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 125000043.48,
-          "date": "2023-01-27",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "4520389c8377e00b",
-          "market": "FII",
-          "name": "BPGB-001 FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII",
-          "cnpj": "21.044.600/0001-21",
-          "registration": "",
-          "processNumber": "",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 40200000,
-          "date": "",
-          "rite": "ICVM 476",
-          "audience": "",
-          "status": "Dispensada de Registro",
-          "publications": [
-            {
-              "field": "Ultimo_Comunicado",
-              "label": "Ultimo Comunicado",
-              "value": "Comunicado de Encerramento",
-              "url": ""
-            },
-            {
-              "field": "Data_Comunicado",
-              "label": "Data Comunicado",
-              "value": "2017-03-02",
-              "url": ""
-            },
-            {
-              "field": "Data_Comunicado",
-              "label": "Data Comunicado",
-              "value": "2024-10-23",
-              "url": ""
-            }
-          ]
-        },
-        {
-          "id": "8f469497b7abd8ba",
-          "market": "FII",
-          "name": "CVPAR FUNDO DE INVESTIMENTO IMOBILIÁRIO DE CRI",
-          "cnpj": "38.294.329/0001-85",
-          "registration": "",
-          "processNumber": "",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 14000000,
-          "date": "",
-          "rite": "ICVM 476",
-          "audience": "",
-          "status": "Dispensada de Registro",
-          "publications": [
-            {
-              "field": "Ultimo_Comunicado",
-              "label": "Ultimo Comunicado",
-              "value": "Comunicado de Encerramento",
-              "url": ""
-            },
-            {
-              "field": "Data_Comunicado",
-              "label": "Data Comunicado",
-              "value": "2022-06-13",
-              "url": ""
-            }
-          ]
-        },
-        {
-          "id": "eea6655d33ca19a9",
-          "market": "FII",
-          "name": "CYRELA CRÉDITO - FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-          "cnpj": "36.501.233/0001-15",
-          "registration": "",
-          "processNumber": "",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 63913900,
-          "date": "",
-          "rite": "ICVM 476",
-          "audience": "",
-          "status": "Dispensada de Registro",
-          "publications": [
-            {
-              "field": "Ultimo_Comunicado",
-              "label": "Ultimo Comunicado",
-              "value": "Comunicado de Encerramento",
-              "url": ""
-            },
-            {
-              "field": "Data_Comunicado",
-              "label": "Data Comunicado",
-              "value": "2021-08-17",
-              "url": ""
-            },
-            {
-              "field": "Data_Comunicado",
-              "label": "Data Comunicado",
-              "value": "2022-02-08",
-              "url": ""
-            }
-          ]
-        },
-        {
-          "id": "0586eba96decd014",
-          "market": "FII",
-          "name": "EZTB Fundo de Investimento Imobiliário - FII",
-          "cnpj": "18.312.285/0001-61",
-          "registration": "",
-          "processNumber": "",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 250000000,
-          "date": "",
-          "rite": "ICVM 476",
-          "audience": "",
-          "status": "Dispensada de Registro",
-          "publications": [
-            {
-              "field": "Ultimo_Comunicado",
-              "label": "Ultimo Comunicado",
-              "value": "Comunicado de Encerramento",
-              "url": ""
-            },
-            {
-              "field": "Data_Comunicado",
-              "label": "Data Comunicado",
-              "value": "2024-10-23",
-              "url": ""
-            },
-            {
-              "field": "Data_Comunicado",
-              "label": "Data Comunicado",
-              "value": "2017-09-15",
-              "url": ""
-            }
-          ]
-        },
-        {
-          "id": "2b98533d1b358dd7",
-          "market": "FII",
-          "name": "FATOR VERITA FUNDO DE INVESTIMENTO IMOBILIARIO",
-          "cnpj": "11.664.201/0001-00",
-          "registration": "",
-          "processNumber": "",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 299999893.44,
-          "date": "",
-          "rite": "ICVM 476",
-          "audience": "",
-          "status": "Dispensada de Registro",
-          "publications": [
-            {
-              "field": "Ultimo_Comunicado",
-              "label": "Ultimo Comunicado",
-              "value": "Comunicado de Encerramento",
-              "url": ""
-            },
-            {
-              "field": "Data_Comunicado",
-              "label": "Data Comunicado",
-              "value": "2022-04-11",
-              "url": ""
-            }
-          ]
-        },
-        {
-          "id": "e30e020f53ae530f",
-          "market": "FII",
-          "name": "FUNDO DE INVESTIMENTO IMOBILIÁRIO MOGNO CERTIFICADOS DE RECEBÍVEIS IMOBILIÁRIOS HIGH GRADE",
-          "cnpj": "35.652.204/0001-91",
-          "registration": "",
-          "processNumber": "",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 1170400,
-          "date": "",
-          "rite": "ICVM 476",
-          "audience": "",
-          "status": "Dispensada de Registro",
-          "publications": [
-            {
-              "field": "Ultimo_Comunicado",
-              "label": "Ultimo Comunicado",
-              "value": "Comunicado de Encerramento",
-              "url": ""
-            },
-            {
-              "field": "Data_Comunicado",
-              "label": "Data Comunicado",
-              "value": "2021-02-05",
-              "url": ""
-            }
-          ]
-        },
-        {
-          "id": "5a040dedccb45f8b",
-          "market": "FII",
-          "name": "FUNDO DE INVESTIMENTO IMOBILIARIO MOGNO FUNDO DE FUNDOS",
-          "cnpj": "29.216.463/0001-77",
-          "registration": "",
-          "processNumber": "",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 254496749.48000002,
-          "date": "",
-          "rite": "ICVM 476",
-          "audience": "",
-          "status": "Dispensada de Registro",
-          "publications": [
-            {
-              "field": "Ultimo_Comunicado",
-              "label": "Ultimo Comunicado",
-              "value": "Comunicado de Encerramento",
-              "url": ""
-            },
-            {
-              "field": "Data_Comunicado",
-              "label": "Data Comunicado",
-              "value": "2019-09-03",
-              "url": ""
-            },
-            {
-              "field": "Data_Comunicado",
-              "label": "Data Comunicado",
-              "value": "2020-06-23",
-              "url": ""
-            }
-          ]
-        },
-        {
-          "id": "010842081e481982",
-          "market": "FII",
-          "name": "FUNDO DE INVESTIMENTO IMOBILIARIO VERA CRUZ REAL ESTATE/RFM DESENVOLVIMENTO RESIDENCIAL",
-          "cnpj": "40.041.739/0001-66",
-          "registration": "",
-          "processNumber": "",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 0,
-          "date": "",
-          "rite": "ICVM 476",
-          "audience": "",
-          "status": "Dispensada de Registro",
-          "publications": [
-            {
-              "field": "Ultimo_Comunicado",
-              "label": "Ultimo Comunicado",
-              "value": "Comunicado de Encerramento",
-              "url": ""
-            },
-            {
-              "field": "Data_Comunicado",
-              "label": "Data Comunicado",
-              "value": "2021-05-20",
-              "url": ""
-            }
-          ]
-        },
-        {
-          "id": "1a4636d79bf6e9d3",
-          "market": "FII",
-          "name": "MALLS BRASIL PLURAL FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-          "cnpj": "26.499.833/0001-32",
-          "registration": "",
-          "processNumber": "",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 170087208.84,
-          "date": "",
-          "rite": "ICVM 476",
-          "audience": "",
-          "status": "Dispensada de Registro",
-          "publications": [
-            {
-              "field": "Ultimo_Comunicado",
-              "label": "Ultimo Comunicado",
-              "value": "Comunicado de Encerramento",
-              "url": ""
-            },
-            {
-              "field": "Data_Comunicado",
-              "label": "Data Comunicado",
-              "value": "2022-12-09",
-              "url": ""
-            }
-          ]
-        },
-        {
-          "id": "352812f46ae615a9",
-          "market": "FII",
-          "name": "PLURAL RENDA URBANA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-          "cnpj": "36.501.210/0001-00",
-          "registration": "",
-          "processNumber": "",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 79999975,
-          "date": "",
-          "rite": "ICVM 476",
-          "audience": "",
-          "status": "Dispensada de Registro",
-          "publications": [
-            {
-              "field": "Ultimo_Comunicado",
-              "label": "Ultimo Comunicado",
-              "value": "Comunicado de Encerramento",
-              "url": ""
-            },
-            {
-              "field": "Data_Comunicado",
-              "label": "Data Comunicado",
-              "value": "2021-09-08",
-              "url": ""
-            }
-          ]
-        },
-        {
-          "id": "18750605d9d0b9ed",
-          "market": "FII",
-          "name": "SPA FUNDO DE INVESTIMENTO IMOBILIÁRIO",
-          "cnpj": "18.311.024/0001-27",
-          "registration": "",
-          "processNumber": "",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 11270000,
-          "date": "",
-          "rite": "ICVM 476",
-          "audience": "",
-          "status": "Dispensada de Registro",
-          "publications": [
-            {
-              "field": "Ultimo_Comunicado",
-              "label": "Ultimo Comunicado",
-              "value": "Comunicado de Encerramento",
-              "url": ""
-            },
-            {
-              "field": "Data_Comunicado",
-              "label": "Data Comunicado",
-              "value": "2016-12-05",
-              "url": ""
-            }
-          ]
-        },
-        {
-          "id": "93ff6997f47af42a",
-          "market": "FII",
-          "name": "VRE HOTÉIS - FUNDO DE INVESTIMENTO IMOBILIÁRIO - FII HÍBRIDO GESTÃO ATIVA - HOTEL",
-          "cnpj": "18.308.516/0001-63",
-          "registration": "",
-          "processNumber": "",
-          "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "27.652.684/0001-62",
-          "volume": 53094329.5,
-          "date": "",
-          "rite": "ICVM 476",
-          "audience": "",
-          "status": "Dispensada de Registro",
-          "publications": [
-            {
-              "field": "Ultimo_Comunicado",
-              "label": "Ultimo Comunicado",
-              "value": "Comunicado de Encerramento",
-              "url": ""
-            },
-            {
-              "field": "Data_Comunicado",
-              "label": "Data Comunicado",
-              "value": "2017-01-23",
-              "url": ""
-            }
-          ]
-        }
-      ],
-      "byMarket": [
-        {
-          "market": "FIDC",
-          "count": 26,
-          "volume": 1586049000
-        },
-        {
-          "market": "FIAGRO",
-          "count": 6,
-          "volume": 693208000
-        },
-        {
-          "market": "FII",
-          "count": 23,
-          "volume": 3575055937.44
-        }
-      ]
-    },
-    {
       "key": "CNPJ:36266751000100",
       "name": "FINVEST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
       "cnpj": "36.266.751/0001-00",
@@ -8163,8 +8184,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 53,
-          "volume": 5420925994.73
+          "count": 54,
+          "volume": 5520925994.73
         },
         {
           "market": "FIAGRO",
@@ -8622,8 +8643,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 257,
-          "volume": 7421858107.500001
+          "count": 258,
+          "volume": 7431858107.500001
         },
         {
           "market": "FIAGRO",
@@ -14015,8 +14036,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 47,
-          "volume": 638400045.95
+          "count": 48,
+          "volume": 647400045.95
         },
         {
           "market": "FIAGRO",
@@ -14970,8 +14991,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 11,
-          "volume": 3294500000
+          "count": 12,
+          "volume": 4214500000
         },
         {
           "market": "FIAGRO",
