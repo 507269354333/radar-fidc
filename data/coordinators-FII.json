@@ -1,10 +1,10 @@
 {
   "market": "FII",
-  "generatedAt": "2026-12-24T17:46:08.144Z",
+  "generatedAt": "2026-12-25T17:47:35.281Z",
   "source": {
     "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "updatedAt": "2026-12-24T08:00:45.763370"
+    "updatedAt": "2026-12-25T08:00:43.181327"
   },
   "coordinators": [
     {
@@ -614,17 +614,12 @@
       "name": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
       "cnpj": "59.281.253/0001-23",
       "stats12m": {
-        "offers": 21,
-        "volume": 6889532230.07,
-        "offersWithVolume": 21,
-        "averageTicket": 328072963.33666664
+        "offers": 22,
+        "volume": 6981332230.07,
+        "offersWithVolume": 22,
+        "averageTicket": 317333283.185
       },
       "byMonth": [
-        {
-          "month": "2024-12",
-          "count": 1,
-          "volume": 430000000
-        },
         {
           "month": "2025-01",
           "count": 3,
@@ -709,9 +704,30 @@
           "month": "2026-11",
           "count": 2,
           "volume": 400000000
+        },
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 91800000
         }
       ],
       "recentOffers": [
+        {
+          "id": "d11189b5a3bab78d",
+          "market": "FII",
+          "name": "HEDGE FUND DOME FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+          "cnpj": "65.223.097/0001-47",
+          "registration": "29336",
+          "processNumber": "SRE/4277/2026",
+          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
+          "leaderCnpj": "59.281.253/0001-23",
+          "volume": 91800000,
+          "date": "2026-12-24",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "a9d877abcce62b52",
           "market": "FII",
@@ -1175,22 +1191,6 @@
           "audience": "Profissional",
           "status": "Oferta Encerrada",
           "publications": []
-        },
-        {
-          "id": "e1fc6427c01cd01f",
-          "market": "FII",
-          "name": "LEBLON REALTY DESENVOLVIMENTO II FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-          "cnpj": "61.816.615/0001-85",
-          "registration": "21708",
-          "processNumber": "SRE/2393/2025",
-          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-          "leaderCnpj": "59.281.253/0001-23",
-          "volume": 15000000,
-          "date": "2025-08-05",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
         }
       ],
       "byMarket": [
@@ -1206,8 +1206,8 @@
         },
         {
           "market": "FII",
-          "count": 181,
-          "volume": 27433101446.090004
+          "count": 182,
+          "volume": 27524901446.090004
         }
       ]
     },
@@ -2400,8 +2400,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 167,
-          "volume": 11318333073.809996
+          "count": 168,
+          "volume": 11333333073.809996
         },
         {
           "market": "FIAGRO",
@@ -3426,17 +3426,12 @@
       "name": "BANCO DAYCOVAL S.A.",
       "cnpj": "62.232.889/0001-90",
       "stats12m": {
-        "offers": 8,
-        "volume": 977875626.5699999,
-        "offersWithVolume": 8,
-        "averageTicket": 122234453.32124999
+        "offers": 9,
+        "volume": 997875626.5699999,
+        "offersWithVolume": 9,
+        "averageTicket": 110875069.61888888
       },
       "byMonth": [
-        {
-          "month": "2024-05",
-          "count": 2,
-          "volume": 307500000
-        },
         {
           "month": "2024-06",
           "count": 2,
@@ -3521,9 +3516,30 @@
           "month": "2026-10",
           "count": 1,
           "volume": 71588200
+        },
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 20000000
         }
       ],
       "recentOffers": [
+        {
+          "id": "ffcc6cb1b7d37809",
+          "market": "FII",
+          "name": "LIFT DIRECTCON I FUNDO DE INVESTIMENTO IMOBILIARIO DE RESPONSABILIDADE LIMITADA",
+          "cnpj": "69.695.064/0001-50",
+          "registration": "29354",
+          "processNumber": "SRE/4271/2026",
+          "leader": "BANCO DAYCOVAL S.A.",
+          "leaderCnpj": "62.232.889/0001-90",
+          "volume": 20000000,
+          "date": "2026-12-24",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "78e24831f09f6294",
           "market": "FII",
@@ -3987,39 +4003,23 @@
           "audience": "Qualificado",
           "status": "Oferta Encerrada",
           "publications": []
-        },
-        {
-          "id": "09f175299803a82c",
-          "market": "FII",
-          "name": "SPECIALE REAL ESTATE DEVELOPMENT II FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
-          "cnpj": "54.635.301/0001-10",
-          "registration": "15869",
-          "processNumber": "SRE/1484/2024",
-          "leader": "BANCO DAYCOVAL S.A.",
-          "leaderCnpj": "62.232.889/0001-90",
-          "volume": 120000000,
-          "date": "2024-05-27",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Oferta Encerrada",
-          "publications": []
         }
       ],
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 213,
-          "volume": 17865952056.010002
+          "count": 215,
+          "volume": 17911392056.010002
         },
         {
           "market": "FIAGRO",
-          "count": 23,
-          "volume": 2029127400
+          "count": 24,
+          "volume": 2079127400
         },
         {
           "market": "FII",
-          "count": 44,
-          "volume": 4249012290.5000005
+          "count": 45,
+          "volume": 4269012290.5000005
         }
       ]
     },
@@ -8512,7 +8512,7 @@
         {
           "market": "FIDC",
           "count": 35,
-          "volume": 27562752000
+          "volume": 27957752000
         },
         {
           "market": "FIAGRO",
@@ -11741,7 +11741,7 @@
           "date": "2026-11-17",
           "rite": "Automático",
           "audience": "Profissional",
-          "status": "Registro Concedido",
+          "status": "Oferta Encerrada",
           "publications": []
         },
         {

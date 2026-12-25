@@ -1,10 +1,10 @@
 {
   "market": "FIAGRO",
-  "generatedAt": "2026-12-24T17:46:08.143Z",
+  "generatedAt": "2026-12-25T17:47:35.279Z",
   "source": {
     "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "updatedAt": "2026-12-24T08:00:45.763370"
+    "updatedAt": "2026-12-25T08:00:43.181327"
   },
   "coordinators": [
     {
@@ -408,10 +408,10 @@
       "name": "BANCO DAYCOVAL S.A.",
       "cnpj": "62.232.889/0001-90",
       "stats12m": {
-        "offers": 12,
-        "volume": 954327400,
-        "offersWithVolume": 12,
-        "averageTicket": 79527283.33333333
+        "offers": 13,
+        "volume": 1004327400,
+        "offersWithVolume": 13,
+        "averageTicket": 77255953.84615384
       },
       "byMonth": [
         {
@@ -491,11 +491,27 @@
         },
         {
           "month": "2026-12",
-          "count": 2,
-          "volume": 210000000
+          "count": 3,
+          "volume": 260000000
         }
       ],
       "recentOffers": [
+        {
+          "id": "e38fa6317b333050",
+          "market": "FIAGRO",
+          "name": "D105 FIAGRO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+          "cnpj": "68.281.164/0001-78",
+          "registration": "29364",
+          "processNumber": "SRE/4281/2026",
+          "leader": "BANCO DAYCOVAL S.A.",
+          "leaderCnpj": "62.232.889/0001-90",
+          "volume": 50000000,
+          "date": "2026-12-24",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "ca10d1d9f6d6464f",
           "market": "FIAGRO",
@@ -868,18 +884,18 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 213,
-          "volume": 17865952056.010002
+          "count": 215,
+          "volume": 17911392056.010002
         },
         {
           "market": "FIAGRO",
-          "count": 23,
-          "volume": 2029127400
+          "count": 24,
+          "volume": 2079127400
         },
         {
           "market": "FII",
-          "count": 44,
-          "volume": 4249012290.5000005
+          "count": 45,
+          "volume": 4269012290.5000005
         }
       ]
     },
@@ -1453,8 +1469,8 @@
         },
         {
           "market": "FII",
-          "count": 181,
-          "volume": 27433101446.090004
+          "count": 182,
+          "volume": 27524901446.090004
         }
       ]
     },
@@ -1855,8 +1871,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 167,
-          "volume": 11318333073.809996
+          "count": 168,
+          "volume": 11333333073.809996
         },
         {
           "market": "FIAGRO",
@@ -3969,7 +3985,7 @@
         {
           "market": "FIDC",
           "count": 35,
-          "volume": 27562752000
+          "volume": 27957752000
         },
         {
           "market": "FIAGRO",
