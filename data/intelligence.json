@@ -1,6 +1,6 @@
 {
   "month": "2026-11",
-  "generatedAt": "2026-12-25T17:47:35.230Z",
+  "generatedAt": "2026-12-28T21:30:47.787Z",
   "brief": {
     "headline": "FIAGRO lidera a pressão relativa de oferta; funding define a capacidade de absorção.",
     "summary": "O Radar lê a competência 2026-11 combinando atividade primária, amplitude de participantes, concentração e funding. A direção é inferida por sinais convergentes; nenhum índice isolado é tratado como previsão.",
@@ -19,12 +19,12 @@
         "IROP": 44.791666666666664,
         "IRBD": 41.666666666666664,
         "IRCC": 10.356421051510665,
-        "IRFC": 30.86764705882353,
-        "IRPM": 40.61446078431372
+        "IRFC": 49.970588235294116,
+        "IRPM": 46.3453431372549
       },
       "bands": {
         "offer": "intermediário",
-        "funding": "baixo",
+        "funding": "intermediário",
         "pulse": "intermediário",
         "concentration": "baixo"
       }
@@ -37,12 +37,12 @@
         "IROP": 72.08333333333333,
         "IRBD": 62.5,
         "IRCC": 43.62657748095404,
-        "IRFC": 30.86764705882353,
-        "IRPM": 59.718627450980385
+        "IRFC": 49.970588235294116,
+        "IRPM": 65.44950980392156
       },
       "bands": {
         "offer": "alto",
-        "funding": "baixo",
+        "funding": "intermediário",
         "pulse": "intermediário",
         "concentration": "intermediário"
       }
@@ -55,12 +55,12 @@
         "IROP": 47.5,
         "IRBD": 54.16666666666667,
         "IRCC": 29.015206861493205,
-        "IRFC": 30.86764705882353,
-        "IRPM": 42.51029411764706
+        "IRFC": 49.970588235294116,
+        "IRPM": 48.241176470588236
       },
       "bands": {
         "offer": "intermediário",
-        "funding": "baixo",
+        "funding": "intermediário",
         "pulse": "intermediário",
         "concentration": "baixo"
       }
@@ -79,7 +79,7 @@
         },
         {
           "label": "IRFC",
-          "value": 30.86764705882353,
+          "value": 49.970588235294116,
           "source": "Metodologia Radar / BCB"
         },
         {
@@ -129,12 +129,12 @@
         },
         {
           "label": "IRPM FIAGRO",
-          "value": 59.718627450980385,
+          "value": 65.44950980392156,
           "source": "Metodologia Radar / CVM + BCB"
         },
         {
           "label": "IRFC comum",
-          "value": 30.86764705882353,
+          "value": 49.970588235294116,
           "source": "Metodologia Radar / BCB"
         }
       ],
@@ -169,7 +169,7 @@
         },
         {
           "label": "IRFC",
-          "value": 30.86764705882353,
+          "value": 49.970588235294116,
           "source": "Metodologia Radar / BCB"
         },
         {
@@ -209,8 +209,8 @@
       "market": "FIDC",
       "current": {
         "IROP": 44.791666666666664,
-        "IRPM": 40.61446078431372,
-        "IRFC": 30.86764705882353
+        "IRPM": 46.3453431372549,
+        "IRFC": 49.970588235294116
       },
       "scenarios": [
         {
@@ -235,8 +235,8 @@
       "market": "FIAGRO",
       "current": {
         "IROP": 72.08333333333333,
-        "IRPM": 59.718627450980385,
-        "IRFC": 30.86764705882353
+        "IRPM": 65.44950980392156,
+        "IRFC": 49.970588235294116
       },
       "scenarios": [
         {
@@ -261,8 +261,8 @@
       "market": "FII",
       "current": {
         "IROP": 47.5,
-        "IRPM": 42.51029411764706,
-        "IRFC": 30.86764705882353
+        "IRPM": 48.241176470588236,
+        "IRFC": 49.970588235294116
       },
       "scenarios": [
         {
@@ -617,14 +617,14 @@
         "label": "Estimativa Selic",
         "value": 13.65,
         "unit": "% a.a.",
-        "date": "24/12/2026",
+        "date": "28/12/2026",
         "source": "ANBIMA"
       },
       {
         "label": "DI-B3",
         "value": 13.65,
         "unit": "% a.a.",
-        "date": "24/12/2026",
+        "date": "28/12/2026",
         "source": "ANBIMA"
       },
       {
@@ -636,9 +636,9 @@
       },
       {
         "label": "Dólar venda",
-        "value": 5.6779,
+        "value": 5.6691,
         "unit": "R$/US$",
-        "date": "24/12/2026",
+        "date": "28/12/2026",
         "source": "ANBIMA"
       }
     ],
@@ -652,23 +652,23 @@
       },
       {
         "label": "Spread PJ",
-        "value": 5,
+        "value": 4.3,
         "unit": "p.p.",
-        "date": "2026-10-01",
+        "date": "2026-11-01",
         "source": "BCB / SGS"
       },
       {
         "label": "Inadimplência PJ",
-        "value": 3.32,
+        "value": 3.35,
         "unit": "%",
-        "date": "2026-10-01",
+        "date": "2026-11-01",
         "source": "BCB / SGS"
       },
       {
         "label": "Saldo de crédito PJ",
-        "value": 2747382,
+        "value": 2759775,
         "unit": "R$ milhões",
-        "date": "2026-10-01",
+        "date": "2026-11-01",
         "source": "BCB / SGS"
       }
     ]
@@ -777,7 +777,7 @@
         "funding": {
           "code": "IRFC",
           "name": "Índice Radar de Condições de Funding",
-          "score": 30.86764705882353,
+          "score": 49.970588235294116,
           "components": [
             {
               "key": "selic",
@@ -790,30 +790,30 @@
             {
               "key": "spreadPJ",
               "label": "Spread PJ",
-              "value": 5,
-              "date": "2026-10-01",
-              "score": 32.5,
+              "value": 4.3,
+              "date": "2026-11-01",
+              "score": 90,
               "weight": 0.3
             },
             {
               "key": "inadPJ",
               "label": "Inadimplência PJ",
-              "value": 3.32,
-              "date": "2026-10-01",
-              "score": 10,
+              "value": 3.35,
+              "date": "2026-11-01",
+              "score": 7.5,
               "weight": 0.2
             },
             {
               "key": "credito3m",
               "label": "Crescimento 3m do saldo PJ",
-              "value": 0.6712929204246709,
-              "date": "2026-10-01",
-              "score": 20.588235294117645,
+              "value": 1.0155082427688367,
+              "date": "2026-11-01",
+              "score": 32.35294117647059,
               "weight": 0.2
             }
           ],
           "asOf": "2026-11-30",
-          "interpretation": "restritivas",
+          "interpretation": "neutras/medianas",
           "education": {
             "code": "IRFC",
             "name": "Índice Radar de Condições de Funding",
@@ -832,15 +832,15 @@
               "Não incorpora diretamente fluxo de fundos, book de ordens ou captação efetiva.",
               "É um indicador de regime, não uma taxa de funding de uma operação específica."
             ],
-            "score": 30.86764705882353,
-            "band": "faixa baixa",
-            "currentReading": "O ambiente de funding está relativamente restritivo dentro da amostra observada. Score 31/100, faixa baixa próximo da transição para a faixa intermediária."
+            "score": 49.970588235294116,
+            "band": "faixa intermediária",
+            "currentReading": "O funding está em zona intermediária: não há evidência suficiente de abundância nem de restrição extrema. Score 50/100, faixa intermediária."
           }
         },
         "pulse": {
           "code": "IRPM",
           "name": "Índice Radar de Pulso de Mercado",
-          "score": 40.61446078431372,
+          "score": 46.3453431372549,
           "interpretation": "equilibrado",
           "education": {
             "code": "IRPM",
@@ -860,9 +860,9 @@
               "Não substitui análise de cada vertical ou operação.",
               "Ainda está construindo histórico de validação fora da amostra."
             ],
-            "score": 40.61446078431372,
+            "score": 46.3453431372549,
             "band": "faixa intermediária",
-            "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 41/100, faixa intermediária."
+            "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 46/100, faixa intermediária."
           }
         },
         "projection": {
@@ -1008,7 +1008,7 @@
         "funding": {
           "code": "IRFC",
           "name": "Índice Radar de Condições de Funding",
-          "score": 30.86764705882353,
+          "score": 49.970588235294116,
           "components": [
             {
               "key": "selic",
@@ -1021,30 +1021,30 @@
             {
               "key": "spreadPJ",
               "label": "Spread PJ",
-              "value": 5,
-              "date": "2026-10-01",
-              "score": 32.5,
+              "value": 4.3,
+              "date": "2026-11-01",
+              "score": 90,
               "weight": 0.3
             },
             {
               "key": "inadPJ",
               "label": "Inadimplência PJ",
-              "value": 3.32,
-              "date": "2026-10-01",
-              "score": 10,
+              "value": 3.35,
+              "date": "2026-11-01",
+              "score": 7.5,
               "weight": 0.2
             },
             {
               "key": "credito3m",
               "label": "Crescimento 3m do saldo PJ",
-              "value": 0.6712929204246709,
-              "date": "2026-10-01",
-              "score": 20.588235294117645,
+              "value": 1.0155082427688367,
+              "date": "2026-11-01",
+              "score": 32.35294117647059,
               "weight": 0.2
             }
           ],
           "asOf": "2026-11-30",
-          "interpretation": "restritivas",
+          "interpretation": "neutras/medianas",
           "education": {
             "code": "IRFC",
             "name": "Índice Radar de Condições de Funding",
@@ -1063,15 +1063,15 @@
               "Não incorpora diretamente fluxo de fundos, book de ordens ou captação efetiva.",
               "É um indicador de regime, não uma taxa de funding de uma operação específica."
             ],
-            "score": 30.86764705882353,
-            "band": "faixa baixa",
-            "currentReading": "O ambiente de funding está relativamente restritivo dentro da amostra observada. Score 31/100, faixa baixa próximo da transição para a faixa intermediária."
+            "score": 49.970588235294116,
+            "band": "faixa intermediária",
+            "currentReading": "O funding está em zona intermediária: não há evidência suficiente de abundância nem de restrição extrema. Score 50/100, faixa intermediária."
           }
         },
         "pulse": {
           "code": "IRPM",
           "name": "Índice Radar de Pulso de Mercado",
-          "score": 59.718627450980385,
+          "score": 65.44950980392156,
           "interpretation": "equilibrado",
           "education": {
             "code": "IRPM",
@@ -1091,9 +1091,9 @@
               "Não substitui análise de cada vertical ou operação.",
               "Ainda está construindo histórico de validação fora da amostra."
             ],
-            "score": 59.718627450980385,
+            "score": 65.44950980392156,
             "band": "faixa intermediária",
-            "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 60/100, faixa intermediária."
+            "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 65/100, faixa intermediária próximo da transição para a faixa alta."
           }
         },
         "projection": {
@@ -1231,7 +1231,7 @@
         "funding": {
           "code": "IRFC",
           "name": "Índice Radar de Condições de Funding",
-          "score": 30.86764705882353,
+          "score": 49.970588235294116,
           "components": [
             {
               "key": "selic",
@@ -1244,30 +1244,30 @@
             {
               "key": "spreadPJ",
               "label": "Spread PJ",
-              "value": 5,
-              "date": "2026-10-01",
-              "score": 32.5,
+              "value": 4.3,
+              "date": "2026-11-01",
+              "score": 90,
               "weight": 0.3
             },
             {
               "key": "inadPJ",
               "label": "Inadimplência PJ",
-              "value": 3.32,
-              "date": "2026-10-01",
-              "score": 10,
+              "value": 3.35,
+              "date": "2026-11-01",
+              "score": 7.5,
               "weight": 0.2
             },
             {
               "key": "credito3m",
               "label": "Crescimento 3m do saldo PJ",
-              "value": 0.6712929204246709,
-              "date": "2026-10-01",
-              "score": 20.588235294117645,
+              "value": 1.0155082427688367,
+              "date": "2026-11-01",
+              "score": 32.35294117647059,
               "weight": 0.2
             }
           ],
           "asOf": "2026-11-30",
-          "interpretation": "restritivas",
+          "interpretation": "neutras/medianas",
           "education": {
             "code": "IRFC",
             "name": "Índice Radar de Condições de Funding",
@@ -1286,15 +1286,15 @@
               "Não incorpora diretamente fluxo de fundos, book de ordens ou captação efetiva.",
               "É um indicador de regime, não uma taxa de funding de uma operação específica."
             ],
-            "score": 30.86764705882353,
-            "band": "faixa baixa",
-            "currentReading": "O ambiente de funding está relativamente restritivo dentro da amostra observada. Score 31/100, faixa baixa próximo da transição para a faixa intermediária."
+            "score": 49.970588235294116,
+            "band": "faixa intermediária",
+            "currentReading": "O funding está em zona intermediária: não há evidência suficiente de abundância nem de restrição extrema. Score 50/100, faixa intermediária."
           }
         },
         "pulse": {
           "code": "IRPM",
           "name": "Índice Radar de Pulso de Mercado",
-          "score": 42.51029411764706,
+          "score": 48.241176470588236,
           "interpretation": "equilibrado",
           "education": {
             "code": "IRPM",
@@ -1314,9 +1314,9 @@
               "Não substitui análise de cada vertical ou operação.",
               "Ainda está construindo histórico de validação fora da amostra."
             ],
-            "score": 42.51029411764706,
+            "score": 48.241176470588236,
             "band": "faixa intermediária",
-            "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 43/100, faixa intermediária."
+            "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 48/100, faixa intermediária."
           }
         },
         "projection": {
@@ -1459,7 +1459,7 @@
         "funding": {
           "code": "IRFC",
           "name": "Índice Radar de Condições de Funding",
-          "score": 30.86764705882353,
+          "score": 49.970588235294116,
           "components": [
             {
               "key": "selic",
@@ -1472,30 +1472,30 @@
             {
               "key": "spreadPJ",
               "label": "Spread PJ",
-              "value": 5,
-              "date": "2026-10-01",
-              "score": 32.5,
+              "value": 4.3,
+              "date": "2026-11-01",
+              "score": 90,
               "weight": 0.3
             },
             {
               "key": "inadPJ",
               "label": "Inadimplência PJ",
-              "value": 3.32,
-              "date": "2026-10-01",
-              "score": 10,
+              "value": 3.35,
+              "date": "2026-11-01",
+              "score": 7.5,
               "weight": 0.2
             },
             {
               "key": "credito3m",
               "label": "Crescimento 3m do saldo PJ",
-              "value": 0.6712929204246709,
-              "date": "2026-10-01",
-              "score": 20.588235294117645,
+              "value": 1.0155082427688367,
+              "date": "2026-11-01",
+              "score": 32.35294117647059,
               "weight": 0.2
             }
           ],
           "asOf": "2026-11-30",
-          "interpretation": "restritivas",
+          "interpretation": "neutras/medianas",
           "education": {
             "code": "IRFC",
             "name": "Índice Radar de Condições de Funding",
@@ -1514,15 +1514,15 @@
               "Não incorpora diretamente fluxo de fundos, book de ordens ou captação efetiva.",
               "É um indicador de regime, não uma taxa de funding de uma operação específica."
             ],
-            "score": 30.86764705882353,
-            "band": "faixa baixa",
-            "currentReading": "O ambiente de funding está relativamente restritivo dentro da amostra observada. Score 31/100, faixa baixa próximo da transição para a faixa intermediária."
+            "score": 49.970588235294116,
+            "band": "faixa intermediária",
+            "currentReading": "O funding está em zona intermediária: não há evidência suficiente de abundância nem de restrição extrema. Score 50/100, faixa intermediária."
           }
         },
         "pulse": {
           "code": "IRPM",
           "name": "Índice Radar de Pulso de Mercado - 3 mercados",
-          "score": 47.614460784313714,
+          "score": 53.3453431372549,
           "interpretation": "equilibrado",
           "education": {
             "code": "IRPM",
@@ -1542,9 +1542,9 @@
               "Não substitui análise de cada vertical ou operação.",
               "Ainda está construindo histórico de validação fora da amostra."
             ],
-            "score": 47.614460784313714,
+            "score": 53.3453431372549,
             "band": "faixa intermediária",
-            "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 48/100, faixa intermediária."
+            "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 53/100, faixa intermediária."
           }
         },
         "projection": {
@@ -1706,23 +1706,23 @@
       "qualitative": "Sim, como camada posterior e separada. A interpretação Radar explica mecanismos, contexto regulatório, confirmação e invalidação; ela não altera retrospectivamente o score.",
       "caveat": "Os índices são proprietários, não oficiais e ainda constroem track record histórico. Não devem ser apresentados como modelos preditivos validados de longo prazo."
     },
-    "generatedAt": "2026-12-25T17:47:35.229Z"
+    "generatedAt": "2026-12-28T21:30:47.786Z"
   },
   "sources": {
     "cvm": {
       "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
       "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-      "updatedAt": "2026-12-25T08:00:43.181327"
+      "updatedAt": "2026-12-28T08:01:23.457169"
     },
     "bcb": {
       "name": "Banco Central do Brasil — SGS",
       "url": "https://www.bcb.gov.br/estatisticas/indecoreestruturacao",
-      "updatedAt": "2026-12-25T17:47:34.704Z"
+      "updatedAt": "2026-12-28T21:30:47.756Z"
     },
     "anbima": {
       "name": "ANBIMA — Quadro de Indicadores",
       "url": "https://www.anbima.com.br/informacoes/indicadores/",
-      "updatedAt": "24/12/2026 11:34"
+      "updatedAt": "28/12/2026 17:02"
     }
   },
   "methodology": "Inteligência Radar = dado oficial + índices proprietários + mecanismo econômico + critérios de confirmação/invalidação. A camada regulatória descreve primeiro o conteúdo observado na fonte oficial, separa a interpretação operacional do Radar e organiza aplicabilidade, gap, processo, evidência e monitoramento. Cenários não são promessa de resultado, previsão garantida nem recomendação de investimento."

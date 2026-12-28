@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:47:35.266Z",
+  "generatedAt": "2026-12-28T21:30:47.844Z",
   "macro": {
     "generatedAt": "2026-12-25T03:15:30.231Z",
     "items": [
@@ -166,7 +166,7 @@
   "overview": {
     "source": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "sourceUrl": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "sourceUpdatedAt": "2026-12-25T08:00:43.181327",
+    "sourceUpdatedAt": "2026-12-28T08:01:23.457169",
     "count": 4693,
     "analytics": {
       "latestMonth": "2026-12",
@@ -529,7 +529,7 @@
           "volumeComponents": 1,
           "rite": "Automático",
           "audience": "Profissional",
-          "status": "Registro Concedido",
+          "status": "Registro Caducado",
           "date": "2026-12-24",
           "dateBasis": "registro",
           "securities": [
@@ -1057,8 +1057,8 @@
         "funding": {
           "code": "IRFC",
           "name": "Índice Radar de Condições de Funding",
-          "score": 30.86764705882353,
-          "interpretation": "restritivas",
+          "score": 49.970588235294116,
+          "interpretation": "neutras/medianas",
           "education": {
             "code": "IRFC",
             "name": "Índice Radar de Condições de Funding",
@@ -1077,15 +1077,15 @@
               "Não incorpora diretamente fluxo de fundos, book de ordens ou captação efetiva.",
               "É um indicador de regime, não uma taxa de funding de uma operação específica."
             ],
-            "score": 30.86764705882353,
-            "band": "faixa baixa",
-            "currentReading": "O ambiente de funding está relativamente restritivo dentro da amostra observada. Score 31/100, faixa baixa próximo da transição para a faixa intermediária."
+            "score": 49.970588235294116,
+            "band": "faixa intermediária",
+            "currentReading": "O funding está em zona intermediária: não há evidência suficiente de abundância nem de restrição extrema. Score 50/100, faixa intermediária."
           }
         },
         "pulse": {
           "code": "IRPM",
           "name": "Índice Radar de Pulso de Mercado - 3 mercados",
-          "score": 47.614460784313714,
+          "score": 53.3453431372549,
           "interpretation": "equilibrado",
           "education": {
             "code": "IRPM",
@@ -1105,9 +1105,9 @@
               "Não substitui análise de cada vertical ou operação.",
               "Ainda está construindo histórico de validação fora da amostra."
             ],
-            "score": 47.614460784313714,
+            "score": 53.3453431372549,
             "band": "faixa intermediária",
-            "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 48/100, faixa intermediária."
+            "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 53/100, faixa intermediária."
           }
         }
       }
