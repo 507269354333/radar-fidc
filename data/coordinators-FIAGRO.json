@@ -1,10 +1,10 @@
 {
   "market": "FIAGRO",
-  "generatedAt": "2026-12-28T21:30:47.861Z",
+  "generatedAt": "2026-12-29T18:50:44.165Z",
   "source": {
     "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "updatedAt": "2026-12-28T08:01:23.457169"
+    "updatedAt": "2026-12-29T08:00:43.236687"
   },
   "coordinators": [
     {
@@ -13,9 +13,9 @@
       "cnpj": "04.845.753/0001-59",
       "stats12m": {
         "offers": 14,
-        "volume": 5241284000,
-        "offersWithVolume": 13,
-        "averageTicket": 403175692.3076923
+        "volume": 5391284000,
+        "offersWithVolume": 14,
+        "averageTicket": 385091714.28571427
       },
       "byMonth": [
         {
@@ -76,7 +76,7 @@
         {
           "month": "2026-12",
           "count": 1,
-          "volume": 0
+          "volume": 150000000
         }
       ],
       "recentOffers": [
@@ -89,11 +89,11 @@
           "processNumber": "SRE/4200/2026",
           "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
           "leaderCnpj": "04.845.753/0001-59",
-          "volume": 0,
-          "date": "2026-12-22",
+          "volume": 150000000,
+          "date": "2026-12-28",
           "rite": "Automático",
           "audience": "Profissional",
-          "status": "Aguardando Bookbuilding",
+          "status": "Registro Concedido",
           "publications": []
         },
         {
@@ -389,12 +389,12 @@
         {
           "market": "FIDC",
           "count": 63,
-          "volume": 19545045005.75
+          "volume": 20127045005.75
         },
         {
           "market": "FIAGRO",
           "count": 19,
-          "volume": 5976284000
+          "volume": 6126284000
         },
         {
           "market": "FII",
@@ -408,10 +408,10 @@
       "name": "BANCO DAYCOVAL S.A.",
       "cnpj": "62.232.889/0001-90",
       "stats12m": {
-        "offers": 13,
-        "volume": 1004327400,
-        "offersWithVolume": 13,
-        "averageTicket": 77255953.84615384
+        "offers": 14,
+        "volume": 1034327400,
+        "offersWithVolume": 14,
+        "averageTicket": 73880528.57142857
       },
       "byMonth": [
         {
@@ -491,11 +491,27 @@
         },
         {
           "month": "2026-12",
-          "count": 3,
-          "volume": 260000000
+          "count": 4,
+          "volume": 290000000
         }
       ],
       "recentOffers": [
+        {
+          "id": "3042baaafbaa46ee",
+          "market": "FIAGRO",
+          "name": "ECOAGRO MULTIPLICA FIAGRO",
+          "cnpj": "50.469.925/0001-54",
+          "registration": "29377",
+          "processNumber": "SRE/4305/2026",
+          "leader": "BANCO DAYCOVAL S.A.",
+          "leaderCnpj": "62.232.889/0001-90",
+          "volume": 30000000,
+          "date": "2026-12-28",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "e38fa6317b333050",
           "market": "FIAGRO",
@@ -889,13 +905,13 @@
         },
         {
           "market": "FIAGRO",
-          "count": 24,
-          "volume": 2079127400
+          "count": 25,
+          "volume": 2109127400
         },
         {
           "market": "FII",
-          "count": 45,
-          "volume": 4269012290.5000005
+          "count": 46,
+          "volume": 4421077128.120001
         }
       ]
     },
@@ -1871,8 +1887,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 168,
-          "volume": 11333333073.809996
+          "count": 170,
+          "volume": 11383333073.919994
         },
         {
           "market": "FIAGRO",
@@ -2071,8 +2087,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 1080,
-          "volume": 57389770461.54996
+          "count": 1081,
+          "volume": 57419770461.54996
         },
         {
           "market": "FIAGRO",
@@ -2631,6 +2647,122 @@
       ]
     },
     {
+      "key": "CNPJ:36113876000191",
+      "name": "OLIVEIRA TRUST DTVM S.A.",
+      "cnpj": "36.113.876/0001-91",
+      "stats12m": {
+        "offers": 2,
+        "volume": 140000000,
+        "offersWithVolume": 2,
+        "averageTicket": 70000000
+      },
+      "byMonth": [
+        {
+          "month": "2025-01",
+          "count": 1,
+          "volume": 56000000
+        },
+        {
+          "month": "2025-07",
+          "count": 1,
+          "volume": 19000000
+        },
+        {
+          "month": "2026-10",
+          "count": 1,
+          "volume": 60000000
+        },
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 80000000
+        }
+      ],
+      "recentOffers": [
+        {
+          "id": "e90770007f040f56",
+          "market": "FIAGRO",
+          "name": "SINOVA INOVACOES INSUMOS FIAGRO - DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "70.725.811/0001-35",
+          "registration": "29357",
+          "processNumber": "SRE/4286/2026",
+          "leader": "OLIVEIRA TRUST DTVM S.A.",
+          "leaderCnpj": "36.113.876/0001-91",
+          "volume": 80000000,
+          "date": "2026-12-28",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "85ca0c940cc703a9",
+          "market": "FIAGRO",
+          "name": "JB TERRAS I FIAGRO",
+          "cnpj": "68.814.231/0001-72",
+          "registration": "28479",
+          "processNumber": "SRE/3482/2026",
+          "leader": "OLIVEIRA TRUST DTVM S.A.",
+          "leaderCnpj": "36.113.876/0001-91",
+          "volume": 60000000,
+          "date": "2026-10-26",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "46721edc625e7edb",
+          "market": "FIAGRO",
+          "name": "FARMTECH AGRO I FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS FIAGRO - DC RESP LTDA",
+          "cnpj": "58.199.148/0001-87",
+          "registration": "21611",
+          "processNumber": "SRE/2306/2025",
+          "leader": "OLIVEIRA TRUST DTVM S.A.",
+          "leaderCnpj": "36.113.876/0001-91",
+          "volume": 19000000,
+          "date": "2025-07-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "d5e299c459f5405e",
+          "market": "FIAGRO",
+          "name": "CAPSICUM FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO I - FIAGRO-FII - RESP. LTDA",
+          "cnpj": "58.823.628/0001-77",
+          "registration": "19135",
+          "processNumber": "SRE/0113/2025",
+          "leader": "OLIVEIRA TRUST DTVM S.A.",
+          "leaderCnpj": "36.113.876/0001-91",
+          "volume": 56000000,
+          "date": "2025-01-14",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        }
+      ],
+      "byMarket": [
+        {
+          "market": "FIDC",
+          "count": 85,
+          "volume": 31931843441.30999
+        },
+        {
+          "market": "FIAGRO",
+          "count": 4,
+          "volume": 215000000
+        },
+        {
+          "market": "FII",
+          "count": 30,
+          "volume": 6012481434.62
+        }
+      ]
+    },
+    {
       "key": "CNPJ:21610424000148",
       "name": "HEDGE ALTERNATIVE INVESTMENTS LTDA",
       "cnpj": "21.610.424/0001-48",
@@ -3122,97 +3254,55 @@
       ]
     },
     {
-      "key": "CNPJ:36113876000191",
-      "name": "OLIVEIRA TRUST DTVM S.A.",
-      "cnpj": "36.113.876/0001-91",
+      "key": "CNPJ:50290187000183",
+      "name": "MAX CAPITAL MARKETS LTDA.",
+      "cnpj": "50.290.187/0001-83",
       "stats12m": {
         "offers": 1,
-        "volume": 60000000,
+        "volume": 100000000,
         "offersWithVolume": 1,
-        "averageTicket": 60000000
+        "averageTicket": 100000000
       },
       "byMonth": [
         {
-          "month": "2025-01",
+          "month": "2026-12",
           "count": 1,
-          "volume": 56000000
-        },
-        {
-          "month": "2025-07",
-          "count": 1,
-          "volume": 19000000
-        },
-        {
-          "month": "2026-10",
-          "count": 1,
-          "volume": 60000000
+          "volume": 100000000
         }
       ],
       "recentOffers": [
         {
-          "id": "85ca0c940cc703a9",
+          "id": "49eebc898d0d3f93",
           "market": "FIAGRO",
-          "name": "JB TERRAS I FIAGRO",
-          "cnpj": "68.814.231/0001-72",
-          "registration": "28479",
-          "processNumber": "SRE/3482/2026",
-          "leader": "OLIVEIRA TRUST DTVM S.A.",
-          "leaderCnpj": "36.113.876/0001-91",
-          "volume": 60000000,
-          "date": "2026-10-26",
+          "name": "FIAGRO VERDE COPAGRIL RESPONSABILIDADE LIMITADA",
+          "cnpj": "70.860.076/0001-72",
+          "registration": "29386",
+          "processNumber": "SRE/4304/2026",
+          "leader": "MAX CAPITAL MARKETS LTDA.",
+          "leaderCnpj": "50.290.187/0001-83",
+          "volume": 100000000,
+          "date": "2026-12-28",
           "rite": "Automático",
           "audience": "Profissional",
           "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "46721edc625e7edb",
-          "market": "FIAGRO",
-          "name": "FARMTECH AGRO I FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS FIAGRO - DC RESP LTDA",
-          "cnpj": "58.199.148/0001-87",
-          "registration": "21611",
-          "processNumber": "SRE/2306/2025",
-          "leader": "OLIVEIRA TRUST DTVM S.A.",
-          "leaderCnpj": "36.113.876/0001-91",
-          "volume": 19000000,
-          "date": "2025-07-29",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "d5e299c459f5405e",
-          "market": "FIAGRO",
-          "name": "CAPSICUM FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO I - FIAGRO-FII - RESP. LTDA",
-          "cnpj": "58.823.628/0001-77",
-          "registration": "19135",
-          "processNumber": "SRE/0113/2025",
-          "leader": "OLIVEIRA TRUST DTVM S.A.",
-          "leaderCnpj": "36.113.876/0001-91",
-          "volume": 56000000,
-          "date": "2025-01-14",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
           "publications": []
         }
       ],
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 85,
-          "volume": 31931843441.30999
+          "count": 0,
+          "volume": 0
         },
         {
           "market": "FIAGRO",
-          "count": 3,
-          "volume": 135000000
+          "count": 1,
+          "volume": 100000000
         },
         {
           "market": "FII",
-          "count": 30,
-          "volume": 6012481434.62
+          "count": 2,
+          "volume": 126500000
         }
       ]
     },

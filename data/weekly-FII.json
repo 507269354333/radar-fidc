@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:30:47.809Z",
+  "generatedAt": "2026-12-29T18:50:44.127Z",
   "market": "FII",
   "current": {
     "period": {
@@ -295,17 +295,17 @@
     "cvm": {
       "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
       "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-      "updatedAt": "2026-12-28T08:01:23.457169"
+      "updatedAt": "2026-12-29T08:00:43.236687"
     },
     "bcb": {
       "name": "Banco Central do Brasil — SGS",
       "url": "https://www.bcb.gov.br/estatisticas/indecoreestruturacao",
-      "updatedAt": "2026-12-28T21:30:47.756Z"
+      "updatedAt": "2026-12-29T18:50:43.650Z"
     },
     "anbima": {
       "name": "ANBIMA — Quadro de Indicadores",
       "url": "https://www.anbima.com.br/informacoes/indicadores/",
-      "updatedAt": "28/12/2026 17:02"
+      "updatedAt": "29/12/2026 09:46"
     }
   },
   "macro": {
@@ -314,19 +314,15 @@
       "label": "Taxa Selic anualizada",
       "unit": "%",
       "latest": {
-        "date": "2026-12-24",
+        "date": "2026-12-28",
         "value": 13.65
       },
       "previous": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "value": 13.65
       },
       "change": 0,
       "history": [
-        {
-          "date": "2026-11-27",
-          "value": 13.65
-        },
         {
           "date": "2026-11-30",
           "value": 13.65
@@ -401,6 +397,10 @@
         },
         {
           "date": "2026-12-24",
+          "value": 13.65
+        },
+        {
+          "date": "2026-12-28",
           "value": 13.65
         }
       ]
@@ -696,7 +696,7 @@
   },
   "anbima": {
     "selicEstimate": {
-      "date": "28/12/2026",
+      "date": "29/12/2026",
       "value": 13.65,
       "label": "Estimativa Selic",
       "unit": "% a.a."
@@ -736,24 +736,24 @@
   "marketComparison": [
     {
       "market": "FIDC",
-      "count": 4693,
+      "count": 4697,
       "latestMonth": "2026-12",
-      "offersInMonth": 24,
-      "volumeInMonth": 2912940000.72
+      "offersInMonth": 28,
+      "volumeInMonth": 3584940000.8299994
     },
     {
       "market": "FIAGRO",
-      "count": 199,
+      "count": 202,
       "latestMonth": "2026-12",
-      "offersInMonth": 5,
-      "volumeInMonth": 330000000
+      "offersInMonth": 8,
+      "volumeInMonth": 690000000
     },
     {
       "market": "FII",
-      "count": 1562,
+      "count": 1567,
       "latestMonth": "2026-12",
-      "offersInMonth": 6,
-      "volumeInMonth": 1048800000
+      "offersInMonth": 11,
+      "volumeInMonth": 2809721837.62
     }
   ],
   "intelligence": {

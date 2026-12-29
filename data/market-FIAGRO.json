@@ -1,45 +1,61 @@
 {
   "source": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
   "sourceUrl": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-  "sourceUpdatedAt": "2026-12-28T08:01:23.457169",
+  "sourceUpdatedAt": "2026-12-29T08:00:43.236687",
   "market": "FIAGRO",
-  "count": 199,
+  "count": 202,
   "analytics": {
     "latestMonth": "2026-12",
-    "offersInMonth": 5,
-    "volumeInMonth": 330000000,
-    "offersWithVolumeInMonth": 4,
-    "leadersInMonth": 3,
+    "offersInMonth": 8,
+    "volumeInMonth": 690000000,
+    "offersWithVolumeInMonth": 8,
+    "leadersInMonth": 5,
     "byRite": [
       {
         "name": "Automático",
-        "count": 5
+        "count": 8
       }
     ],
     "byAudience": [
       {
         "name": "Profissional",
-        "count": 5
+        "count": 7
+      },
+      {
+        "name": "Qualificado",
+        "count": 1
       }
     ],
     "topLeaders": [
       {
         "name": "BANCO DAYCOVAL S.A.",
         "cnpj": "62.232.889/0001-90",
-        "count": 3,
-        "volume": 260000000
+        "count": 4,
+        "volume": 290000000
+      },
+      {
+        "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+        "cnpj": "04.845.753/0001-59",
+        "count": 1,
+        "volume": 150000000
+      },
+      {
+        "name": "MAX CAPITAL MARKETS LTDA.",
+        "cnpj": "50.290.187/0001-83",
+        "count": 1,
+        "volume": 100000000
+      },
+      {
+        "name": "OLIVEIRA TRUST DTVM S.A.",
+        "cnpj": "36.113.876/0001-91",
+        "count": 1,
+        "volume": 80000000
       },
       {
         "name": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
         "cnpj": "59.281.253/0001-23",
         "count": 1,
         "volume": 70000000
-      },
-      {
-        "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "cnpj": "04.845.753/0001-59",
-        "count": 1,
-        "volume": 0
       }
     ],
     "byMonth": [
@@ -147,28 +163,28 @@
       },
       {
         "month": "2026-12",
-        "count": 5,
-        "volume": 330000000,
-        "withVolume": 4
+        "count": 8,
+        "volume": 690000000,
+        "withVolume": 8
       }
     ],
     "trailing12": {
-      "offers": 70,
-      "volume": 49375680700.29,
-      "offersWithVolume": 69,
-      "leaders": 21,
+      "offers": 73,
+      "volume": 49735680700.29,
+      "offersWithVolume": 73,
+      "leaders": 22,
       "topLeaders": [
         {
           "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
           "cnpj": "04.845.753/0001-59",
           "count": 14,
-          "volume": 5241284000
+          "volume": 5391284000
         },
         {
           "name": "BANCO DAYCOVAL S.A.",
           "cnpj": "62.232.889/0001-90",
-          "count": 13,
-          "volume": 1004327400
+          "count": 14,
+          "volume": 1034327400
         },
         {
           "name": "XP INVESTIMENTOS CCTVM S.A.",
@@ -219,6 +235,12 @@
           "volume": 159500000
         },
         {
+          "name": "OLIVEIRA TRUST DTVM S.A.",
+          "cnpj": "36.113.876/0001-91",
+          "count": 2,
+          "volume": 140000000
+        },
+        {
           "name": "HEDGE ALTERNATIVE INVESTMENTS LTDA",
           "cnpj": "21.610.424/0001-48",
           "count": 2,
@@ -241,12 +263,6 @@
           "cnpj": "58.006.471/0001-97",
           "count": 1,
           "volume": 115000000
-        },
-        {
-          "name": "OLIVEIRA TRUST DTVM S.A.",
-          "cnpj": "36.113.876/0001-91",
-          "count": 1,
-          "volume": 60000000
         }
       ]
     },
@@ -272,6 +288,102 @@
       ]
     },
     "latestOffers": [
+      {
+        "id": "d3e012ed1e9a87da",
+        "market": "FIAGRO",
+        "name": "COPLACANA FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO RESPONSABILIDADE LIMITADA",
+        "cnpj": "70.165.633/0001-35",
+        "registration": "29271",
+        "processNumber": "SRE/4200/2026",
+        "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+        "leaderCnpj": "04.845.753/0001-59",
+        "volume": 150000000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "date": "2026-12-28",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FIAGRO"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
+      {
+        "id": "3042baaafbaa46ee",
+        "market": "FIAGRO",
+        "name": "ECOAGRO MULTIPLICA FIAGRO",
+        "cnpj": "50.469.925/0001-54",
+        "registration": "29377",
+        "processNumber": "SRE/4305/2026",
+        "leader": "BANCO DAYCOVAL S.A.",
+        "leaderCnpj": "62.232.889/0001-90",
+        "volume": 30000000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Qualificado",
+        "status": "Registro Concedido",
+        "date": "2026-12-28",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FIAGRO"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
+      {
+        "id": "49eebc898d0d3f93",
+        "market": "FIAGRO",
+        "name": "FIAGRO VERDE COPAGRIL RESPONSABILIDADE LIMITADA",
+        "cnpj": "70.860.076/0001-72",
+        "registration": "29386",
+        "processNumber": "SRE/4304/2026",
+        "leader": "MAX CAPITAL MARKETS LTDA.",
+        "leaderCnpj": "50.290.187/0001-83",
+        "volume": 100000000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "date": "2026-12-28",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FIAGRO"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
+      {
+        "id": "e90770007f040f56",
+        "market": "FIAGRO",
+        "name": "SINOVA INOVACOES INSUMOS FIAGRO - DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
+        "cnpj": "70.725.811/0001-35",
+        "registration": "29357",
+        "processNumber": "SRE/4286/2026",
+        "leader": "OLIVEIRA TRUST DTVM S.A.",
+        "leaderCnpj": "36.113.876/0001-91",
+        "volume": 80000000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "date": "2026-12-28",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FIAGRO"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
       {
         "id": "e38fa6317b333050",
         "market": "FIAGRO",
@@ -360,30 +472,6 @@
         "status": "Registro Concedido",
         "date": "2026-12-22",
         "dateBasis": "registro",
-        "securities": [
-          "Cotas de FIAGRO"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
-      },
-      {
-        "id": "d3e012ed1e9a87da",
-        "market": "FIAGRO",
-        "name": "COPLACANA FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO RESPONSABILIDADE LIMITADA",
-        "cnpj": "70.165.633/0001-35",
-        "registration": "29271",
-        "processNumber": "SRE/4200/2026",
-        "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "leaderCnpj": "04.845.753/0001-59",
-        "volume": 0,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Aguardando Bookbuilding",
-        "date": "2026-12-22",
-        "dateBasis": "requerimento",
         "securities": [
           "Cotas de FIAGRO"
         ],
@@ -559,81 +647,9 @@
         "sourceFile": "oferta_resolucao_160.csv",
         "sourceRows": 1,
         "distinctComponents": 1
-      },
-      {
-        "id": "67113fe4a41980db",
-        "market": "FIAGRO",
-        "name": "BRAVE FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO RESPONSABILIDADE LIMITADA",
-        "cnpj": "68.587.184/0001-71",
-        "registration": "28320",
-        "processNumber": "SRE/3341/2026",
-        "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-        "leaderCnpj": "59.281.253/0001-23",
-        "volume": 70000000,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Qualificado",
-        "status": "Oferta Encerrada",
-        "date": "2026-11-04",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FIAGRO"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
-      },
-      {
-        "id": "bf74238892e2defd",
-        "market": "FIAGRO",
-        "name": "HELM FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO - RESPONSABILIDADE LIMITADA",
-        "cnpj": "58.291.962/0001-27",
-        "registration": "28463",
-        "processNumber": "SRE/3472/2026",
-        "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "leaderCnpj": "04.845.753/0001-59",
-        "volume": 96000000,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Oferta Encerrada",
-        "date": "2026-10-30",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FIAGRO"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
-      },
-      {
-        "id": "e13009d89969fe1b",
-        "market": "FIAGRO",
-        "name": "UBYFOL AGRO III FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO - RESP LIMITADA",
-        "cnpj": "37.645.417/0001-11",
-        "registration": "28546",
-        "processNumber": "SRE/3548/2026",
-        "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-        "leaderCnpj": "22.610.500/0001-88",
-        "volume": 10000000,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "date": "2026-10-30",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FIAGRO"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
       }
     ]
   },
   "methodology": "Ofertas FIAGRO identificadas exclusivamente pelos campos oficiais de tipo de fundo/ativo/valor mobiliário da CVM. FIAGRO prevalece sobre classificações históricas FIAGRO-FIDC/FII. Linhas de classes ou séries são consolidadas pelo número oficial da oferta ou processo; volumes somam somente componentes distintos.",
-  "updatedAt": "2026-12-28T21:30:47.792Z"
+  "updatedAt": "2026-12-29T18:50:44.116Z"
 }

@@ -1,10 +1,10 @@
 {
   "market": "FIDC",
-  "generatedAt": "2026-12-28T21:30:47.860Z",
+  "generatedAt": "2026-12-29T18:50:44.164Z",
   "source": {
     "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "updatedAt": "2026-12-28T08:01:23.457169"
+    "updatedAt": "2026-12-29T08:00:43.236687"
   },
   "coordinators": [
     {
@@ -12,10 +12,10 @@
       "name": "SINGULARE CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
       "cnpj": "62.285.390/0001-40",
       "stats12m": {
-        "offers": 150,
-        "volume": 7986739682.200002,
-        "offersWithVolume": 150,
-        "averageTicket": 53244931.21466668
+        "offers": 151,
+        "volume": 8016739682.200002,
+        "offersWithVolume": 151,
+        "averageTicket": 53090991.2728477
       },
       "byMonth": [
         {
@@ -105,11 +105,27 @@
         },
         {
           "month": "2026-12",
-          "count": 4,
-          "volume": 33500000.64
+          "count": 5,
+          "volume": 63500000.64
         }
       ],
       "recentOffers": [
+        {
+          "id": "314372f2a8e734ac",
+          "market": "FIDC",
+          "name": "ELDORADO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "30.127.068/0001-05",
+          "registration": "29384",
+          "processNumber": "SRE/4301/2026",
+          "leader": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "62.285.390/0001-40",
+          "volume": 30000000,
+          "date": "2026-12-28",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "14b8224284537c1f",
           "market": "FIDC",
@@ -299,7 +315,7 @@
           "date": "2026-10-29",
           "rite": "Automático",
           "audience": "Profissional",
-          "status": "Registro Concedido",
+          "status": "Oferta Encerrada",
           "publications": []
         },
         {
@@ -573,29 +589,13 @@
           "audience": "Qualificado",
           "status": "Registro Concedido",
           "publications": []
-        },
-        {
-          "id": "4c28e556dff424b3",
-          "market": "FIDC",
-          "name": "LAW FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL",
-          "cnpj": "46.610.394/0001-09",
-          "registration": "28290",
-          "processNumber": "SRE/3314/2026",
-          "leader": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "62.285.390/0001-40",
-          "volume": 3000000,
-          "date": "2026-10-09",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
         }
       ],
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 1080,
-          "volume": 57389770461.54996
+          "count": 1081,
+          "volume": 57419770461.54996
         },
         {
           "market": "FIAGRO",
@@ -1803,13 +1803,13 @@
         },
         {
           "market": "FIAGRO",
-          "count": 24,
-          "volume": 2079127400
+          "count": 25,
+          "volume": 2109127400
         },
         {
           "market": "FII",
-          "count": 45,
-          "volume": 4269012290.5000005
+          "count": 46,
+          "volume": 4421077128.120001
         }
       ]
     },
@@ -1818,10 +1818,10 @@
       "name": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
       "cnpj": "22.610.500/0001-88",
       "stats12m": {
-        "offers": 50,
-        "volume": 2515859873.81,
-        "offersWithVolume": 50,
-        "averageTicket": 50317197.4762
+        "offers": 52,
+        "volume": 2565859873.92,
+        "offersWithVolume": 52,
+        "averageTicket": 49343459.11384615
       },
       "byMonth": [
         {
@@ -1911,11 +1911,43 @@
         },
         {
           "month": "2026-12",
-          "count": 4,
-          "volume": 115000000
+          "count": 6,
+          "volume": 165000000.11
         }
       ],
       "recentOffers": [
+        {
+          "id": "2f1e05da32e6d1fa",
+          "market": "FIDC",
+          "name": "NEO CONSIGNADO PRIVADO FIC FIDC RESP LIMITADA",
+          "cnpj": "66.857.424/0001-85",
+          "registration": "29388",
+          "processNumber": "SRE/4303/2026",
+          "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "22.610.500/0001-88",
+          "volume": 25000000.05,
+          "date": "2026-12-28",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "20b8e61d43efe851",
+          "market": "FIDC",
+          "name": "NEO CRÉDITO PRECATÓRIOS SÊNIOR FIC FIDC RESPONSABILIDADE LIMITADA",
+          "cnpj": "65.303.945/0001-28",
+          "registration": "29385",
+          "processNumber": "SRE/4302/2026",
+          "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "22.610.500/0001-88",
+          "volume": 25000000.06,
+          "date": "2026-12-28",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "3e408a184daa90e9",
           "market": "FIDC",
@@ -2363,45 +2395,13 @@
           "audience": "Profissional",
           "status": "Oferta Encerrada",
           "publications": []
-        },
-        {
-          "id": "847e06229199f25d",
-          "market": "FIDC",
-          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS PEGCARD DE RESPONSABILIDADE LIMITADA",
-          "cnpj": "58.458.737/0001-32",
-          "registration": "26874",
-          "processNumber": "SRE/2010/2026",
-          "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "22.610.500/0001-88",
-          "volume": 30000000,
-          "date": "2026-06-24",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "3c42ccf7afda2084",
-          "market": "FIDC",
-          "name": "AMETISTA III FUNDO DE INVESTIMENTOS EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "66.057.868/0001-36",
-          "registration": "26810",
-          "processNumber": "SRE/1956/2026",
-          "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "22.610.500/0001-88",
-          "volume": 250000000,
-          "date": "2026-06-19",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
         }
       ],
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 168,
-          "volume": 11333333073.809996
+          "count": 170,
+          "volume": 11383333073.919994
         },
         {
           "market": "FIAGRO",
@@ -4227,9 +4227,9 @@
       "cnpj": "04.845.753/0001-59",
       "stats12m": {
         "offers": 23,
-        "volume": 10169775005.75,
-        "offersWithVolume": 20,
-        "averageTicket": 508488750.2875
+        "volume": 10751775005.75,
+        "offersWithVolume": 21,
+        "averageTicket": 511989285.9880952
       },
       "byMonth": [
         {
@@ -4320,10 +4320,26 @@
         {
           "month": "2026-12",
           "count": 3,
-          "volume": 180000000
+          "volume": 762000000
         }
       ],
       "recentOffers": [
+        {
+          "id": "0850c98e1f189bb9",
+          "market": "FIDC",
+          "name": "CHEMICAL XVI - FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "70.099.142/0001-33",
+          "registration": "29270",
+          "processNumber": "SRE/4208/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 582000000,
+          "date": "2026-12-28",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "120ac262df414025",
           "market": "FIDC",
@@ -4338,22 +4354,6 @@
           "rite": "Automático",
           "audience": "Profissional",
           "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "0850c98e1f189bb9",
-          "market": "FIDC",
-          "name": "CHEMICAL XVI - FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "70.099.142/0001-33",
-          "registration": "29270",
-          "processNumber": "SRE/4208/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 0,
-          "date": "2026-12-22",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Aguardando Bookbuilding",
           "publications": []
         },
         {
@@ -4809,12 +4809,12 @@
         {
           "market": "FIDC",
           "count": 63,
-          "volume": 19545045005.75
+          "volume": 20127045005.75
         },
         {
           "market": "FIAGRO",
           "count": 19,
-          "volume": 5976284000
+          "volume": 6126284000
         },
         {
           "market": "FII",
@@ -6624,8 +6624,8 @@
         },
         {
           "market": "FII",
-          "count": 1,
-          "volume": 8500493.61
+          "count": 2,
+          "volume": 435357493.61
         }
       ]
     },
@@ -8585,7 +8585,7 @@
           "date": "2026-10-08",
           "rite": "Automático",
           "audience": "Profissional",
-          "status": "Registro Concedido",
+          "status": "Oferta Encerrada",
           "publications": []
         },
         {
@@ -9631,8 +9631,8 @@
         },
         {
           "market": "FIAGRO",
-          "count": 3,
-          "volume": 135000000
+          "count": 4,
+          "volume": 215000000
         },
         {
           "market": "FII",
@@ -16452,8 +16452,8 @@
         },
         {
           "market": "FII",
-          "count": 11,
-          "volume": 6709309178.04
+          "count": 14,
+          "volume": 7891309178.04
         }
       ]
     },
@@ -21961,6 +21961,228 @@
           "market": "FII",
           "count": 0,
           "volume": 0
+        }
+      ]
+    },
+    {
+      "key": "CNPJ:39526263000174",
+      "name": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
+      "cnpj": "39.526.263/0001-74",
+      "stats12m": {
+        "offers": 1,
+        "volume": 10000000,
+        "offersWithVolume": 1,
+        "averageTicket": 10000000
+      },
+      "byMonth": [
+        {
+          "month": "2023-08",
+          "count": 1,
+          "volume": 1500000
+        },
+        {
+          "month": "2023-12",
+          "count": 4,
+          "volume": 79000000
+        },
+        {
+          "month": "2025-03",
+          "count": 1,
+          "volume": 10000000
+        },
+        {
+          "month": "2025-04",
+          "count": 1,
+          "volume": 40000000
+        },
+        {
+          "month": "2025-12",
+          "count": 2,
+          "volume": 15000000
+        },
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 10000000
+        }
+      ],
+      "recentOffers": [
+        {
+          "id": "a059fef3ebd5f07f",
+          "market": "FIDC",
+          "name": "BLUEFIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "62.164.403/0001-23",
+          "registration": "29391",
+          "processNumber": "SRE/4308/2026",
+          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
+          "leaderCnpj": "39.526.263/0001-74",
+          "volume": 10000000,
+          "date": "2026-12-28",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "8b0cade9ae892664",
+          "market": "FIDC",
+          "name": "BLACK I FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS",
+          "cnpj": "44.302.089/0001-16",
+          "registration": "24052",
+          "processNumber": "SRE/4426/2025",
+          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
+          "leaderCnpj": "39.526.263/0001-74",
+          "volume": 5000000,
+          "date": "2025-12-22",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "b0d0add7c8115c4b",
+          "market": "FIDC",
+          "name": "EL CALAFATE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "53.272.409/0001-23",
+          "registration": "24035",
+          "processNumber": "SRE/4413/2025",
+          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
+          "leaderCnpj": "39.526.263/0001-74",
+          "volume": 10000000,
+          "date": "2025-12-22",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "14ffc22d98e09e6c",
+          "market": "FIDC",
+          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS AMETISTA RESPONSABILIDADE LIMITADA",
+          "cnpj": "58.583.926/0001-37",
+          "registration": "20237",
+          "processNumber": "SRE/1074/2025",
+          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
+          "leaderCnpj": "39.526.263/0001-74",
+          "volume": 40000000,
+          "date": "2025-04-16",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "1640292c098a434a",
+          "market": "FIDC",
+          "name": "EL CHALTÉN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "53.272.875/0001-09",
+          "registration": "19878",
+          "processNumber": "SRE/0782/2025",
+          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
+          "leaderCnpj": "39.526.263/0001-74",
+          "volume": 10000000,
+          "date": "2025-03-19",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Caducado",
+          "publications": []
+        },
+        {
+          "id": "8cf1eb36908bb684",
+          "market": "FIDC",
+          "name": "RISKNOW FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS IMOBILIÁRIO",
+          "cnpj": "39.819.737/0001-76",
+          "registration": "4172",
+          "processNumber": "SRE/3100/2023",
+          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
+          "leaderCnpj": "39.526.263/0001-74",
+          "volume": 9000000,
+          "date": "2023-12-28",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "0f796f23f9cc6f28",
+          "market": "FIDC",
+          "name": "EL CALAFATE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "53.272.409/0001-23",
+          "registration": "4115",
+          "processNumber": "SRE/3049/2023",
+          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
+          "leaderCnpj": "39.526.263/0001-74",
+          "volume": 45000000,
+          "date": "2023-12-26",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "fbd2753e0bffa1ce",
+          "market": "FIDC",
+          "name": "EL CHALTÉN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "53.272.875/0001-09",
+          "registration": "4089",
+          "processNumber": "SRE/3022/2023",
+          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
+          "leaderCnpj": "39.526.263/0001-74",
+          "volume": 15000000,
+          "date": "2023-12-22",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "962a33c1b289adca",
+          "market": "FIDC",
+          "name": "USHUAIA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "53.271.925/0001-33",
+          "registration": "4091",
+          "processNumber": "SRE/3023/2023",
+          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
+          "leaderCnpj": "39.526.263/0001-74",
+          "volume": 10000000,
+          "date": "2023-12-22",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "7ebfe175ef73dc3f",
+          "market": "FIDC",
+          "name": "RISKNOW FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS IMOBILIÁRIO",
+          "cnpj": "39.819.737/0001-76",
+          "registration": "2460",
+          "processNumber": "SRE/1609/2023",
+          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
+          "leaderCnpj": "39.526.263/0001-74",
+          "volume": 1500000,
+          "date": "2023-08-07",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        }
+      ],
+      "byMarket": [
+        {
+          "market": "FIDC",
+          "count": 10,
+          "volume": 155500000
+        },
+        {
+          "market": "FIAGRO",
+          "count": 0,
+          "volume": 0
+        },
+        {
+          "market": "FII",
+          "count": 12,
+          "volume": 204350000
         }
       ]
     },
@@ -33157,207 +33379,6 @@
           "market": "FII",
           "count": 1,
           "volume": 44600000
-        }
-      ]
-    },
-    {
-      "key": "CNPJ:39526263000174",
-      "name": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
-      "cnpj": "39.526.263/0001-74",
-      "stats12m": {
-        "offers": 0,
-        "volume": 0,
-        "offersWithVolume": 0,
-        "averageTicket": null
-      },
-      "byMonth": [
-        {
-          "month": "2023-08",
-          "count": 1,
-          "volume": 1500000
-        },
-        {
-          "month": "2023-12",
-          "count": 4,
-          "volume": 79000000
-        },
-        {
-          "month": "2025-03",
-          "count": 1,
-          "volume": 10000000
-        },
-        {
-          "month": "2025-04",
-          "count": 1,
-          "volume": 40000000
-        },
-        {
-          "month": "2025-12",
-          "count": 2,
-          "volume": 15000000
-        }
-      ],
-      "recentOffers": [
-        {
-          "id": "8b0cade9ae892664",
-          "market": "FIDC",
-          "name": "BLACK I FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS",
-          "cnpj": "44.302.089/0001-16",
-          "registration": "24052",
-          "processNumber": "SRE/4426/2025",
-          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
-          "leaderCnpj": "39.526.263/0001-74",
-          "volume": 5000000,
-          "date": "2025-12-22",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "b0d0add7c8115c4b",
-          "market": "FIDC",
-          "name": "EL CALAFATE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "53.272.409/0001-23",
-          "registration": "24035",
-          "processNumber": "SRE/4413/2025",
-          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
-          "leaderCnpj": "39.526.263/0001-74",
-          "volume": 10000000,
-          "date": "2025-12-22",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "14ffc22d98e09e6c",
-          "market": "FIDC",
-          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS AMETISTA RESPONSABILIDADE LIMITADA",
-          "cnpj": "58.583.926/0001-37",
-          "registration": "20237",
-          "processNumber": "SRE/1074/2025",
-          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
-          "leaderCnpj": "39.526.263/0001-74",
-          "volume": 40000000,
-          "date": "2025-04-16",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "1640292c098a434a",
-          "market": "FIDC",
-          "name": "EL CHALTÉN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "53.272.875/0001-09",
-          "registration": "19878",
-          "processNumber": "SRE/0782/2025",
-          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
-          "leaderCnpj": "39.526.263/0001-74",
-          "volume": 10000000,
-          "date": "2025-03-19",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Caducado",
-          "publications": []
-        },
-        {
-          "id": "8cf1eb36908bb684",
-          "market": "FIDC",
-          "name": "RISKNOW FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS IMOBILIÁRIO",
-          "cnpj": "39.819.737/0001-76",
-          "registration": "4172",
-          "processNumber": "SRE/3100/2023",
-          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
-          "leaderCnpj": "39.526.263/0001-74",
-          "volume": 9000000,
-          "date": "2023-12-28",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "0f796f23f9cc6f28",
-          "market": "FIDC",
-          "name": "EL CALAFATE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "53.272.409/0001-23",
-          "registration": "4115",
-          "processNumber": "SRE/3049/2023",
-          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
-          "leaderCnpj": "39.526.263/0001-74",
-          "volume": 45000000,
-          "date": "2023-12-26",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "fbd2753e0bffa1ce",
-          "market": "FIDC",
-          "name": "EL CHALTÉN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "53.272.875/0001-09",
-          "registration": "4089",
-          "processNumber": "SRE/3022/2023",
-          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
-          "leaderCnpj": "39.526.263/0001-74",
-          "volume": 15000000,
-          "date": "2023-12-22",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "962a33c1b289adca",
-          "market": "FIDC",
-          "name": "USHUAIA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "53.271.925/0001-33",
-          "registration": "4091",
-          "processNumber": "SRE/3023/2023",
-          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
-          "leaderCnpj": "39.526.263/0001-74",
-          "volume": 10000000,
-          "date": "2023-12-22",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "7ebfe175ef73dc3f",
-          "market": "FIDC",
-          "name": "RISKNOW FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS IMOBILIÁRIO",
-          "cnpj": "39.819.737/0001-76",
-          "registration": "2460",
-          "processNumber": "SRE/1609/2023",
-          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
-          "leaderCnpj": "39.526.263/0001-74",
-          "volume": 1500000,
-          "date": "2023-08-07",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        }
-      ],
-      "byMarket": [
-        {
-          "market": "FIDC",
-          "count": 9,
-          "volume": 145500000
-        },
-        {
-          "market": "FIAGRO",
-          "count": 0,
-          "volume": 0
-        },
-        {
-          "market": "FII",
-          "count": 12,
-          "volume": 204350000
         }
       ]
     },

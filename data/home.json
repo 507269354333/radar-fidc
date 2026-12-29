@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T21:30:47.844Z",
+  "generatedAt": "2026-12-29T18:50:44.152Z",
   "macro": {
-    "generatedAt": "2026-12-25T03:15:30.231Z",
+    "generatedAt": "2026-12-29T04:47:01.657Z",
     "items": [
       {
         "key": "selic",
@@ -12,7 +12,7 @@
         "display": "13,65%",
         "change": 0,
         "changePct": 0,
-        "date": "2026-12-24",
+        "date": "2026-12-28",
         "source": "BCB / SGS",
         "status": "ok",
         "deltaDisplay": "+0 p.p."
@@ -50,11 +50,11 @@
         "label": "USD/BRL",
         "fullLabel": "Dólar / Real",
         "category": "Câmbio",
-        "value": 5.6779,
-        "display": "R$ 5,6779",
-        "change": 0.021100000000000563,
-        "changePct": 0.37300240418611796,
-        "date": "2026-12-24",
+        "value": 5.6691,
+        "display": "R$ 5,6691",
+        "change": -0.008799999999999919,
+        "changePct": -0.15498687895172392,
+        "date": "2026-12-28",
         "source": "BCB / PTAX",
         "status": "ok"
       },
@@ -166,44 +166,44 @@
   "overview": {
     "source": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "sourceUrl": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "sourceUpdatedAt": "2026-12-28T08:01:23.457169",
-    "count": 4693,
+    "sourceUpdatedAt": "2026-12-29T08:00:43.236687",
+    "count": 4697,
     "analytics": {
       "latestMonth": "2026-12",
-      "offersInMonth": 24,
-      "volumeInMonth": 2912940000.72,
-      "offersWithVolumeInMonth": 22,
-      "leadersInMonth": 12,
+      "offersInMonth": 28,
+      "volumeInMonth": 3584940000.8299994,
+      "offersWithVolumeInMonth": 27,
+      "leadersInMonth": 13,
       "byRite": [
         {
           "name": "Automático",
-          "count": 24
+          "count": 28
         }
       ],
       "byAudience": [
         {
           "name": "Profissional",
-          "count": 24
+          "count": 28
         }
       ],
       "topLeaders": [
         {
           "name": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
           "cnpj": "22.610.500/0001-88",
-          "count": 4,
-          "volume": 115000000
+          "count": 6,
+          "volume": 165000000.11
         },
         {
           "name": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
           "cnpj": "62.285.390/0001-40",
-          "count": 4,
-          "volume": 33500000.64
+          "count": 5,
+          "volume": 63500000.64
         },
         {
           "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
           "cnpj": "04.845.753/0001-59",
           "count": 3,
-          "volume": 180000000
+          "volume": 762000000
         },
         {
           "name": "BANCO BRADESCO BBI S.A.",
@@ -353,22 +353,22 @@
         },
         {
           "month": "2026-12",
-          "count": 24,
-          "volume": 2912940000.72,
-          "withVolume": 22
+          "count": 28,
+          "volume": 3584940000.8299994,
+          "withVolume": 27
         }
       ],
       "trailing12": {
-        "offers": 720,
-        "volume": 78006087963.18,
-        "offersWithVolume": 716,
-        "leaders": 56,
+        "offers": 724,
+        "volume": 78678087963.29001,
+        "offersWithVolume": 721,
+        "leaders": 57,
         "topLeaders": [
           {
             "name": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
             "cnpj": "62.285.390/0001-40",
-            "count": 150,
-            "volume": 7986739682.200002
+            "count": 151,
+            "volume": 8016739682.200002
           },
           {
             "name": "HEMERA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
@@ -385,8 +385,8 @@
           {
             "name": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
             "cnpj": "22.610.500/0001-88",
-            "count": 50,
-            "volume": 2515859873.81
+            "count": 52,
+            "volume": 2565859873.92
           },
           {
             "name": "BRL TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
@@ -410,7 +410,7 @@
             "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
             "cnpj": "04.845.753/0001-59",
             "count": 23,
-            "volume": 10169775005.75
+            "volume": 10751775005.75
           },
           {
             "name": "PLANNER CORRETORA DE VALORES S.A.",
@@ -492,6 +492,126 @@
         ]
       },
       "latestOffers": [
+        {
+          "id": "a059fef3ebd5f07f",
+          "market": "FIDC",
+          "name": "BLUEFIC FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "62.164.403/0001-23",
+          "registration": "29391",
+          "processNumber": "SRE/4308/2026",
+          "leader": "PATAGÔNIA CAPITAL GESTORA DE RECURSOS LTDA.",
+          "leaderCnpj": "39.526.263/0001-74",
+          "volume": 10000000,
+          "volumeComponents": 1,
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "date": "2026-12-28",
+          "dateBasis": "registro",
+          "securities": [
+            "Cotas de FIDC"
+          ],
+          "publications": [],
+          "sourceFile": "oferta_resolucao_160.csv",
+          "sourceRows": 1,
+          "distinctComponents": 1
+        },
+        {
+          "id": "0850c98e1f189bb9",
+          "market": "FIDC",
+          "name": "CHEMICAL XVI - FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "70.099.142/0001-33",
+          "registration": "29270",
+          "processNumber": "SRE/4208/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 582000000,
+          "volumeComponents": 1,
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "date": "2026-12-28",
+          "dateBasis": "registro",
+          "securities": [
+            "Cotas de FIDC"
+          ],
+          "publications": [],
+          "sourceFile": "oferta_resolucao_160.csv",
+          "sourceRows": 1,
+          "distinctComponents": 1
+        },
+        {
+          "id": "314372f2a8e734ac",
+          "market": "FIDC",
+          "name": "ELDORADO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "30.127.068/0001-05",
+          "registration": "29384",
+          "processNumber": "SRE/4301/2026",
+          "leader": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "62.285.390/0001-40",
+          "volume": 30000000,
+          "volumeComponents": 1,
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "date": "2026-12-28",
+          "dateBasis": "registro",
+          "securities": [
+            "Cotas de FIDC"
+          ],
+          "publications": [],
+          "sourceFile": "oferta_resolucao_160.csv",
+          "sourceRows": 1,
+          "distinctComponents": 1
+        },
+        {
+          "id": "2f1e05da32e6d1fa",
+          "market": "FIDC",
+          "name": "NEO CONSIGNADO PRIVADO FIC FIDC RESP LIMITADA",
+          "cnpj": "66.857.424/0001-85",
+          "registration": "29388",
+          "processNumber": "SRE/4303/2026",
+          "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "22.610.500/0001-88",
+          "volume": 25000000.05,
+          "volumeComponents": 1,
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "date": "2026-12-28",
+          "dateBasis": "registro",
+          "securities": [
+            "Cotas de FIDC"
+          ],
+          "publications": [],
+          "sourceFile": "oferta_resolucao_160.csv",
+          "sourceRows": 1,
+          "distinctComponents": 1
+        },
+        {
+          "id": "20b8e61d43efe851",
+          "market": "FIDC",
+          "name": "NEO CRÉDITO PRECATÓRIOS SÊNIOR FIC FIDC RESPONSABILIDADE LIMITADA",
+          "cnpj": "65.303.945/0001-28",
+          "registration": "29385",
+          "processNumber": "SRE/4302/2026",
+          "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "22.610.500/0001-88",
+          "volume": 25000000.06,
+          "volumeComponents": 1,
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "date": "2026-12-28",
+          "dateBasis": "registro",
+          "securities": [
+            "Cotas de FIDC"
+          ],
+          "publications": [],
+          "sourceFile": "oferta_resolucao_160.csv",
+          "sourceRows": 1,
+          "distinctComponents": 1
+        },
         {
           "id": "ef8cf917c26f35b5",
           "market": "FIDC",
@@ -718,126 +838,6 @@
           "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
           "leaderCnpj": "22.610.500/0001-88",
           "volume": 65000000,
-          "volumeComponents": 1,
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "date": "2026-12-23",
-          "dateBasis": "registro",
-          "securities": [
-            "Cotas de FIDC"
-          ],
-          "publications": [],
-          "sourceFile": "oferta_resolucao_160.csv",
-          "sourceRows": 1,
-          "distinctComponents": 1
-        },
-        {
-          "id": "90b2979102f94aad",
-          "market": "FIDC",
-          "name": "F3 STARS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "55.497.401/0001-90",
-          "registration": "29326",
-          "processNumber": "SRE/4238/2026",
-          "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "22.610.500/0001-88",
-          "volume": 20000000,
-          "volumeComponents": 1,
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "date": "2026-12-23",
-          "dateBasis": "registro",
-          "securities": [
-            "Cotas de FIDC"
-          ],
-          "publications": [],
-          "sourceFile": "oferta_resolucao_160.csv",
-          "sourceRows": 1,
-          "distinctComponents": 1
-        },
-        {
-          "id": "ee3dd8a76ae21236",
-          "market": "FIDC",
-          "name": "F3 STARS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "55.497.401/0001-90",
-          "registration": "29351",
-          "processNumber": "SRE/4269/2026",
-          "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "22.610.500/0001-88",
-          "volume": 15000000,
-          "volumeComponents": 1,
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "date": "2026-12-23",
-          "dateBasis": "registro",
-          "securities": [
-            "Cotas de FIDC"
-          ],
-          "publications": [],
-          "sourceFile": "oferta_resolucao_160.csv",
-          "sourceRows": 1,
-          "distinctComponents": 1
-        },
-        {
-          "id": "a91d5eee9462795e",
-          "market": "FIDC",
-          "name": "HARPY EAGLE CONSIG FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "65.947.492/0001-72",
-          "registration": "29329",
-          "processNumber": "SRE/4241/2026",
-          "leader": "ID CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "16.695.922/0001-09",
-          "volume": 1000000.06,
-          "volumeComponents": 1,
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "date": "2026-12-23",
-          "dateBasis": "registro",
-          "securities": [
-            "Cotas de FIDC"
-          ],
-          "publications": [],
-          "sourceFile": "oferta_resolucao_160.csv",
-          "sourceRows": 1,
-          "distinctComponents": 1
-        },
-        {
-          "id": "7fcdec36b4000aab",
-          "market": "FIDC",
-          "name": "HARPY EAGLE CONSIG FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "65.947.492/0001-72",
-          "registration": "29330",
-          "processNumber": "SRE/4245/2026",
-          "leader": "ID CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "16.695.922/0001-09",
-          "volume": 1000000.02,
-          "volumeComponents": 1,
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "date": "2026-12-23",
-          "dateBasis": "registro",
-          "securities": [
-            "Cotas de FIDC"
-          ],
-          "publications": [],
-          "sourceFile": "oferta_resolucao_160.csv",
-          "sourceRows": 1,
-          "distinctComponents": 1
-        },
-        {
-          "id": "217859b046258e2d",
-          "market": "FIDC",
-          "name": "KASTEN FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "55.938.045/0001-01",
-          "registration": "29314",
-          "processNumber": "SRE/4232/2026",
-          "leader": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "62.285.390/0001-40",
-          "volume": 4000000,
           "volumeComponents": 1,
           "rite": "Automático",
           "audience": "Profissional",

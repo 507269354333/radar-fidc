@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-28T21:30:47.806Z",
+  "generatedAt": "2026-12-29T18:50:44.125Z",
   "market": "FIDC",
   "current": {
     "period": {
       "start": "2026-12-21",
       "end": "2026-12-27"
     },
-    "offers": 21,
+    "offers": 20,
     "offersWithVolume": 19,
     "volume": 2109440000.08,
     "averageTicket": 111023157.89894736,
@@ -19,12 +19,6 @@
         "volume": 115000000
       },
       {
-        "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "cnpj": "04.845.753/0001-59",
-        "count": 3,
-        "volume": 180000000
-      },
-      {
         "name": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
         "cnpj": "62.285.390/0001-40",
         "count": 3,
@@ -35,6 +29,12 @@
         "cnpj": "24.361.690/0001-72",
         "count": 2,
         "volume": 316500000
+      },
+      {
+        "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+        "cnpj": "04.845.753/0001-59",
+        "count": 2,
+        "volume": 180000000
       },
       {
         "name": "BANCO DAYCOVAL S.A.",
@@ -198,13 +198,13 @@
     "byAudience": [
       {
         "name": "Profissional",
-        "count": 21
+        "count": 20
       }
     ],
     "byRite": [
       {
         "name": "Automático",
-        "count": 21
+        "count": 20
       }
     ],
     "byStatus": [
@@ -214,7 +214,7 @@
       },
       {
         "name": "Aguardando Bookbuilding",
-        "count": 2
+        "count": 1
       },
       {
         "name": "Registro Caducado",
@@ -224,11 +224,11 @@
     "byMarket": [
       {
         "name": "FIDC",
-        "count": 21
+        "count": 20
       }
     ],
     "professionalShare": 1,
-    "top3Concentration": 0.47619047619047616,
+    "top3Concentration": 0.45,
     "busiestDays": [
       {
         "date": "2026-12-23",
@@ -239,8 +239,8 @@
         "count": 5
       },
       {
-        "date": "2026-12-22",
-        "count": 2
+        "date": "2026-12-21",
+        "count": 1
       }
     ],
     "themeSignals": [
@@ -284,7 +284,7 @@
       "top3Concentration": 0.45
     },
     "currentVsPrior4Average": {
-      "offersPct": 950,
+      "offersPct": 900,
       "volumePct": 383.9552770248851
     }
   },
@@ -358,17 +358,17 @@
           "start": "2026-12-21",
           "end": "2026-12-27"
         },
-        "offers": 21,
+        "offers": 20,
         "volume": 2109440000.08,
         "leaders": 11
       }
     ]
   },
   "observations": [
-    "21 ofertas FIDC identificadas na semana; não há base comparável suficiente para variação percentual.",
+    "20 ofertas FIDC identificadas na semana; não há base comparável suficiente para variação percentual.",
     "Volume informado de R$ 2.109.440.000 em 19 ofertas com valor positivo; ticket médio de R$ 111.023.158.",
-    "Contra a média das quatro semanas anteriores, o volume ficou 384,0% acima e a quantidade de ofertas 950,0% acima.",
-    "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. liderou por quantidade de registros (4); os três coordenadores mais presentes concentraram 47,6% das ofertas da semana.",
+    "Contra a média das quatro semanas anteriores, o volume ficou 384,0% acima e a quantidade de ofertas 900,0% acima.",
+    "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. liderou por quantidade de registros (4); os três coordenadores mais presentes concentraram 45,0% das ofertas da semana.",
     "100,0% das ofertas da semana foram destinadas a investidores profissionais, conforme o campo oficial de público-alvo.",
     "Sinais de tema pela denominação dos veículos: Consignado (3). Esta leitura é indicativa e não substitui a estratégia descrita nos documentos da oferta."
   ],
@@ -377,17 +377,17 @@
     "cvm": {
       "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
       "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-      "updatedAt": "2026-12-28T08:01:23.457169"
+      "updatedAt": "2026-12-29T08:00:43.236687"
     },
     "bcb": {
       "name": "Banco Central do Brasil — SGS",
       "url": "https://www.bcb.gov.br/estatisticas/indecoreestruturacao",
-      "updatedAt": "2026-12-28T21:30:47.756Z"
+      "updatedAt": "2026-12-29T18:50:43.650Z"
     },
     "anbima": {
       "name": "ANBIMA — Quadro de Indicadores",
       "url": "https://www.anbima.com.br/informacoes/indicadores/",
-      "updatedAt": "28/12/2026 17:02"
+      "updatedAt": "29/12/2026 09:46"
     }
   },
   "macro": {
@@ -396,19 +396,15 @@
       "label": "Taxa Selic anualizada",
       "unit": "%",
       "latest": {
-        "date": "2026-12-24",
+        "date": "2026-12-28",
         "value": 13.65
       },
       "previous": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "value": 13.65
       },
       "change": 0,
       "history": [
-        {
-          "date": "2026-11-27",
-          "value": 13.65
-        },
         {
           "date": "2026-11-30",
           "value": 13.65
@@ -483,6 +479,10 @@
         },
         {
           "date": "2026-12-24",
+          "value": 13.65
+        },
+        {
+          "date": "2026-12-28",
           "value": 13.65
         }
       ]
@@ -778,7 +778,7 @@
   },
   "anbima": {
     "selicEstimate": {
-      "date": "28/12/2026",
+      "date": "29/12/2026",
       "value": 13.65,
       "label": "Estimativa Selic",
       "unit": "% a.a."
@@ -818,24 +818,24 @@
   "marketComparison": [
     {
       "market": "FIDC",
-      "count": 4693,
+      "count": 4697,
       "latestMonth": "2026-12",
-      "offersInMonth": 24,
-      "volumeInMonth": 2912940000.72
+      "offersInMonth": 28,
+      "volumeInMonth": 3584940000.8299994
     },
     {
       "market": "FIAGRO",
-      "count": 199,
+      "count": 202,
       "latestMonth": "2026-12",
-      "offersInMonth": 5,
-      "volumeInMonth": 330000000
+      "offersInMonth": 8,
+      "volumeInMonth": 690000000
     },
     {
       "market": "FII",
-      "count": 1562,
+      "count": 1567,
       "latestMonth": "2026-12",
-      "offersInMonth": 6,
-      "volumeInMonth": 1048800000
+      "offersInMonth": 11,
+      "volumeInMonth": 2809721837.62
     }
   ],
   "intelligence": {
