@@ -1,25 +1,29 @@
 {
   "source": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
   "sourceUrl": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-  "sourceUpdatedAt": "2026-12-29T08:00:43.236687",
+  "sourceUpdatedAt": "2026-12-30T08:00:46.112034",
   "market": "FIAGRO",
-  "count": 202,
+  "count": 204,
   "analytics": {
     "latestMonth": "2026-12",
-    "offersInMonth": 8,
-    "volumeInMonth": 690000000,
-    "offersWithVolumeInMonth": 8,
-    "leadersInMonth": 5,
+    "offersInMonth": 10,
+    "volumeInMonth": 860480000,
+    "offersWithVolumeInMonth": 10,
+    "leadersInMonth": 7,
     "byRite": [
       {
         "name": "Automático",
-        "count": 8
+        "count": 10
       }
     ],
     "byAudience": [
       {
         "name": "Profissional",
-        "count": 7
+        "count": 8
+      },
+      {
+        "name": "Público geral",
+        "count": 1
       },
       {
         "name": "Qualificado",
@@ -40,6 +44,12 @@
         "volume": 150000000
       },
       {
+        "name": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+        "cnpj": "13.486.793/0001-42",
+        "count": 1,
+        "volume": 120480000
+      },
+      {
         "name": "MAX CAPITAL MARKETS LTDA.",
         "cnpj": "50.290.187/0001-83",
         "count": 1,
@@ -56,6 +66,12 @@
         "cnpj": "59.281.253/0001-23",
         "count": 1,
         "volume": 70000000
+      },
+      {
+        "name": "MIVE CAPITAL MARKETS LTDA",
+        "cnpj": "55.440.852/0001-91",
+        "count": 1,
+        "volume": 50000000
       }
     ],
     "byMonth": [
@@ -163,15 +179,15 @@
       },
       {
         "month": "2026-12",
-        "count": 8,
-        "volume": 690000000,
-        "withVolume": 8
+        "count": 10,
+        "volume": 860480000,
+        "withVolume": 10
       }
     ],
     "trailing12": {
-      "offers": 73,
-      "volume": 49735680700.29,
-      "offersWithVolume": 73,
+      "offers": 75,
+      "volume": 49906160700.29,
+      "offersWithVolume": 75,
       "leaders": 22,
       "topLeaders": [
         {
@@ -217,6 +233,12 @@
           "volume": 292900000
         },
         {
+          "name": "MIVE CAPITAL MARKETS LTDA",
+          "cnpj": "55.440.852/0001-91",
+          "count": 3,
+          "volume": 209500000
+        },
+        {
           "name": "GALAPAGOS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. - GLPG DTVM",
           "cnpj": "28.650.236/0001-92",
           "count": 3,
@@ -229,10 +251,10 @@
           "volume": 30000000000
         },
         {
-          "name": "MIVE CAPITAL MARKETS LTDA",
-          "cnpj": "55.440.852/0001-91",
+          "name": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+          "cnpj": "13.486.793/0001-42",
           "count": 2,
-          "volume": 159500000
+          "volume": 167550600
         },
         {
           "name": "OLIVEIRA TRUST DTVM S.A.",
@@ -257,12 +279,6 @@
           "cnpj": "27.652.684/0001-62",
           "count": 1,
           "volume": 130000000
-        },
-        {
-          "name": "BARU DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-          "cnpj": "58.006.471/0001-97",
-          "count": 1,
-          "volume": 115000000
         }
       ]
     },
@@ -289,6 +305,54 @@
     },
     "latestOffers": [
       {
+        "id": "577f93ccc5632b73",
+        "market": "FIAGRO",
+        "name": "ONDA INVEST FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO - RESPONSABILIDADE LIMITADA",
+        "cnpj": "70.579.788/0001-18",
+        "registration": "29406",
+        "processNumber": "SRE/4325/2026",
+        "leader": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+        "leaderCnpj": "13.486.793/0001-42",
+        "volume": 120480000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Público geral",
+        "status": "Registro Concedido",
+        "date": "2026-12-29",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FIAGRO"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
+      {
+        "id": "74e36becbd8b2880",
+        "market": "FIAGRO",
+        "name": "SETE AGUAS FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS IMOBILIARIO RESP LIMITADA",
+        "cnpj": "62.871.390/0001-22",
+        "registration": "29372",
+        "processNumber": "SRE/4313/2026",
+        "leader": "MIVE CAPITAL MARKETS LTDA",
+        "leaderCnpj": "55.440.852/0001-91",
+        "volume": 50000000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "date": "2026-12-29",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FIAGRO"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
+      {
         "id": "d3e012ed1e9a87da",
         "market": "FIAGRO",
         "name": "COPLACANA FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO RESPONSABILIDADE LIMITADA",
@@ -301,30 +365,6 @@
         "volumeComponents": 1,
         "rite": "Automático",
         "audience": "Profissional",
-        "status": "Registro Concedido",
-        "date": "2026-12-28",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FIAGRO"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
-      },
-      {
-        "id": "3042baaafbaa46ee",
-        "market": "FIAGRO",
-        "name": "ECOAGRO MULTIPLICA FIAGRO",
-        "cnpj": "50.469.925/0001-54",
-        "registration": "29377",
-        "processNumber": "SRE/4305/2026",
-        "leader": "BANCO DAYCOVAL S.A.",
-        "leaderCnpj": "62.232.889/0001-90",
-        "volume": 30000000,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Qualificado",
         "status": "Registro Concedido",
         "date": "2026-12-28",
         "dateBasis": "registro",
@@ -399,6 +439,30 @@
         "audience": "Profissional",
         "status": "Registro Concedido",
         "date": "2026-12-24",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FIAGRO"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
+      {
+        "id": "3042baaafbaa46ee",
+        "market": "FIAGRO",
+        "name": "ECOAGRO MULTIPLICA FIAGRO",
+        "cnpj": "50.469.925/0001-54",
+        "registration": "29377",
+        "processNumber": "SRE/4305/2026",
+        "leader": "BANCO DAYCOVAL S.A.",
+        "leaderCnpj": "62.232.889/0001-90",
+        "volume": 30000000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Qualificado",
+        "status": "Registro Concedido",
+        "date": "2026-12-23",
         "dateBasis": "registro",
         "securities": [
           "Cotas de FIAGRO"
@@ -599,57 +663,9 @@
         "sourceFile": "oferta_resolucao_160.csv",
         "sourceRows": 1,
         "distinctComponents": 1
-      },
-      {
-        "id": "4c3200af91d57353",
-        "market": "FIAGRO",
-        "name": "FIAGRO BTG PACTUAL II RESPONSABILIDADE LIMITADA",
-        "cnpj": "68.816.734/0001-87",
-        "registration": "27799",
-        "processNumber": "SRE/2866/2026",
-        "leader": "BTG PACTUAL INVESTMENT BANKING LTDA.",
-        "leaderCnpj": "46.482.072/0001-13",
-        "volume": 10000000000,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Oferta Encerrada",
-        "date": "2026-11-10",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FIAGRO"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
-      },
-      {
-        "id": "1d27b417b60f24d7",
-        "market": "FIAGRO",
-        "name": "MKL - USIMATERRAS FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO - RESP LIMITADA",
-        "cnpj": "69.433.932/0001-24",
-        "registration": "28538",
-        "processNumber": "SRE/3541/2026",
-        "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "leaderCnpj": "04.845.753/0001-59",
-        "volume": 600000000,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "date": "2026-11-09",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FIAGRO"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
       }
     ]
   },
   "methodology": "Ofertas FIAGRO identificadas exclusivamente pelos campos oficiais de tipo de fundo/ativo/valor mobiliário da CVM. FIAGRO prevalece sobre classificações históricas FIAGRO-FIDC/FII. Linhas de classes ou séries são consolidadas pelo número oficial da oferta ou processo; volumes somam somente componentes distintos.",
-  "updatedAt": "2026-12-29T18:50:44.116Z"
+  "updatedAt": "2026-12-30T18:28:27.778Z"
 }

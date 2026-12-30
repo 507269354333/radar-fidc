@@ -1,10 +1,10 @@
 {
   "market": "FIAGRO",
-  "generatedAt": "2026-12-29T18:50:44.165Z",
+  "generatedAt": "2026-12-30T18:28:27.820Z",
   "source": {
     "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "updatedAt": "2026-12-29T08:00:43.236687"
+    "updatedAt": "2026-12-30T08:00:46.112034"
   },
   "coordinators": [
     {
@@ -388,8 +388,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 63,
-          "volume": 20127045005.75
+          "count": 64,
+          "volume": 20227045005.75
         },
         {
           "market": "FIAGRO",
@@ -497,22 +497,6 @@
       ],
       "recentOffers": [
         {
-          "id": "3042baaafbaa46ee",
-          "market": "FIAGRO",
-          "name": "ECOAGRO MULTIPLICA FIAGRO",
-          "cnpj": "50.469.925/0001-54",
-          "registration": "29377",
-          "processNumber": "SRE/4305/2026",
-          "leader": "BANCO DAYCOVAL S.A.",
-          "leaderCnpj": "62.232.889/0001-90",
-          "volume": 30000000,
-          "date": "2026-12-28",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
           "id": "e38fa6317b333050",
           "market": "FIAGRO",
           "name": "D105 FIAGRO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
@@ -525,6 +509,22 @@
           "date": "2026-12-24",
           "rite": "Automático",
           "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "3042baaafbaa46ee",
+          "market": "FIAGRO",
+          "name": "ECOAGRO MULTIPLICA FIAGRO",
+          "cnpj": "50.469.925/0001-54",
+          "registration": "29377",
+          "processNumber": "SRE/4305/2026",
+          "leader": "BANCO DAYCOVAL S.A.",
+          "leaderCnpj": "62.232.889/0001-90",
+          "volume": 30000000,
+          "date": "2026-12-23",
+          "rite": "Automático",
+          "audience": "Qualificado",
           "status": "Registro Concedido",
           "publications": []
         },
@@ -1190,8 +1190,8 @@
         },
         {
           "market": "FII",
-          "count": 150,
-          "volume": 74138767466.95001
+          "count": 151,
+          "volume": 76147767466.95003
         }
       ]
     },
@@ -2087,8 +2087,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 1081,
-          "volume": 57419770461.54996
+          "count": 1082,
+          "volume": 57769770461.54995
         },
         {
           "market": "FIAGRO",
@@ -2303,7 +2303,7 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 55,
+          "count": 56,
           "volume": 21030623370.969997
         },
         {
@@ -2315,6 +2315,101 @@
           "market": "FII",
           "count": 3,
           "volume": 326378000
+        }
+      ]
+    },
+    {
+      "key": "CNPJ:55440852000191",
+      "name": "MIVE CAPITAL MARKETS LTDA",
+      "cnpj": "55.440.852/0001-91",
+      "stats12m": {
+        "offers": 3,
+        "volume": 209500000,
+        "offersWithVolume": 3,
+        "averageTicket": 69833333.33333333
+      },
+      "byMonth": [
+        {
+          "month": "2026-02",
+          "count": 1,
+          "volume": 124500000
+        },
+        {
+          "month": "2026-10",
+          "count": 1,
+          "volume": 35000000
+        },
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 50000000
+        }
+      ],
+      "recentOffers": [
+        {
+          "id": "74e36becbd8b2880",
+          "market": "FIAGRO",
+          "name": "SETE AGUAS FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS IMOBILIARIO RESP LIMITADA",
+          "cnpj": "62.871.390/0001-22",
+          "registration": "29372",
+          "processNumber": "SRE/4313/2026",
+          "leader": "MIVE CAPITAL MARKETS LTDA",
+          "leaderCnpj": "55.440.852/0001-91",
+          "volume": 50000000,
+          "date": "2026-12-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "3f9ec942cc072e0d",
+          "market": "FIAGRO",
+          "name": "GREEN PLACE FIAGRO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "67.880.557/0001-35",
+          "registration": "28236",
+          "processNumber": "SRE/3263/2026",
+          "leader": "MIVE CAPITAL MARKETS LTDA",
+          "leaderCnpj": "55.440.852/0001-91",
+          "volume": 35000000,
+          "date": "2026-10-06",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "9a77604e98fd9a10",
+          "market": "FIAGRO",
+          "name": "FIAGRO FIELD MAQUINAS I - DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "62.728.923/0001-11",
+          "registration": "24674",
+          "processNumber": "SRE/0413/2026",
+          "leader": "KEA CAPITAL MARKETS LTDA",
+          "leaderCnpj": "55.440.852/0001-91",
+          "volume": 124500000,
+          "date": "2026-02-11",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        }
+      ],
+      "byMarket": [
+        {
+          "market": "FIDC",
+          "count": 1,
+          "volume": 105000000
+        },
+        {
+          "market": "FIAGRO",
+          "count": 3,
+          "volume": 209500000
+        },
+        {
+          "market": "FII",
+          "count": 1,
+          "volume": 125000000
         }
       ]
     },
@@ -2567,61 +2662,82 @@
         },
         {
           "market": "FII",
-          "count": 14,
-          "volume": 9934672048.76
+          "count": 16,
+          "volume": 11290922048.76
         }
       ]
     },
     {
-      "key": "CNPJ:55440852000191",
-      "name": "MIVE CAPITAL MARKETS LTDA",
-      "cnpj": "55.440.852/0001-91",
+      "key": "CNPJ:13486793000142",
+      "name": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+      "cnpj": "13.486.793/0001-42",
       "stats12m": {
         "offers": 2,
-        "volume": 159500000,
+        "volume": 167550600,
         "offersWithVolume": 2,
-        "averageTicket": 79750000
+        "averageTicket": 83775300
       },
       "byMonth": [
         {
-          "month": "2026-02",
+          "month": "2024-07",
           "count": 1,
-          "volume": 124500000
+          "volume": 100000
         },
         {
-          "month": "2026-10",
+          "month": "2026-05",
           "count": 1,
-          "volume": 35000000
+          "volume": 47070600
+        },
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 120480000
         }
       ],
       "recentOffers": [
         {
-          "id": "3f9ec942cc072e0d",
+          "id": "577f93ccc5632b73",
           "market": "FIAGRO",
-          "name": "GREEN PLACE FIAGRO DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "67.880.557/0001-35",
-          "registration": "28236",
-          "processNumber": "SRE/3263/2026",
-          "leader": "MIVE CAPITAL MARKETS LTDA",
-          "leaderCnpj": "55.440.852/0001-91",
-          "volume": 35000000,
-          "date": "2026-10-06",
+          "name": "ONDA INVEST FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO - RESPONSABILIDADE LIMITADA",
+          "cnpj": "70.579.788/0001-18",
+          "registration": "29406",
+          "processNumber": "SRE/4325/2026",
+          "leader": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "13.486.793/0001-42",
+          "volume": 120480000,
+          "date": "2026-12-29",
           "rite": "Automático",
-          "audience": "Profissional",
+          "audience": "Público geral",
           "status": "Registro Concedido",
           "publications": []
         },
         {
-          "id": "9a77604e98fd9a10",
+          "id": "200e284f93c67275",
           "market": "FIAGRO",
-          "name": "FIAGRO FIELD MAQUINAS I - DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "62.728.923/0001-11",
-          "registration": "24674",
-          "processNumber": "SRE/0413/2026",
-          "leader": "KEA CAPITAL MARKETS LTDA",
-          "leaderCnpj": "55.440.852/0001-91",
-          "volume": 124500000,
-          "date": "2026-02-11",
+          "name": "KIJANI TERRAS GENESISAGRO FIAGRO RESPONSABILIDADE LIMITADA",
+          "cnpj": "66.607.099/0001-00",
+          "registration": "26210",
+          "processNumber": "SRE/1414/2026",
+          "leader": "BRL TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "13.486.793/0001-42",
+          "volume": 47070600,
+          "date": "2026-05-07",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "f77fa5f6556f306f",
+          "market": "FIAGRO",
+          "name": "SL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - NÃO PADRONIZADOS",
+          "cnpj": "41.820.379/0001-63",
+          "registration": "16417",
+          "processNumber": "SRE/1963/2024",
+          "leader": "BRL TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "13.486.793/0001-42",
+          "volume": 100000,
+          "date": "2024-07-03",
           "rite": "Automático",
           "audience": "Profissional",
           "status": "Oferta Encerrada",
@@ -2631,18 +2747,18 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 1,
-          "volume": 105000000
+          "count": 181,
+          "volume": 21390365590.539997
         },
         {
           "market": "FIAGRO",
-          "count": 2,
-          "volume": 159500000
+          "count": 3,
+          "volume": 167650600
         },
         {
           "market": "FII",
-          "count": 1,
-          "volume": 125000000
+          "count": 151,
+          "volume": 28025614596.590004
         }
       ]
     },
@@ -3307,80 +3423,6 @@
       ]
     },
     {
-      "key": "CNPJ:13486793000142",
-      "name": "BRL TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-      "cnpj": "13.486.793/0001-42",
-      "stats12m": {
-        "offers": 1,
-        "volume": 47070600,
-        "offersWithVolume": 1,
-        "averageTicket": 47070600
-      },
-      "byMonth": [
-        {
-          "month": "2024-07",
-          "count": 1,
-          "volume": 100000
-        },
-        {
-          "month": "2026-05",
-          "count": 1,
-          "volume": 47070600
-        }
-      ],
-      "recentOffers": [
-        {
-          "id": "200e284f93c67275",
-          "market": "FIAGRO",
-          "name": "KIJANI TERRAS GENESISAGRO FIAGRO RESPONSABILIDADE LIMITADA",
-          "cnpj": "66.607.099/0001-00",
-          "registration": "26210",
-          "processNumber": "SRE/1414/2026",
-          "leader": "BRL TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "13.486.793/0001-42",
-          "volume": 47070600,
-          "date": "2026-05-07",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "f77fa5f6556f306f",
-          "market": "FIAGRO",
-          "name": "SL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - NÃO PADRONIZADOS",
-          "cnpj": "41.820.379/0001-63",
-          "registration": "16417",
-          "processNumber": "SRE/1963/2024",
-          "leader": "BRL TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "13.486.793/0001-42",
-          "volume": 100000,
-          "date": "2024-07-03",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        }
-      ],
-      "byMarket": [
-        {
-          "market": "FIDC",
-          "count": 180,
-          "volume": 21340365590.539997
-        },
-        {
-          "market": "FIAGRO",
-          "count": 2,
-          "volume": 47170600
-        },
-        {
-          "market": "FII",
-          "count": 150,
-          "volume": 27925614596.590004
-        }
-      ]
-    },
-    {
       "key": "CNPJ:00806535000154",
       "name": "PLANNER CORRETORA DE VALORES S.A.",
       "cnpj": "00.806.535/0001-54",
@@ -3502,8 +3544,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 177,
-          "volume": 5146819826.01
+          "count": 178,
+          "volume": 5149519922.93
         },
         {
           "market": "FIAGRO",
@@ -4655,8 +4697,8 @@
         },
         {
           "market": "FII",
-          "count": 24,
-          "volume": 4197194506.18
+          "count": 25,
+          "volume": 4239194506.18
         }
       ]
     },

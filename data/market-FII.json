@@ -1,32 +1,42 @@
 {
   "source": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
   "sourceUrl": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-  "sourceUpdatedAt": "2026-12-29T08:00:43.236687",
+  "sourceUpdatedAt": "2026-12-30T08:00:46.112034",
   "market": "FII",
-  "count": 1567,
+  "count": 1572,
   "analytics": {
     "latestMonth": "2026-12",
-    "offersInMonth": 11,
-    "volumeInMonth": 2809721837.62,
-    "offersWithVolumeInMonth": 10,
-    "leadersInMonth": 7,
+    "offersInMonth": 16,
+    "volumeInMonth": 6316971837.62,
+    "offersWithVolumeInMonth": 16,
+    "leadersInMonth": 9,
     "byRite": [
       {
         "name": "Automático",
-        "count": 11
+        "count": 16
       }
     ],
     "byAudience": [
       {
         "name": "Profissional",
-        "count": 8
+        "count": 12
       },
       {
         "name": "Público geral",
         "count": 3
+      },
+      {
+        "name": "Qualificado",
+        "count": 1
       }
     ],
     "topLeaders": [
+      {
+        "name": "XP INVESTIMENTOS CCTVM S.A.",
+        "cnpj": "02.332.886/0001-04",
+        "count": 3,
+        "volume": 2859000000
+      },
       {
         "name": "BANCO SAFRA S/A",
         "cnpj": "58.160.789/0001-28",
@@ -34,16 +44,22 @@
         "volume": 1182000000
       },
       {
-        "name": "XP INVESTIMENTOS CCTVM S.A.",
-        "cnpj": "02.332.886/0001-04",
+        "name": "BTG PACTUAL INVESTMENT BANKING LTDA.",
+        "cnpj": "46.482.072/0001-13",
         "count": 2,
-        "volume": 850000000
+        "volume": 1356250000
       },
       {
         "name": "BANCO DAYCOVAL S.A.",
         "cnpj": "62.232.889/0001-90",
         "count": 2,
         "volume": 172064837.62
+      },
+      {
+        "name": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+        "cnpj": "13.486.793/0001-42",
+        "count": 2,
+        "volume": 101000000
       },
       {
         "name": "ACTUAL DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
@@ -64,10 +80,10 @@
         "volume": 86000000
       },
       {
-        "name": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-        "cnpj": "13.486.793/0001-42",
+        "name": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS",
+        "cnpj": "18.945.670/0001-46",
         "count": 1,
-        "volume": 1000000
+        "volume": 42000000
       }
     ],
     "byMonth": [
@@ -175,22 +191,22 @@
       },
       {
         "month": "2026-12",
-        "count": 11,
-        "volume": 2809721837.62,
-        "withVolume": 10
+        "count": 16,
+        "volume": 6316971837.62,
+        "withVolume": 16
       }
     ],
     "trailing12": {
-      "offers": 218,
-      "volume": 60656291036.590004,
-      "offersWithVolume": 217,
+      "offers": 223,
+      "volume": 64163541036.590004,
+      "offersWithVolume": 223,
       "leaders": 37,
       "topLeaders": [
         {
           "name": "XP INVESTIMENTOS CCTVM S.A.",
           "cnpj": "02.332.886/0001-04",
-          "count": 34,
-          "volume": 17516890612.28
+          "count": 35,
+          "volume": 19525890612.28
         },
         {
           "name": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
@@ -201,8 +217,8 @@
         {
           "name": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
           "cnpj": "13.486.793/0001-42",
-          "count": 20,
-          "volume": 6307452847.360001
+          "count": 21,
+          "volume": 6407452847.360001
         },
         {
           "name": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
@@ -235,22 +251,28 @@
           "volume": 5142023687.42
         },
         {
+          "name": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS",
+          "cnpj": "18.945.670/0001-46",
+          "count": 8,
+          "volume": 1937029170.85
+        },
+        {
           "name": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
           "cnpj": "62.285.390/0001-40",
           "count": 8,
           "volume": 623716744.33
         },
         {
-          "name": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS",
-          "cnpj": "18.945.670/0001-46",
-          "count": 7,
-          "volume": 1895029170.85
-        },
-        {
           "name": "GALAPAGOS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A. - GLPG DTVM",
           "cnpj": "28.650.236/0001-92",
           "count": 7,
           "volume": 546000000
+        },
+        {
+          "name": "BTG PACTUAL INVESTMENT BANKING LTDA.",
+          "cnpj": "46.482.072/0001-13",
+          "count": 6,
+          "volume": 3265749985.15
         },
         {
           "name": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
@@ -263,12 +285,6 @@
           "cnpj": "00.806.535/0001-54",
           "count": 5,
           "volume": 683556778.58
-        },
-        {
-          "name": "BTG PACTUAL INVESTMENT BANKING LTDA.",
-          "cnpj": "46.482.072/0001-13",
-          "count": 4,
-          "volume": 1909499985.15
         },
         {
           "name": "FINVEST DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
@@ -285,6 +301,150 @@
       "outliers": []
     },
     "latestOffers": [
+      {
+        "id": "f777e3959cb9bb4b",
+        "market": "FII",
+        "name": "5A FUNDO DE INVESTIMENTO IMOBILIARIO - RESPONSABILIDADE LIMITADA",
+        "cnpj": "70.131.635/0001-03",
+        "registration": "29371",
+        "processNumber": "SRE/4321/2026",
+        "leader": "XP INVESTIMENTOS CCTVM S.A.",
+        "leaderCnpj": "02.332.886/0001-04",
+        "volume": 1470000000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "date": "2026-12-29",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FII"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
+      {
+        "id": "9a44c1d8f4321b8f",
+        "market": "FII",
+        "name": "BGR PRIME ASSETS FUNDO DE INVESTIMENTO IMOBILIARIO - RESPONSABILIDADE LIMITADA",
+        "cnpj": "70.383.275/0001-37",
+        "registration": "29278",
+        "processNumber": "SRE/4201/2026",
+        "leader": "XP INVESTIMENTOS CCTVM S.A.",
+        "leaderCnpj": "02.332.886/0001-04",
+        "volume": 539000000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Público geral",
+        "status": "Registro Concedido",
+        "date": "2026-12-29",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FII"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
+      {
+        "id": "b6302ea3324b92be",
+        "market": "FII",
+        "name": "BTG PACTUAL PRIME LOGISTICA II FUNDO DE INVESTIMENTO IMOBILIARIO RESPONSABILIDADE LIMITADA",
+        "cnpj": "70.764.399/0001-62",
+        "registration": "29416",
+        "processNumber": "SRE/4343/2026",
+        "leader": "BTG PACTUAL INVESTMENT BANKING LTDA.",
+        "leaderCnpj": "46.482.072/0001-13",
+        "volume": 250000000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "date": "2026-12-29",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FII"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
+      {
+        "id": "e702927af5f41eeb",
+        "market": "FII",
+        "name": "BTG PACTUAL PRIME LOGÍSTICA II FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
+        "cnpj": "70.764.399/0001-62",
+        "registration": "29418",
+        "processNumber": "SRE/4344/2026",
+        "leader": "BTG PACTUAL INVESTMENT BANKING LTDA.",
+        "leaderCnpj": "46.482.072/0001-13",
+        "volume": 1106250000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Qualificado",
+        "status": "Registro Concedido",
+        "date": "2026-12-29",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FII"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
+      {
+        "id": "5ce5ef5ca5e84669",
+        "market": "FII",
+        "name": "FUNDO DE INVESTIMENTO IMOBILIÁRIO ESTOQUE ALTO PADRÃO SP - RESPONSABILIDADE LIMITADA",
+        "cnpj": "70.886.889/0001-31",
+        "registration": "29409",
+        "processNumber": "SRE/4341/2026",
+        "leader": "INTER DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS",
+        "leaderCnpj": "18.945.670/0001-46",
+        "volume": 42000000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "date": "2026-12-29",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FII"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
+      {
+        "id": "2fa07345e009da2f",
+        "market": "FII",
+        "name": "SPB STONE FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
+        "cnpj": "70.914.095/0001-34",
+        "registration": "29419",
+        "processNumber": "SRE/4337/2026",
+        "leader": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+        "leaderCnpj": "13.486.793/0001-42",
+        "volume": 100000000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "date": "2026-12-29",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FII"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
       {
         "id": "1ec5dcac64bdb5a0",
         "market": "FII",
@@ -500,153 +660,9 @@
         "sourceFile": "oferta_resolucao_160.csv",
         "sourceRows": 1,
         "distinctComponents": 1
-      },
-      {
-        "id": "2ca461721758be31",
-        "market": "FII",
-        "name": "MATRIZ FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
-        "cnpj": "68.132.550/0001-06",
-        "registration": "29293",
-        "processNumber": "SRE/4229/2026",
-        "leader": "GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.",
-        "leaderCnpj": "27.652.684/0001-62",
-        "volume": 86000000,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "date": "2026-12-23",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FII"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
-      },
-      {
-        "id": "9a44c1d8f4321b8f",
-        "market": "FII",
-        "name": "BGR PRIME ASSETS FUNDO DE INVESTIMENTO IMOBILIARIO - RESPONSABILIDADE LIMITADA",
-        "cnpj": "70.383.275/0001-37",
-        "registration": "29278",
-        "processNumber": "SRE/4201/2026",
-        "leader": "XP INVESTIMENTOS CCTVM S.A.",
-        "leaderCnpj": "02.332.886/0001-04",
-        "volume": 0,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Público geral",
-        "status": "Aguardando Bookbuilding",
-        "date": "2026-12-22",
-        "dateBasis": "requerimento",
-        "securities": [
-          "Cotas de FII"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
-      },
-      {
-        "id": "c04e572085cb696a",
-        "market": "FII",
-        "name": "AF INVEST REAL ESTATE MULTIESTRATÉGIA FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
-        "cnpj": "60.077.386/0001-61",
-        "registration": "28707",
-        "processNumber": "SRE/3698/2026",
-        "leader": "ARAUJO FONTES CONSULTORIA E NEGÓCIOS IMOBILIÁRIOS LTDA",
-        "leaderCnpj": "02.600.837/0001-05",
-        "volume": 30000000,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Oferta Encerrada",
-        "date": "2026-11-17",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FII"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
-      },
-      {
-        "id": "8214115228dd82be",
-        "market": "FII",
-        "name": "MELLO ALVES FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
-        "cnpj": "64.056.494/0001-09",
-        "registration": "28709",
-        "processNumber": "SRE/3694/2026",
-        "leader": "GENIAL INSTITUCIONAL CCTVM S.A.",
-        "leaderCnpj": "05.816.451/0001-15",
-        "volume": 10000154.13,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Qualificado",
-        "status": "Registro Concedido",
-        "date": "2026-11-16",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FII"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
-      },
-      {
-        "id": "4b06599c83f23aba",
-        "market": "FII",
-        "name": "POXIM FUNDO DE INVESTIMENTO IMOBILIÁRIO RESPONSABILIDADE LIMITADA",
-        "cnpj": "45.254.732/0001-46",
-        "registration": "28701",
-        "processNumber": "SRE/3690/2026",
-        "leader": "HEMERA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
-        "leaderCnpj": "39.669.186/0001-01",
-        "volume": 23985000,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "date": "2026-11-16",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FII"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
-      },
-      {
-        "id": "0e91ed11d5304c22",
-        "market": "FII",
-        "name": "CAATIVA CACAU FUNDO DE INVESTIMENTO IMOBILIÁRIO - RESPONSABILIDADE LIMITADA",
-        "cnpj": "63.952.986/0001-10",
-        "registration": "28634",
-        "processNumber": "SRE/3680/2026",
-        "leader": "PRADA ADMINISTRADORA DE RECURSOS LTDA.",
-        "leaderCnpj": "11.468.803/0001-91",
-        "volume": 974999.36,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Oferta Encerrada",
-        "date": "2026-11-13",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FII"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
       }
     ]
   },
   "methodology": "Ofertas FII identificadas exclusivamente pelos campos oficiais de tipo de fundo/ativo/valor mobiliário da CVM. FIAGRO prevalece sobre classificações históricas FIAGRO-FIDC/FII. Linhas de classes ou séries são consolidadas pelo número oficial da oferta ou processo; volumes somam somente componentes distintos.",
-  "updatedAt": "2026-12-29T18:50:44.116Z"
+  "updatedAt": "2026-12-30T18:28:27.779Z"
 }

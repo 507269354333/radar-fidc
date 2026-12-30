@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T18:50:44.127Z",
+  "generatedAt": "2026-12-30T18:28:27.791Z",
   "market": "FII",
   "current": {
     "period": {
       "start": "2026-12-21",
       "end": "2026-12-27"
     },
-    "offers": 6,
+    "offers": 5,
     "offersWithVolume": 5,
     "volume": 1048800000,
     "averageTicket": 209760000,
@@ -15,7 +15,7 @@
       {
         "name": "XP INVESTIMENTOS CCTVM S.A.",
         "cnpj": "02.332.886/0001-04",
-        "count": 2,
+        "count": 1,
         "volume": 850000000
       },
       {
@@ -127,33 +127,29 @@
       },
       {
         "name": "Público geral",
-        "count": 2
+        "count": 1
       }
     ],
     "byRite": [
       {
         "name": "Automático",
-        "count": 6
+        "count": 5
       }
     ],
     "byStatus": [
       {
         "name": "Registro Concedido",
         "count": 5
-      },
-      {
-        "name": "Aguardando Bookbuilding",
-        "count": 1
       }
     ],
     "byMarket": [
       {
         "name": "FII",
-        "count": 6
+        "count": 5
       }
     ],
-    "professionalShare": 0.6666666666666666,
-    "top3Concentration": 0.6666666666666666,
+    "professionalShare": 0.8,
+    "top3Concentration": 0.6,
     "busiestDays": [
       {
         "date": "2026-12-23",
@@ -162,10 +158,6 @@
       {
         "date": "2026-12-24",
         "count": 2
-      },
-      {
-        "date": "2026-12-22",
-        "count": 1
       }
     ],
     "themeSignals": []
@@ -278,34 +270,34 @@
           "start": "2026-12-21",
           "end": "2026-12-27"
         },
-        "offers": 6,
+        "offers": 5,
         "volume": 1048800000,
         "leaders": 5
       }
     ]
   },
   "observations": [
-    "6 ofertas FII identificadas na semana; não há base comparável suficiente para variação percentual.",
+    "5 ofertas FII identificadas na semana; não há base comparável suficiente para variação percentual.",
     "Volume informado de R$ 1.048.800.000 em 5 ofertas com valor positivo; ticket médio de R$ 209.760.000.",
-    "XP INVESTIMENTOS CCTVM S.A. liderou por quantidade de registros (2); os três coordenadores mais presentes concentraram 66,7% das ofertas da semana.",
-    "66,7% das ofertas da semana foram destinadas a investidores profissionais, conforme o campo oficial de público-alvo."
+    "XP INVESTIMENTOS CCTVM S.A. liderou por quantidade de registros (1); os três coordenadores mais presentes concentraram 60,0% das ofertas da semana.",
+    "80,0% das ofertas da semana foram destinadas a investidores profissionais, conforme o campo oficial de público-alvo."
   ],
   "methodology": "Semana fechada de segunda a domingo. São consideradas as datas oficiais usadas pelo Radar: registro e, quando ausente, requerimento/protocolo. Volumes semanais somam somente valores positivos informados na base CVM. O benchmark de 4 semanas usa as quatro semanas completas anteriores à semana analisada. Sinais de tema, quando exibidos, usam apenas termos da denominação e são marcados como indicativos.",
   "sources": {
     "cvm": {
       "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
       "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-      "updatedAt": "2026-12-29T08:00:43.236687"
+      "updatedAt": "2026-12-30T08:00:46.112034"
     },
     "bcb": {
       "name": "Banco Central do Brasil — SGS",
       "url": "https://www.bcb.gov.br/estatisticas/indecoreestruturacao",
-      "updatedAt": "2026-12-29T18:50:43.650Z"
+      "updatedAt": "2026-12-30T18:28:27.752Z"
     },
     "anbima": {
       "name": "ANBIMA — Quadro de Indicadores",
       "url": "https://www.anbima.com.br/informacoes/indicadores/",
-      "updatedAt": "29/12/2026 09:46"
+      "updatedAt": "30/12/2026 09:33"
     }
   },
   "macro": {
@@ -314,19 +306,15 @@
       "label": "Taxa Selic anualizada",
       "unit": "%",
       "latest": {
-        "date": "2026-12-28",
+        "date": "2026-12-29",
         "value": 13.65
       },
       "previous": {
-        "date": "2026-12-24",
+        "date": "2026-12-28",
         "value": 13.65
       },
       "change": 0,
       "history": [
-        {
-          "date": "2026-11-30",
-          "value": 13.65
-        },
         {
           "date": "2026-12-01",
           "value": 13.65
@@ -401,6 +389,10 @@
         },
         {
           "date": "2026-12-28",
+          "value": 13.65
+        },
+        {
+          "date": "2026-12-29",
           "value": 13.65
         }
       ]
@@ -696,26 +688,26 @@
   },
   "anbima": {
     "selicEstimate": {
-      "date": "29/12/2026",
+      "date": "30/12/2026",
       "value": 13.65,
       "label": "Estimativa Selic",
       "unit": "% a.a."
     },
     "selicBc": {
-      "date": "28/12/2026",
+      "date": "29/12/2026",
       "value": 13.65,
       "label": "Selic BCB",
       "unit": "% a.a."
     },
     "diB3": {
-      "date": "28/12/2026",
+      "date": "29/12/2026",
       "value": 13.65,
       "label": "DI-B3",
       "unit": "% a.a."
     },
     "dollarSell": {
-      "date": "28/12/2026",
-      "value": 5.6691,
+      "date": "29/12/2026",
+      "value": 5.6797,
       "label": "Dólar comercial venda",
       "unit": "R$/US$"
     },
@@ -727,7 +719,7 @@
     },
     "igpmProjection": {
       "date": null,
-      "value": 0.38,
+      "value": 0.52,
       "label": "IGP-M projetado",
       "unit": "%"
     }
@@ -736,24 +728,24 @@
   "marketComparison": [
     {
       "market": "FIDC",
-      "count": 4697,
+      "count": 4706,
       "latestMonth": "2026-12",
-      "offersInMonth": 28,
-      "volumeInMonth": 3584940000.8299994
+      "offersInMonth": 37,
+      "volumeInMonth": 4122640097.7499995
     },
     {
       "market": "FIAGRO",
-      "count": 202,
+      "count": 204,
       "latestMonth": "2026-12",
-      "offersInMonth": 8,
-      "volumeInMonth": 690000000
+      "offersInMonth": 10,
+      "volumeInMonth": 860480000
     },
     {
       "market": "FII",
-      "count": 1567,
+      "count": 1572,
       "latestMonth": "2026-12",
-      "offersInMonth": 11,
-      "volumeInMonth": 2809721837.62
+      "offersInMonth": 16,
+      "volumeInMonth": 6316971837.62
     }
   ],
   "intelligence": {
@@ -780,7 +772,7 @@
           },
           {
             "label": "IRFC",
-            "value": 49.970588235294116,
+            "value": 49.957983193277315,
             "source": "Metodologia Radar / BCB"
           },
           {
@@ -830,12 +822,12 @@
           },
           {
             "label": "IRPM FIAGRO",
-            "value": 65.44950980392156,
+            "value": 65.44572829131653,
             "source": "Metodologia Radar / CVM + BCB"
           },
           {
             "label": "IRFC comum",
-            "value": 49.970588235294116,
+            "value": 49.957983193277315,
             "source": "Metodologia Radar / BCB"
           }
         ],
@@ -870,7 +862,7 @@
           },
           {
             "label": "IRFC",
-            "value": 49.970588235294116,
+            "value": 49.957983193277315,
             "source": "Metodologia Radar / BCB"
           },
           {
@@ -914,8 +906,8 @@
           "IROP": 44.791666666666664,
           "IRBD": 41.666666666666664,
           "IRCC": 10.356421051510665,
-          "IRFC": 49.970588235294116,
-          "IRPM": 46.3453431372549
+          "IRFC": 49.957983193277315,
+          "IRPM": 46.341561624649856
         },
         "bands": {
           "offer": "intermediário",
@@ -932,8 +924,8 @@
           "IROP": 72.08333333333333,
           "IRBD": 62.5,
           "IRCC": 43.62657748095404,
-          "IRFC": 49.970588235294116,
-          "IRPM": 65.44950980392156
+          "IRFC": 49.957983193277315,
+          "IRPM": 65.44572829131653
         },
         "bands": {
           "offer": "alto",
@@ -950,8 +942,8 @@
           "IROP": 47.5,
           "IRBD": 54.16666666666667,
           "IRCC": 29.015206861493205,
-          "IRFC": 49.970588235294116,
-          "IRPM": 48.241176470588236
+          "IRFC": 49.957983193277315,
+          "IRPM": 48.23739495798319
         },
         "bands": {
           "offer": "intermediário",

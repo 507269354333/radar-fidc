@@ -1,10 +1,10 @@
 {
   "market": "FIDC",
-  "generatedAt": "2026-12-29T18:50:44.164Z",
+  "generatedAt": "2026-12-30T18:28:27.819Z",
   "source": {
     "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "updatedAt": "2026-12-29T08:00:43.236687"
+    "updatedAt": "2026-12-30T08:00:46.112034"
   },
   "coordinators": [
     {
@@ -12,10 +12,10 @@
       "name": "SINGULARE CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
       "cnpj": "62.285.390/0001-40",
       "stats12m": {
-        "offers": 151,
-        "volume": 8016739682.200002,
-        "offersWithVolume": 151,
-        "averageTicket": 53090991.2728477
+        "offers": 152,
+        "volume": 8366739682.200001,
+        "offersWithVolume": 152,
+        "averageTicket": 55044340.01447369
       },
       "byMonth": [
         {
@@ -105,11 +105,27 @@
         },
         {
           "month": "2026-12",
-          "count": 5,
-          "volume": 63500000.64
+          "count": 6,
+          "volume": 413500000.64
         }
       ],
       "recentOffers": [
+        {
+          "id": "251bd9108f795147",
+          "market": "FIDC",
+          "name": "IOX REAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "52.298.532/0001-50",
+          "registration": "29404",
+          "processNumber": "SRE/4334/2026",
+          "leader": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "62.285.390/0001-40",
+          "volume": 350000000,
+          "date": "2026-12-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "314372f2a8e734ac",
           "market": "FIDC",
@@ -573,29 +589,13 @@
           "audience": "Profissional",
           "status": "Registro Concedido",
           "publications": []
-        },
-        {
-          "id": "ca40006b7bce22e6",
-          "market": "FIDC",
-          "name": "ASA LP II FUNDO DE INVESTIMENTO EM COTAS DE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESP LIM",
-          "cnpj": "56.924.942/0001-10",
-          "registration": "28289",
-          "processNumber": "SRE/3317/2026",
-          "leader": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "62.285.390/0001-40",
-          "volume": 250000000,
-          "date": "2026-10-09",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Registro Concedido",
-          "publications": []
         }
       ],
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 1081,
-          "volume": 57419770461.54996
+          "count": 1082,
+          "volume": 57769770461.54995
         },
         {
           "market": "FIAGRO",
@@ -2420,17 +2420,12 @@
       "name": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
       "cnpj": "13.486.793/0001-42",
       "stats12m": {
-        "offers": 30,
-        "volume": 1141303997.88,
-        "offersWithVolume": 30,
-        "averageTicket": 38043466.596
+        "offers": 31,
+        "volume": 1191303997.88,
+        "offersWithVolume": 31,
+        "averageTicket": 38429161.22193549
       },
       "byMonth": [
-        {
-          "month": "2024-09",
-          "count": 4,
-          "volume": 204000000
-        },
         {
           "month": "2024-10",
           "count": 1,
@@ -2515,9 +2510,30 @@
           "month": "2026-11",
           "count": 1,
           "volume": 20000000
+        },
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 50000000
         }
       ],
       "recentOffers": [
+        {
+          "id": "4b25fb349bf024a3",
+          "market": "FIDC",
+          "name": "JUBARTE Z AUTO LOANS FIDC RESPONSABILIDADE LIMITADA",
+          "cnpj": "70.223.490/0001-70",
+          "registration": "29408",
+          "processNumber": "SRE/4327/2026",
+          "leader": "APEX GROUP DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "13.486.793/0001-42",
+          "volume": 50000000,
+          "date": "2026-12-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "76fb9fb369715269",
           "market": "FIDC",
@@ -2981,39 +2997,23 @@
           "audience": "Profissional",
           "status": "Oferta Encerrada",
           "publications": []
-        },
-        {
-          "id": "62b449a8b6ea00c2",
-          "market": "FIDC",
-          "name": "MEZZUS OPORTUNIDADES PRECATÓRIOS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "64.156.127/0001-87",
-          "registration": "24621",
-          "processNumber": "SRE/0362/2026",
-          "leader": "BRL TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "13.486.793/0001-42",
-          "volume": 500000,
-          "date": "2026-02-06",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
         }
       ],
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 180,
-          "volume": 21340365590.539997
+          "count": 181,
+          "volume": 21390365590.539997
         },
         {
           "market": "FIAGRO",
-          "count": 2,
-          "volume": 47170600
+          "count": 3,
+          "volume": 167650600
         },
         {
           "market": "FII",
-          "count": 150,
-          "volume": 27925614596.590004
+          "count": 151,
+          "volume": 28025614596.590004
         }
       ]
     },
@@ -3022,10 +3022,10 @@
       "name": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
       "cnpj": "24.361.690/0001-72",
       "stats12m": {
-        "offers": 28,
-        "volume": 1007351698.28,
-        "offersWithVolume": 28,
-        "averageTicket": 35976846.367142856
+        "offers": 31,
+        "volume": 1032351698.28,
+        "offersWithVolume": 31,
+        "averageTicket": 33301667.68645161
       },
       "byMonth": [
         {
@@ -3115,11 +3115,59 @@
         },
         {
           "month": "2026-12",
-          "count": 2,
-          "volume": 316500000
+          "count": 5,
+          "volume": 341500000
         }
       ],
       "recentOffers": [
+        {
+          "id": "cc2463acdbd9b61e",
+          "market": "FIDC",
+          "name": "AMAZÔNIA LEGAL IOX FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "64.202.238/0001-82",
+          "registration": "29379",
+          "processNumber": "SRE/4314/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 15000000,
+          "date": "2026-12-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "3e5c1a249df7f808",
+          "market": "FIDC",
+          "name": "NOVA ERA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL - RESPONSABILIDADE LIMITADA",
+          "cnpj": "45.018.961/0001-61",
+          "registration": "29297",
+          "processNumber": "SRE/4329/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 5000000,
+          "date": "2026-12-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "b30653616c69e01f",
+          "market": "FIDC",
+          "name": "NOVA ERA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL - RESPONSABILIDADE LIMITADA",
+          "cnpj": "45.018.961/0001-61",
+          "registration": "29412",
+          "processNumber": "SRE/4331/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 5000000,
+          "date": "2026-12-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "73efece67051000c",
           "market": "FIDC",
@@ -3551,61 +3599,13 @@
           "audience": "Profissional",
           "status": "Registro Concedido",
           "publications": []
-        },
-        {
-          "id": "2a7bef2e6cc61146",
-          "market": "FIDC",
-          "name": "M CASTRO CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "58.601.042/0001-68",
-          "registration": "24580",
-          "processNumber": "SRE/0364/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 5000000,
-          "date": "2026-02-06",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "5b7b7a386b0582f1",
-          "market": "FIDC",
-          "name": "HB CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "27.326.160/0001-81",
-          "registration": "24019",
-          "processNumber": "SRE/4513/2025",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 15000000,
-          "date": "2025-12-25",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "ca0a4dba1b11892e",
-          "market": "FIDC",
-          "name": "SIRIUS IV FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "58.321.970/0001-79",
-          "registration": "24090",
-          "processNumber": "SRE/4454/2025",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 50000000,
-          "date": "2025-12-22",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
         }
       ],
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 100,
-          "volume": 2737759301.1799994
+          "count": 103,
+          "volume": 2762759301.1799994
         },
         {
           "market": "FIAGRO",
@@ -3616,6 +3616,608 @@
           "market": "FII",
           "count": 0,
           "volume": 0
+        }
+      ]
+    },
+    {
+      "key": "CNPJ:04845753000159",
+      "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+      "cnpj": "04.845.753/0001-59",
+      "stats12m": {
+        "offers": 24,
+        "volume": 10851775005.75,
+        "offersWithVolume": 22,
+        "averageTicket": 493262500.2613636
+      },
+      "byMonth": [
+        {
+          "month": "2024-11",
+          "count": 4,
+          "volume": 1485000000
+        },
+        {
+          "month": "2024-12",
+          "count": 4,
+          "volume": 705000000
+        },
+        {
+          "month": "2025-01",
+          "count": 1,
+          "volume": 1000000000
+        },
+        {
+          "month": "2025-02",
+          "count": 5,
+          "volume": 543000000
+        },
+        {
+          "month": "2025-03",
+          "count": 2,
+          "volume": 220000000
+        },
+        {
+          "month": "2025-04",
+          "count": 1,
+          "volume": 332500000
+        },
+        {
+          "month": "2025-07",
+          "count": 3,
+          "volume": 483000000
+        },
+        {
+          "month": "2025-08",
+          "count": 2,
+          "volume": 550000000
+        },
+        {
+          "month": "2025-10",
+          "count": 3,
+          "volume": 1627500000
+        },
+        {
+          "month": "2025-11",
+          "count": 1,
+          "volume": 25000000
+        },
+        {
+          "month": "2025-12",
+          "count": 5,
+          "volume": 1016920000
+        },
+        {
+          "month": "2026-03",
+          "count": 2,
+          "volume": 1375000059
+        },
+        {
+          "month": "2026-04",
+          "count": 3,
+          "volume": 788000000
+        },
+        {
+          "month": "2026-05",
+          "count": 2,
+          "volume": 762500000
+        },
+        {
+          "month": "2026-09",
+          "count": 4,
+          "volume": 4521400000
+        },
+        {
+          "month": "2026-10",
+          "count": 2,
+          "volume": 1291875000
+        },
+        {
+          "month": "2026-11",
+          "count": 7,
+          "volume": 1250999946.75
+        },
+        {
+          "month": "2026-12",
+          "count": 4,
+          "volume": 862000000
+        }
+      ],
+      "recentOffers": [
+        {
+          "id": "fcb4251a619b6685",
+          "market": "FIDC",
+          "name": "QUERÊNCIA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "70.686.762/0001-79",
+          "registration": "29403",
+          "processNumber": "SRE/4323/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 100000000,
+          "date": "2026-12-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "0850c98e1f189bb9",
+          "market": "FIDC",
+          "name": "CHEMICAL XVI - FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "70.099.142/0001-33",
+          "registration": "29270",
+          "processNumber": "SRE/4208/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 582000000,
+          "date": "2026-12-28",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "120ac262df414025",
+          "market": "FIDC",
+          "name": "BP CAPITAL CONSIGNADO PRIVADO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESP LIMITADA",
+          "cnpj": "68.308.437/0001-20",
+          "registration": "29344",
+          "processNumber": "SRE/4266/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 180000000,
+          "date": "2026-12-23",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "43bd87c791578656",
+          "market": "FIDC",
+          "name": "MEZZUS RECEBIVEIS DE CONSORCIO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS DE RESP LIMITADA",
+          "cnpj": "69.576.816/0001-64",
+          "registration": "29273",
+          "processNumber": "SRE/4194/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 0,
+          "date": "2026-12-21",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Aguardando Bookbuilding",
+          "publications": []
+        },
+        {
+          "id": "b71dd22b340d7208",
+          "market": "FIDC",
+          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS TURBI I DE RESPONSABILIDADE LIMITADA",
+          "cnpj": "49.936.440/0001-44",
+          "registration": "28402",
+          "processNumber": "SRE/3412/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 500000000,
+          "date": "2026-11-25",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "7994e71a23f085f4",
+          "market": "FIDC",
+          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS KINEA CRÉDITO ESTRUTURADO RESPONSABILIDADE LIMITADA",
+          "cnpj": "60.431.592/0001-28",
+          "registration": "28713",
+          "processNumber": "SRE/3696/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 374999946.75,
+          "date": "2026-11-24",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "e7c727a7f6272a94",
+          "market": "FIDC",
+          "name": "SERUM FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RECEBIVEIS COMERCIAIS RESPONSABILIDADE LIMITADA",
+          "cnpj": "68.931.082/0001-21",
+          "registration": "28600",
+          "processNumber": "SRE/3596/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 34000000,
+          "date": "2026-11-16",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "930571beed941fb9",
+          "market": "FIDC",
+          "name": "GALLERIA HOME EQUITY FIDC",
+          "cnpj": "37.294.759/0001-34",
+          "registration": "28664",
+          "processNumber": "SRE/3656/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 87000000,
+          "date": "2026-11-13",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "8043307b6702732f",
+          "market": "FIDC",
+          "name": "FLUENS CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "68.833.146/0001-51",
+          "registration": "28625",
+          "processNumber": "SRE/3633/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 30000000,
+          "date": "2026-11-12",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "665cf75790d8754f",
+          "market": "FIDC",
+          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS VELOT MOTORS SEGMENTO FINANCEIRO - RESP LIMITADA",
+          "cnpj": "65.892.447/0001-68",
+          "registration": "28603",
+          "processNumber": "SRE/3603/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 0,
+          "date": "2026-11-05",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Aguardando Bookbuilding",
+          "publications": []
+        },
+        {
+          "id": "bfe8b703a00ecb0a",
+          "market": "FIDC",
+          "name": "CORUJA SATURNO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "69.003.757/0001-35",
+          "registration": "27847",
+          "processNumber": "SRE/2900/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 225000000,
+          "date": "2026-11-03",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "ddd3285ea03274b9",
+          "market": "FIDC",
+          "name": "ICRED INSS IV FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "69.395.941/0001-78",
+          "registration": "28321",
+          "processNumber": "SRE/3343/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 1228125000,
+          "date": "2026-10-16",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "c40ba36ce027b57c",
+          "market": "FIDC",
+          "name": "RLX FLUOROCHEMICAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RECEBIVEIS COMERCIAIS RESP LIMITADA",
+          "cnpj": "68.522.785/0001-04",
+          "registration": "28054",
+          "processNumber": "SRE/3092/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 63750000,
+          "date": "2026-10-14",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "c2e29da4c3cfd754",
+          "market": "FIDC",
+          "name": "ICRED INSS III FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "65.347.578/0001-64",
+          "registration": "27938",
+          "processNumber": "SRE/3006/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 195000000,
+          "date": "2026-09-21",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "511952071e0ccd5d",
+          "market": "FIDC",
+          "name": "FUNDAGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "66.282.499/0001-85",
+          "registration": "27725",
+          "processNumber": "SRE/2794/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 291400000,
+          "date": "2026-09-15",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "28c4718d971e10c5",
+          "market": "FIDC",
+          "name": "FLG FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RECEBIVEIS COMERCIAIS DE RESP LIMITADA",
+          "cnpj": "67.878.258/0001-66",
+          "registration": "27689",
+          "processNumber": "SRE/2755/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 35000000,
+          "date": "2026-09-02",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "ddb3568b9d3c6b84",
+          "market": "FIDC",
+          "name": "SELLER 3 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS SEGMENTO MEIOS DE PAGAMENTO DE RESP LIMITADA",
+          "cnpj": "63.572.282/0001-11",
+          "registration": "27658",
+          "processNumber": "SRE/2727/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 4000000000,
+          "date": "2026-09-01",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "2ae561da9b059e91",
+          "market": "FIDC",
+          "name": "DAYCOVAL D410 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS",
+          "cnpj": "65.836.995/0001-70",
+          "registration": "26150",
+          "processNumber": "SRE/1358/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 200000000,
+          "date": "2026-05-07",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "b39bcf005c645553",
+          "market": "FIDC",
+          "name": "SOL AGORA IV FIDC SEGMENTO FINANCEIRO DE RESPONSABILIDADE LIMITADA",
+          "cnpj": "65.473.122/0001-40",
+          "registration": "25661",
+          "processNumber": "SRE/0903/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 562500000,
+          "date": "2026-05-07",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "2bcbb2a4b54963a6",
+          "market": "FIDC",
+          "name": "SB CRÉDITO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL DE CLASSE UNICA FECHADA",
+          "cnpj": "23.956.882/0001-69",
+          "registration": "25579",
+          "processNumber": "SRE/0835/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 500000000,
+          "date": "2026-04-24",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "840e53b49eca7835",
+          "market": "FIDC",
+          "name": "ARCELORMITTAL VERTICE FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS COMERCIAIS - RESP LIMITADA",
+          "cnpj": "65.873.297/0001-45",
+          "registration": "25662",
+          "processNumber": "SRE/0907/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 128000000,
+          "date": "2026-04-07",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "dc710c9ecd38f4bb",
+          "market": "FIDC",
+          "name": "NATURA PAY FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS CRÉDITO PESSOAL SOCIAL E IS RESP LTDA",
+          "cnpj": "57.816.252/0001-00",
+          "registration": "25790",
+          "processNumber": "SRE/1033/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 160000000,
+          "date": "2026-04-02",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "90e73d59124eadab",
+          "market": "FIDC",
+          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS PAGSEGURO I",
+          "cnpj": "28.169.275/0001-72",
+          "registration": "25708",
+          "processNumber": "SRE/0954/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 1000000000,
+          "date": "2026-03-30",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "16f9a94d82df9552",
+          "market": "FIDC",
+          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS KINEA CRÉDITO ESTRUTURADO RESPONSABILIDADE LIMITADA",
+          "cnpj": "60.431.592/0001-28",
+          "registration": "25584",
+          "processNumber": "SRE/0830/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 375000059,
+          "date": "2026-03-26",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "ca5ef0f2302a73e6",
+          "market": "FIDC",
+          "name": "GALLERIA HOME EQUITY FIDC",
+          "cnpj": "37.294.759/0001-34",
+          "registration": "24184",
+          "processNumber": "SRE/4557/2025",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 75000000,
+          "date": "2025-12-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "ed486668d01b8d5d",
+          "market": "FIDC",
+          "name": "FRIMESA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE RESPONSABILIDADE LIMITADA",
+          "cnpj": "58.171.340/0001-65",
+          "registration": "23782",
+          "processNumber": "SRE/4189/2025",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 120000000,
+          "date": "2025-12-22",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "29940ba37344ebdc",
+          "market": "FIDC",
+          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MEDICI - RESPONSABILIDADE LIMITADA",
+          "cnpj": "62.144.964/0001-60",
+          "registration": "23952",
+          "processNumber": "SRE/4368/2025",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 511920000,
+          "date": "2025-12-19",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "bab27fbe7674eb71",
+          "market": "FIDC",
+          "name": "GRUPO WINE FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RECEBIVEIS COMERCIAIS DE RESP LIMITADA",
+          "cnpj": "63.630.763/0001-36",
+          "registration": "23784",
+          "processNumber": "SRE/4187/2025",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 80000000,
+          "date": "2025-12-16",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "b808f953b0cf23f2",
+          "market": "FIDC",
+          "name": "ISAAC FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DO SEGMENTO DE SERVIÇOS EDUCACIONAIS",
+          "cnpj": "44.516.049/0001-77",
+          "registration": "23741",
+          "processNumber": "SRE/4156/2025",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 230000000,
+          "date": "2025-12-10",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "0cf617db8d44089e",
+          "market": "FIDC",
+          "name": "H3 CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "63.507.342/0001-12",
+          "registration": "23368",
+          "processNumber": "SRE/3816/2025",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 25000000,
+          "date": "2025-11-27",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        }
+      ],
+      "byMarket": [
+        {
+          "market": "FIDC",
+          "count": 64,
+          "volume": 20227045005.75
+        },
+        {
+          "market": "FIAGRO",
+          "count": 19,
+          "volume": 6126284000
+        },
+        {
+          "market": "FII",
+          "count": 19,
+          "volume": 10218755169.82
         }
       ]
     },
@@ -4222,623 +4824,16 @@
       ]
     },
     {
-      "key": "CNPJ:04845753000159",
-      "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-      "cnpj": "04.845.753/0001-59",
-      "stats12m": {
-        "offers": 23,
-        "volume": 10751775005.75,
-        "offersWithVolume": 21,
-        "averageTicket": 511989285.9880952
-      },
-      "byMonth": [
-        {
-          "month": "2024-11",
-          "count": 4,
-          "volume": 1485000000
-        },
-        {
-          "month": "2024-12",
-          "count": 4,
-          "volume": 705000000
-        },
-        {
-          "month": "2025-01",
-          "count": 1,
-          "volume": 1000000000
-        },
-        {
-          "month": "2025-02",
-          "count": 5,
-          "volume": 543000000
-        },
-        {
-          "month": "2025-03",
-          "count": 2,
-          "volume": 220000000
-        },
-        {
-          "month": "2025-04",
-          "count": 1,
-          "volume": 332500000
-        },
-        {
-          "month": "2025-07",
-          "count": 3,
-          "volume": 483000000
-        },
-        {
-          "month": "2025-08",
-          "count": 2,
-          "volume": 550000000
-        },
-        {
-          "month": "2025-10",
-          "count": 3,
-          "volume": 1627500000
-        },
-        {
-          "month": "2025-11",
-          "count": 1,
-          "volume": 25000000
-        },
-        {
-          "month": "2025-12",
-          "count": 5,
-          "volume": 1016920000
-        },
-        {
-          "month": "2026-03",
-          "count": 2,
-          "volume": 1375000059
-        },
-        {
-          "month": "2026-04",
-          "count": 3,
-          "volume": 788000000
-        },
-        {
-          "month": "2026-05",
-          "count": 2,
-          "volume": 762500000
-        },
-        {
-          "month": "2026-09",
-          "count": 4,
-          "volume": 4521400000
-        },
-        {
-          "month": "2026-10",
-          "count": 2,
-          "volume": 1291875000
-        },
-        {
-          "month": "2026-11",
-          "count": 7,
-          "volume": 1250999946.75
-        },
-        {
-          "month": "2026-12",
-          "count": 3,
-          "volume": 762000000
-        }
-      ],
-      "recentOffers": [
-        {
-          "id": "0850c98e1f189bb9",
-          "market": "FIDC",
-          "name": "CHEMICAL XVI - FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "70.099.142/0001-33",
-          "registration": "29270",
-          "processNumber": "SRE/4208/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 582000000,
-          "date": "2026-12-28",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "120ac262df414025",
-          "market": "FIDC",
-          "name": "BP CAPITAL CONSIGNADO PRIVADO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESP LIMITADA",
-          "cnpj": "68.308.437/0001-20",
-          "registration": "29344",
-          "processNumber": "SRE/4266/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 180000000,
-          "date": "2026-12-23",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "43bd87c791578656",
-          "market": "FIDC",
-          "name": "MEZZUS RECEBIVEIS DE CONSORCIO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS DE RESP LIMITADA",
-          "cnpj": "69.576.816/0001-64",
-          "registration": "29273",
-          "processNumber": "SRE/4194/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 0,
-          "date": "2026-12-21",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Aguardando Bookbuilding",
-          "publications": []
-        },
-        {
-          "id": "b71dd22b340d7208",
-          "market": "FIDC",
-          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS TURBI I DE RESPONSABILIDADE LIMITADA",
-          "cnpj": "49.936.440/0001-44",
-          "registration": "28402",
-          "processNumber": "SRE/3412/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 500000000,
-          "date": "2026-11-25",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "7994e71a23f085f4",
-          "market": "FIDC",
-          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS KINEA CRÉDITO ESTRUTURADO RESPONSABILIDADE LIMITADA",
-          "cnpj": "60.431.592/0001-28",
-          "registration": "28713",
-          "processNumber": "SRE/3696/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 374999946.75,
-          "date": "2026-11-24",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "e7c727a7f6272a94",
-          "market": "FIDC",
-          "name": "SERUM FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RECEBIVEIS COMERCIAIS RESPONSABILIDADE LIMITADA",
-          "cnpj": "68.931.082/0001-21",
-          "registration": "28600",
-          "processNumber": "SRE/3596/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 34000000,
-          "date": "2026-11-16",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "930571beed941fb9",
-          "market": "FIDC",
-          "name": "GALLERIA HOME EQUITY FIDC",
-          "cnpj": "37.294.759/0001-34",
-          "registration": "28664",
-          "processNumber": "SRE/3656/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 87000000,
-          "date": "2026-11-13",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "8043307b6702732f",
-          "market": "FIDC",
-          "name": "FLUENS CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "68.833.146/0001-51",
-          "registration": "28625",
-          "processNumber": "SRE/3633/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 30000000,
-          "date": "2026-11-12",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "665cf75790d8754f",
-          "market": "FIDC",
-          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS VELOT MOTORS SEGMENTO FINANCEIRO - RESP LIMITADA",
-          "cnpj": "65.892.447/0001-68",
-          "registration": "28603",
-          "processNumber": "SRE/3603/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 0,
-          "date": "2026-11-05",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Aguardando Bookbuilding",
-          "publications": []
-        },
-        {
-          "id": "bfe8b703a00ecb0a",
-          "market": "FIDC",
-          "name": "CORUJA SATURNO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "69.003.757/0001-35",
-          "registration": "27847",
-          "processNumber": "SRE/2900/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 225000000,
-          "date": "2026-11-03",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "ddd3285ea03274b9",
-          "market": "FIDC",
-          "name": "ICRED INSS IV FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "69.395.941/0001-78",
-          "registration": "28321",
-          "processNumber": "SRE/3343/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 1228125000,
-          "date": "2026-10-16",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "c40ba36ce027b57c",
-          "market": "FIDC",
-          "name": "RLX FLUOROCHEMICAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RECEBIVEIS COMERCIAIS RESP LIMITADA",
-          "cnpj": "68.522.785/0001-04",
-          "registration": "28054",
-          "processNumber": "SRE/3092/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 63750000,
-          "date": "2026-10-14",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "c2e29da4c3cfd754",
-          "market": "FIDC",
-          "name": "ICRED INSS III FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "65.347.578/0001-64",
-          "registration": "27938",
-          "processNumber": "SRE/3006/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 195000000,
-          "date": "2026-09-21",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "511952071e0ccd5d",
-          "market": "FIDC",
-          "name": "FUNDAGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "66.282.499/0001-85",
-          "registration": "27725",
-          "processNumber": "SRE/2794/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 291400000,
-          "date": "2026-09-15",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "28c4718d971e10c5",
-          "market": "FIDC",
-          "name": "FLG FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RECEBIVEIS COMERCIAIS DE RESP LIMITADA",
-          "cnpj": "67.878.258/0001-66",
-          "registration": "27689",
-          "processNumber": "SRE/2755/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 35000000,
-          "date": "2026-09-02",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "ddb3568b9d3c6b84",
-          "market": "FIDC",
-          "name": "SELLER 3 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS SEGMENTO MEIOS DE PAGAMENTO DE RESP LIMITADA",
-          "cnpj": "63.572.282/0001-11",
-          "registration": "27658",
-          "processNumber": "SRE/2727/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 4000000000,
-          "date": "2026-09-01",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "2ae561da9b059e91",
-          "market": "FIDC",
-          "name": "DAYCOVAL D410 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS",
-          "cnpj": "65.836.995/0001-70",
-          "registration": "26150",
-          "processNumber": "SRE/1358/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 200000000,
-          "date": "2026-05-07",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "b39bcf005c645553",
-          "market": "FIDC",
-          "name": "SOL AGORA IV FIDC SEGMENTO FINANCEIRO DE RESPONSABILIDADE LIMITADA",
-          "cnpj": "65.473.122/0001-40",
-          "registration": "25661",
-          "processNumber": "SRE/0903/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 562500000,
-          "date": "2026-05-07",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "2bcbb2a4b54963a6",
-          "market": "FIDC",
-          "name": "SB CRÉDITO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL DE CLASSE UNICA FECHADA",
-          "cnpj": "23.956.882/0001-69",
-          "registration": "25579",
-          "processNumber": "SRE/0835/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 500000000,
-          "date": "2026-04-24",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "840e53b49eca7835",
-          "market": "FIDC",
-          "name": "ARCELORMITTAL VERTICE FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS COMERCIAIS - RESP LIMITADA",
-          "cnpj": "65.873.297/0001-45",
-          "registration": "25662",
-          "processNumber": "SRE/0907/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 128000000,
-          "date": "2026-04-07",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "dc710c9ecd38f4bb",
-          "market": "FIDC",
-          "name": "NATURA PAY FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS CRÉDITO PESSOAL SOCIAL E IS RESP LTDA",
-          "cnpj": "57.816.252/0001-00",
-          "registration": "25790",
-          "processNumber": "SRE/1033/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 160000000,
-          "date": "2026-04-02",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "90e73d59124eadab",
-          "market": "FIDC",
-          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS PAGSEGURO I",
-          "cnpj": "28.169.275/0001-72",
-          "registration": "25708",
-          "processNumber": "SRE/0954/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 1000000000,
-          "date": "2026-03-30",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "16f9a94d82df9552",
-          "market": "FIDC",
-          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS KINEA CRÉDITO ESTRUTURADO RESPONSABILIDADE LIMITADA",
-          "cnpj": "60.431.592/0001-28",
-          "registration": "25584",
-          "processNumber": "SRE/0830/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 375000059,
-          "date": "2026-03-26",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "ca5ef0f2302a73e6",
-          "market": "FIDC",
-          "name": "GALLERIA HOME EQUITY FIDC",
-          "cnpj": "37.294.759/0001-34",
-          "registration": "24184",
-          "processNumber": "SRE/4557/2025",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 75000000,
-          "date": "2025-12-29",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "ed486668d01b8d5d",
-          "market": "FIDC",
-          "name": "FRIMESA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE RESPONSABILIDADE LIMITADA",
-          "cnpj": "58.171.340/0001-65",
-          "registration": "23782",
-          "processNumber": "SRE/4189/2025",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 120000000,
-          "date": "2025-12-22",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "29940ba37344ebdc",
-          "market": "FIDC",
-          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MEDICI - RESPONSABILIDADE LIMITADA",
-          "cnpj": "62.144.964/0001-60",
-          "registration": "23952",
-          "processNumber": "SRE/4368/2025",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 511920000,
-          "date": "2025-12-19",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "bab27fbe7674eb71",
-          "market": "FIDC",
-          "name": "GRUPO WINE FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RECEBIVEIS COMERCIAIS DE RESP LIMITADA",
-          "cnpj": "63.630.763/0001-36",
-          "registration": "23784",
-          "processNumber": "SRE/4187/2025",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 80000000,
-          "date": "2025-12-16",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "b808f953b0cf23f2",
-          "market": "FIDC",
-          "name": "ISAAC FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DO SEGMENTO DE SERVIÇOS EDUCACIONAIS",
-          "cnpj": "44.516.049/0001-77",
-          "registration": "23741",
-          "processNumber": "SRE/4156/2025",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 230000000,
-          "date": "2025-12-10",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "0cf617db8d44089e",
-          "market": "FIDC",
-          "name": "H3 CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "63.507.342/0001-12",
-          "registration": "23368",
-          "processNumber": "SRE/3816/2025",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 25000000,
-          "date": "2025-11-27",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "9ff059a734744707",
-          "market": "FIDC",
-          "name": "INVESTCRED FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS",
-          "cnpj": "29.226.654/0001-10",
-          "registration": "22983",
-          "processNumber": "SRE/3466/2025",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 90000000,
-          "date": "2025-10-31",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        }
-      ],
-      "byMarket": [
-        {
-          "market": "FIDC",
-          "count": 63,
-          "volume": 20127045005.75
-        },
-        {
-          "market": "FIAGRO",
-          "count": 19,
-          "volume": 6126284000
-        },
-        {
-          "market": "FII",
-          "count": 19,
-          "volume": 10218755169.82
-        }
-      ]
-    },
-    {
       "key": "CNPJ:00806535000154",
       "name": "PLANNER CORRETORA DE VALORES S.A.",
       "cnpj": "00.806.535/0001-54",
       "stats12m": {
-        "offers": 20,
-        "volume": 301502616.89,
-        "offersWithVolume": 20,
-        "averageTicket": 15075130.8445
+        "offers": 21,
+        "volume": 304202713.81,
+        "offersWithVolume": 21,
+        "averageTicket": 14485843.514761904
       },
       "byMonth": [
-        {
-          "month": "2024-10",
-          "count": 4,
-          "volume": 29050000
-        },
         {
           "month": "2024-11",
           "count": 3,
@@ -4923,9 +4918,30 @@
           "month": "2026-10",
           "count": 2,
           "volume": 17500000
+        },
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 2700096.92
         }
       ],
       "recentOffers": [
+        {
+          "id": "10eb71c8b597eeaa",
+          "market": "FIDC",
+          "name": "MULTIPLIK FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL LP",
+          "cnpj": "23.426.441/0001-55",
+          "registration": "29414",
+          "processNumber": "SRE/4332/2026",
+          "leader": "PLANNER CORRETORA DE VALORES S.A.",
+          "leaderCnpj": "00.806.535/0001-54",
+          "volume": 2700096.92,
+          "date": "2026-12-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "61aa5e70e3598cb5",
           "market": "FIDC",
@@ -5389,29 +5405,13 @@
           "audience": "Qualificado",
           "status": "Oferta Encerrada",
           "publications": []
-        },
-        {
-          "id": "e583a5b7009dcc6c",
-          "market": "FIDC",
-          "name": "LL CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "60.645.628/0001-76",
-          "registration": "21580",
-          "processNumber": "SRE/2281/2025",
-          "leader": "PLANNER CORRETORA DE VALORES S.A.",
-          "leaderCnpj": "00.806.535/0001-54",
-          "volume": 15600000,
-          "date": "2025-07-28",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
         }
       ],
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 177,
-          "volume": 5146819826.01
+          "count": 178,
+          "volume": 5149519922.93
         },
         {
           "market": "FIAGRO",
@@ -8442,17 +8442,12 @@
       "name": "BANCO VOTORANTIM S.A.",
       "cnpj": "59.588.111/0001-03",
       "stats12m": {
-        "offers": 11,
+        "offers": 12,
         "volume": 6285013000,
         "offersWithVolume": 11,
         "averageTicket": 571364818.1818181
       },
       "byMonth": [
-        {
-          "month": "2024-02",
-          "count": 1,
-          "volume": 33300000
-        },
         {
           "month": "2024-06",
           "count": 2,
@@ -8537,9 +8532,30 @@
           "month": "2026-10",
           "count": 3,
           "volume": 3550001000
+        },
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 0
         }
       ],
       "recentOffers": [
+        {
+          "id": "12f748f0b3a473bf",
+          "market": "FIDC",
+          "name": "FACIO 4 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS FINANCEIROS DE RESPONSABILIDADE LIMITADA",
+          "cnpj": "62.627.291/0001-08",
+          "registration": "29369",
+          "processNumber": "SRE/4345/2026",
+          "leader": "BANCO VOTORANTIM S.A.",
+          "leaderCnpj": "59.588.111/0001-03",
+          "volume": 0,
+          "date": "2026-12-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Aguardando Bookbuilding",
+          "publications": []
+        },
         {
           "id": "5952c5b3dc9e96a7",
           "market": "FIDC",
@@ -9003,28 +9019,12 @@
           "audience": "Profissional",
           "status": "Oferta Encerrada",
           "publications": []
-        },
-        {
-          "id": "feb33d790f458910",
-          "market": "FIDC",
-          "name": "DAYCOVAL D131 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS",
-          "cnpj": "55.364.540/0001-46",
-          "registration": "16042",
-          "processNumber": "SRE/1649/2024",
-          "leader": "BANCO VOTORANTIM S.A.",
-          "leaderCnpj": "59.588.111/0001-03",
-          "volume": 13000000,
-          "date": "2024-06-11",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
         }
       ],
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 55,
+          "count": 56,
           "volume": 21030623370.969997
         },
         {
@@ -10853,8 +10853,8 @@
         },
         {
           "market": "FII",
-          "count": 150,
-          "volume": 74138767466.95001
+          "count": 151,
+          "volume": 76147767466.95003
         }
       ]
     },
@@ -14041,10 +14041,10 @@
       "name": "TRINUS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
       "cnpj": "02.276.653/0001-23",
       "stats12m": {
-        "offers": 4,
-        "volume": 272500000,
-        "offersWithVolume": 4,
-        "averageTicket": 68125000
+        "offers": 5,
+        "volume": 282500000,
+        "offersWithVolume": 5,
+        "averageTicket": 56500000
       },
       "byMonth": [
         {
@@ -14066,9 +14066,30 @@
           "month": "2026-11",
           "count": 1,
           "volume": 35000000
+        },
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 10000000
         }
       ],
       "recentOffers": [
+        {
+          "id": "f85b78578a47b49b",
+          "market": "FIDC",
+          "name": "BLUE CONSIGNADO I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "69.001.110/0001-74",
+          "registration": "29290",
+          "processNumber": "SRE/4317/2026",
+          "leader": "TRINUS CAPITAL DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "02.276.653/0001-23",
+          "volume": 10000000,
+          "date": "2026-12-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "645cd4d9ac9d512d",
           "market": "FIDC",
@@ -14137,8 +14158,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 4,
-          "volume": 272500000
+          "count": 5,
+          "volume": 282500000
         },
         {
           "market": "FIAGRO",
@@ -28133,8 +28154,8 @@
         },
         {
           "market": "FII",
-          "count": 14,
-          "volume": 9934672048.76
+          "count": 16,
+          "volume": 11290922048.76
         }
       ]
     },
@@ -29957,8 +29978,8 @@
         },
         {
           "market": "FII",
-          "count": 24,
-          "volume": 4197194506.18
+          "count": 25,
+          "volume": 4239194506.18
         }
       ]
     },
@@ -31174,8 +31195,8 @@
         },
         {
           "market": "FIAGRO",
-          "count": 2,
-          "volume": 159500000
+          "count": 3,
+          "volume": 209500000
         },
         {
           "market": "FII",
