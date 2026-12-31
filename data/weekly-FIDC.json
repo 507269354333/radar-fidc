@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T18:28:27.788Z",
+  "generatedAt": "2026-12-31T18:47:08.385Z",
   "market": "FIDC",
   "current": {
     "period": {
       "start": "2026-12-21",
       "end": "2026-12-27"
     },
-    "offers": 20,
+    "offers": 19,
     "offersWithVolume": 19,
     "volume": 2109440000.08,
     "averageTicket": 111023157.89894736,
@@ -31,12 +31,6 @@
         "volume": 316500000
       },
       {
-        "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "cnpj": "04.845.753/0001-59",
-        "count": 2,
-        "volume": 180000000
-      },
-      {
         "name": "BANCO DAYCOVAL S.A.",
         "cnpj": "62.232.889/0001-90",
         "count": 2,
@@ -59,6 +53,12 @@
         "cnpj": "06.271.464/0001-19",
         "count": 1,
         "volume": 395000000
+      },
+      {
+        "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+        "cnpj": "04.845.753/0001-59",
+        "count": 1,
+        "volume": 180000000
       },
       {
         "name": "APEX DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
@@ -198,23 +198,19 @@
     "byAudience": [
       {
         "name": "Profissional",
-        "count": 20
+        "count": 19
       }
     ],
     "byRite": [
       {
         "name": "Automático",
-        "count": 20
+        "count": 19
       }
     ],
     "byStatus": [
       {
         "name": "Registro Concedido",
         "count": 18
-      },
-      {
-        "name": "Aguardando Bookbuilding",
-        "count": 1
       },
       {
         "name": "Registro Caducado",
@@ -224,11 +220,11 @@
     "byMarket": [
       {
         "name": "FIDC",
-        "count": 20
+        "count": 19
       }
     ],
     "professionalShare": 1,
-    "top3Concentration": 0.45,
+    "top3Concentration": 0.47368421052631576,
     "busiestDays": [
       {
         "date": "2026-12-23",
@@ -239,7 +235,7 @@
         "count": 5
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "count": 1
       }
     ],
@@ -284,7 +280,7 @@
       "top3Concentration": 0.45
     },
     "currentVsPrior4Average": {
-      "offersPct": 900,
+      "offersPct": 850,
       "volumePct": 383.9552770248851
     }
   },
@@ -358,17 +354,17 @@
           "start": "2026-12-21",
           "end": "2026-12-27"
         },
-        "offers": 20,
+        "offers": 19,
         "volume": 2109440000.08,
         "leaders": 11
       }
     ]
   },
   "observations": [
-    "20 ofertas FIDC identificadas na semana; não há base comparável suficiente para variação percentual.",
+    "19 ofertas FIDC identificadas na semana; não há base comparável suficiente para variação percentual.",
     "Volume informado de R$ 2.109.440.000 em 19 ofertas com valor positivo; ticket médio de R$ 111.023.158.",
-    "Contra a média das quatro semanas anteriores, o volume ficou 384,0% acima e a quantidade de ofertas 900,0% acima.",
-    "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. liderou por quantidade de registros (4); os três coordenadores mais presentes concentraram 45,0% das ofertas da semana.",
+    "Contra a média das quatro semanas anteriores, o volume ficou 384,0% acima e a quantidade de ofertas 850,0% acima.",
+    "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA. liderou por quantidade de registros (4); os três coordenadores mais presentes concentraram 47,4% das ofertas da semana.",
     "100,0% das ofertas da semana foram destinadas a investidores profissionais, conforme o campo oficial de público-alvo.",
     "Sinais de tema pela denominação dos veículos: Consignado (3). Esta leitura é indicativa e não substitui a estratégia descrita nos documentos da oferta."
   ],
@@ -377,17 +373,17 @@
     "cvm": {
       "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
       "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-      "updatedAt": "2026-12-30T08:00:46.112034"
+      "updatedAt": "2026-12-31T08:00:48.069670"
     },
     "bcb": {
       "name": "Banco Central do Brasil — SGS",
       "url": "https://www.bcb.gov.br/estatisticas/indecoreestruturacao",
-      "updatedAt": "2026-12-30T18:28:27.752Z"
+      "updatedAt": "2026-12-31T18:47:08.337Z"
     },
     "anbima": {
       "name": "ANBIMA — Quadro de Indicadores",
       "url": "https://www.anbima.com.br/informacoes/indicadores/",
-      "updatedAt": "30/12/2026 09:33"
+      "updatedAt": "31/12/2026 10:55"
     }
   },
   "macro": {
@@ -396,23 +392,15 @@
       "label": "Taxa Selic anualizada",
       "unit": "%",
       "latest": {
-        "date": "2026-12-29",
+        "date": "2026-12-31",
         "value": 13.65
       },
       "previous": {
-        "date": "2026-12-28",
+        "date": "2026-12-30",
         "value": 13.65
       },
       "change": 0,
       "history": [
-        {
-          "date": "2026-12-01",
-          "value": 13.65
-        },
-        {
-          "date": "2026-12-02",
-          "value": 13.65
-        },
         {
           "date": "2026-12-03",
           "value": 13.65
@@ -483,6 +471,14 @@
         },
         {
           "date": "2026-12-29",
+          "value": 13.65
+        },
+        {
+          "date": "2026-12-30",
+          "value": 13.65
+        },
+        {
+          "date": "2026-12-31",
           "value": 13.65
         }
       ]
@@ -778,26 +774,26 @@
   },
   "anbima": {
     "selicEstimate": {
-      "date": "30/12/2026",
+      "date": "31/12/2026",
       "value": 13.65,
       "label": "Estimativa Selic",
       "unit": "% a.a."
     },
     "selicBc": {
-      "date": "29/12/2026",
+      "date": "31/12/2026",
       "value": 13.65,
       "label": "Selic BCB",
       "unit": "% a.a."
     },
     "diB3": {
-      "date": "29/12/2026",
+      "date": "31/12/2026",
       "value": 13.65,
       "label": "DI-B3",
       "unit": "% a.a."
     },
     "dollarSell": {
-      "date": "29/12/2026",
-      "value": 5.6797,
+      "date": "31/12/2026",
+      "value": 5.6768,
       "label": "Dólar comercial venda",
       "unit": "R$/US$"
     },
@@ -818,24 +814,24 @@
   "marketComparison": [
     {
       "market": "FIDC",
-      "count": 4706,
+      "count": 4715,
       "latestMonth": "2026-12",
-      "offersInMonth": 37,
-      "volumeInMonth": 4122640097.7499995
+      "offersInMonth": 46,
+      "volumeInMonth": 4938645495.97
     },
     {
       "market": "FIAGRO",
-      "count": 204,
+      "count": 206,
       "latestMonth": "2026-12",
-      "offersInMonth": 10,
-      "volumeInMonth": 860480000
+      "offersInMonth": 12,
+      "volumeInMonth": 864480000
     },
     {
       "market": "FII",
-      "count": 1572,
+      "count": 1573,
       "latestMonth": "2026-12",
-      "offersInMonth": 16,
-      "volumeInMonth": 6316971837.62
+      "offersInMonth": 17,
+      "volumeInMonth": 7610971837.62
     }
   ],
   "intelligence": {

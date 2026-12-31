@@ -1,10 +1,10 @@
 {
   "market": "FIAGRO",
-  "generatedAt": "2026-12-30T18:28:27.820Z",
+  "generatedAt": "2026-12-31T18:47:08.433Z",
   "source": {
     "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "updatedAt": "2026-12-30T08:00:46.112034"
+    "updatedAt": "2026-12-31T08:00:48.069670"
   },
   "coordinators": [
     {
@@ -388,8 +388,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 64,
-          "volume": 20227045005.75
+          "count": 65,
+          "volume": 20307045005.75
         },
         {
           "market": "FIAGRO",
@@ -900,8 +900,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 215,
-          "volume": 17911392056.010002
+          "count": 217,
+          "volume": 17991392056.010002
         },
         {
           "market": "FIAGRO",
@@ -1190,303 +1190,8 @@
         },
         {
           "market": "FII",
-          "count": 151,
-          "volume": 76147767466.95003
-        }
-      ]
-    },
-    {
-      "key": "CNPJ:59281253000123",
-      "name": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-      "cnpj": "59.281.253/0001-23",
-      "stats12m": {
-        "offers": 6,
-        "volume": 595000465.44,
-        "offersWithVolume": 6,
-        "averageTicket": 99166744.24000001
-      },
-      "byMonth": [
-        {
-          "month": "2023-03",
-          "count": 1,
-          "volume": 60000000
-        },
-        {
-          "month": "2025-01",
-          "count": 2,
-          "volume": 500000000
-        },
-        {
-          "month": "2025-04",
-          "count": 1,
-          "volume": 50150000
-        },
-        {
-          "month": "2025-07",
-          "count": 1,
-          "volume": 150000000
-        },
-        {
-          "month": "2025-12",
-          "count": 2,
-          "volume": 470000000
-        },
-        {
-          "month": "2026-01",
-          "count": 1,
-          "volume": 20000000
-        },
-        {
-          "month": "2026-05",
-          "count": 1,
-          "volume": 270000000
-        },
-        {
-          "month": "2026-06",
-          "count": 1,
-          "volume": 65000465.44
-        },
-        {
-          "month": "2026-08",
-          "count": 1,
-          "volume": 100000000
-        },
-        {
-          "month": "2026-11",
-          "count": 1,
-          "volume": 70000000
-        },
-        {
-          "month": "2026-12",
-          "count": 1,
-          "volume": 70000000
-        }
-      ],
-      "recentOffers": [
-        {
-          "id": "52d8b87019eaac47",
-          "market": "FIAGRO",
-          "name": "FARM M V FUNDO DE INVEST NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO - FIAGRO RESPONSABILIDADE LIMITADA",
-          "cnpj": "65.951.954/0001-25",
-          "registration": "29339",
-          "processNumber": "SRE/4260/2026",
-          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-          "leaderCnpj": "59.281.253/0001-23",
-          "volume": 70000000,
-          "date": "2026-12-23",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "67113fe4a41980db",
-          "market": "FIAGRO",
-          "name": "BRAVE FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO RESPONSABILIDADE LIMITADA",
-          "cnpj": "68.587.184/0001-71",
-          "registration": "28320",
-          "processNumber": "SRE/3341/2026",
-          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-          "leaderCnpj": "59.281.253/0001-23",
-          "volume": 70000000,
-          "date": "2026-11-04",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "4c1977ee81c7ac73",
-          "market": "FIAGRO",
-          "name": "G5 ALLOCATION FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO",
-          "cnpj": "68.544.688/0001-04",
-          "registration": "27602",
-          "processNumber": "SRE/2675/2026",
-          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-          "leaderCnpj": "59.281.253/0001-23",
-          "volume": 100000000,
-          "date": "2026-08-21",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "3abc2abbb754084d",
-          "market": "FIAGRO",
-          "name": "AGROFIN MILÊNIO EQI FUNDO DE INVESTIMENTO EM COTAS DE FIAGRO",
-          "cnpj": "61.700.255/0001-51",
-          "registration": "26851",
-          "processNumber": "SRE/2004/2026",
-          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-          "leaderCnpj": "59.281.253/0001-23",
-          "volume": 65000465.44,
-          "date": "2026-06-23",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "1509f38b096d7a26",
-          "market": "FIAGRO",
-          "name": "ECOAGRO DATAGRO FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO RL",
-          "cnpj": "66.397.199/0001-41",
-          "registration": "26170",
-          "processNumber": "SRE/1379/2026",
-          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-          "leaderCnpj": "59.281.253/0001-23",
-          "volume": 270000000,
-          "date": "2026-05-29",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "e60b421a755e0ae6",
-          "market": "FIAGRO",
-          "name": "CERES RENDA AGRO FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO RESP LIMITADA",
-          "cnpj": "64.611.656/0001-23",
-          "registration": "24529",
-          "processNumber": "SRE/0275/2026",
-          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-          "leaderCnpj": "59.281.253/0001-23",
-          "volume": 20000000,
-          "date": "2026-01-30",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "e135c0b47d815afa",
-          "market": "FIAGRO",
-          "name": "PACKEM FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO RESPONSABILIDADE LIMITADA",
-          "cnpj": "63.932.359/0001-17",
-          "registration": "23786",
-          "processNumber": "SRE/4196/2025",
-          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-          "leaderCnpj": "59.281.253/0001-23",
-          "volume": 320000000,
-          "date": "2025-12-11",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "6eef46124ba75de3",
-          "market": "FIAGRO",
-          "name": "PACKEM FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO RESPONSABILIDADE LIMITADA",
-          "cnpj": "63.932.359/0001-17",
-          "registration": "23788",
-          "processNumber": "SRE/4194/2025",
-          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-          "leaderCnpj": "59.281.253/0001-23",
-          "volume": 150000000,
-          "date": "2025-12-11",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "0016cabf1564401d",
-          "market": "FIAGRO",
-          "name": "AGROFIN MILÊNIO EQI FUNDO DE INVESTIMENTO EM COTAS DE FIAGRO",
-          "cnpj": "61.700.255/0001-51",
-          "registration": "21472",
-          "processNumber": "SRE/2191/2025",
-          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-          "leaderCnpj": "59.281.253/0001-23",
-          "volume": 150000000,
-          "date": "2025-07-18",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "d83efd24c86ddb23",
-          "market": "FIAGRO",
-          "name": "ÉXES CARAJÁ FI NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS - FIAGRO - DIREITOS CREDITÓRIOS RESP LIMITADA",
-          "cnpj": "57.076.795/0001-39",
-          "registration": "20246",
-          "processNumber": "SRE/1088/2025",
-          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-          "leaderCnpj": "59.281.253/0001-23",
-          "volume": 50150000,
-          "date": "2025-04-17",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "cee29bc53363753d",
-          "market": "FIAGRO",
-          "name": "BTG PACTUAL CRÉDITO AGRÍCOLA BTAG II CDI FIAGRO - DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "58.600.779/0001-66",
-          "registration": "19114",
-          "processNumber": "SRE/0091/2025",
-          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-          "leaderCnpj": "59.281.253/0001-23",
-          "volume": 250000000,
-          "date": "2025-01-10",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "4b6fd66859a06e6d",
-          "market": "FIAGRO",
-          "name": "BTG PACTUAL CRÉDITO AGRÍCOLA BTAG II PRÉ FIAGRO - DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "58.595.391/0001-14",
-          "registration": "19113",
-          "processNumber": "SRE/0090/2025",
-          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-          "leaderCnpj": "59.281.253/0001-23",
-          "volume": 250000000,
-          "date": "2025-01-10",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "0038792c483dc155",
-          "market": "FIAGRO",
-          "name": "KAPITALO SÍDERO FUNDO DE INVESTIMENTO EM PARTICIPAÇÕES MULTIESTRATÉGIA",
-          "cnpj": "49.896.537/0001-70",
-          "registration": "1205",
-          "processNumber": "SRE/0505/2023",
-          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
-          "leaderCnpj": "59.281.253/0001-23",
-          "volume": 60000000,
-          "date": "2023-03-28",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        }
-      ],
-      "byMarket": [
-        {
-          "market": "FIDC",
-          "count": 159,
-          "volume": 28926393877.3
-        },
-        {
-          "market": "FIAGRO",
-          "count": 13,
-          "volume": 1825150465.44
-        },
-        {
-          "market": "FII",
-          "count": 182,
-          "volume": 27524901446.090004
+          "count": 152,
+          "volume": 77441767466.95003
         }
       ]
     },
@@ -1495,10 +1200,10 @@
       "name": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
       "cnpj": "22.610.500/0001-88",
       "stats12m": {
-        "offers": 5,
-        "volume": 115250000,
-        "offersWithVolume": 5,
-        "averageTicket": 23050000
+        "offers": 7,
+        "volume": 119250000,
+        "offersWithVolume": 7,
+        "averageTicket": 17035714.285714287
       },
       "byMonth": [
         {
@@ -1560,9 +1265,46 @@
           "month": "2026-10",
           "count": 2,
           "volume": 30000000
+        },
+        {
+          "month": "2026-12",
+          "count": 2,
+          "volume": 4000000
         }
       ],
       "recentOffers": [
+        {
+          "id": "13890afbf3a36eca",
+          "market": "FIAGRO",
+          "name": "FIAGRO CENTRO OESTE III - RESPONSABILIDADE LIMITADA",
+          "cnpj": "70.513.785/0001-81",
+          "registration": "29425",
+          "processNumber": "SRE/4358/2026",
+          "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "22.610.500/0001-88",
+          "volume": 2000000,
+          "date": "2026-12-30",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "9d84c35e9c32b557",
+          "market": "FIAGRO",
+          "name": "FIAGRO CENTRO OESTE III - RESPONSABILIDADE LIMITADA",
+          "cnpj": "70.513.785/0001-81",
+          "registration": "29438",
+          "processNumber": "SRE/4360/2026",
+          "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "22.610.500/0001-88",
+          "volume": 2000000,
+          "date": "2026-12-30",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "e13009d89969fe1b",
           "market": "FIAGRO",
@@ -1887,18 +1629,313 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 170,
-          "volume": 11383333073.919994
+          "count": 171,
+          "volume": 11384333073.919994
         },
         {
           "market": "FIAGRO",
-          "count": 20,
-          "volume": 819849275
+          "count": 22,
+          "volume": 823849275
         },
         {
           "market": "FII",
           "count": 92,
           "volume": 6918616722.009998
+        }
+      ]
+    },
+    {
+      "key": "CNPJ:59281253000123",
+      "name": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
+      "cnpj": "59.281.253/0001-23",
+      "stats12m": {
+        "offers": 6,
+        "volume": 595000465.44,
+        "offersWithVolume": 6,
+        "averageTicket": 99166744.24000001
+      },
+      "byMonth": [
+        {
+          "month": "2023-03",
+          "count": 1,
+          "volume": 60000000
+        },
+        {
+          "month": "2025-01",
+          "count": 2,
+          "volume": 500000000
+        },
+        {
+          "month": "2025-04",
+          "count": 1,
+          "volume": 50150000
+        },
+        {
+          "month": "2025-07",
+          "count": 1,
+          "volume": 150000000
+        },
+        {
+          "month": "2025-12",
+          "count": 2,
+          "volume": 470000000
+        },
+        {
+          "month": "2026-01",
+          "count": 1,
+          "volume": 20000000
+        },
+        {
+          "month": "2026-05",
+          "count": 1,
+          "volume": 270000000
+        },
+        {
+          "month": "2026-06",
+          "count": 1,
+          "volume": 65000465.44
+        },
+        {
+          "month": "2026-08",
+          "count": 1,
+          "volume": 100000000
+        },
+        {
+          "month": "2026-11",
+          "count": 1,
+          "volume": 70000000
+        },
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 70000000
+        }
+      ],
+      "recentOffers": [
+        {
+          "id": "52d8b87019eaac47",
+          "market": "FIAGRO",
+          "name": "FARM M V FUNDO DE INVEST NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO - FIAGRO RESPONSABILIDADE LIMITADA",
+          "cnpj": "65.951.954/0001-25",
+          "registration": "29339",
+          "processNumber": "SRE/4260/2026",
+          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
+          "leaderCnpj": "59.281.253/0001-23",
+          "volume": 70000000,
+          "date": "2026-12-23",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "67113fe4a41980db",
+          "market": "FIAGRO",
+          "name": "BRAVE FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGOCIO RESPONSABILIDADE LIMITADA",
+          "cnpj": "68.587.184/0001-71",
+          "registration": "28320",
+          "processNumber": "SRE/3341/2026",
+          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
+          "leaderCnpj": "59.281.253/0001-23",
+          "volume": 70000000,
+          "date": "2026-11-04",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "4c1977ee81c7ac73",
+          "market": "FIAGRO",
+          "name": "G5 ALLOCATION FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO",
+          "cnpj": "68.544.688/0001-04",
+          "registration": "27602",
+          "processNumber": "SRE/2675/2026",
+          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
+          "leaderCnpj": "59.281.253/0001-23",
+          "volume": 100000000,
+          "date": "2026-08-21",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "3abc2abbb754084d",
+          "market": "FIAGRO",
+          "name": "AGROFIN MILÊNIO EQI FUNDO DE INVESTIMENTO EM COTAS DE FIAGRO",
+          "cnpj": "61.700.255/0001-51",
+          "registration": "26851",
+          "processNumber": "SRE/2004/2026",
+          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
+          "leaderCnpj": "59.281.253/0001-23",
+          "volume": 65000465.44,
+          "date": "2026-06-23",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "1509f38b096d7a26",
+          "market": "FIAGRO",
+          "name": "ECOAGRO DATAGRO FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO RL",
+          "cnpj": "66.397.199/0001-41",
+          "registration": "26170",
+          "processNumber": "SRE/1379/2026",
+          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
+          "leaderCnpj": "59.281.253/0001-23",
+          "volume": 270000000,
+          "date": "2026-05-29",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "e60b421a755e0ae6",
+          "market": "FIAGRO",
+          "name": "CERES RENDA AGRO FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO RESP LIMITADA",
+          "cnpj": "64.611.656/0001-23",
+          "registration": "24529",
+          "processNumber": "SRE/0275/2026",
+          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
+          "leaderCnpj": "59.281.253/0001-23",
+          "volume": 20000000,
+          "date": "2026-01-30",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "e135c0b47d815afa",
+          "market": "FIAGRO",
+          "name": "PACKEM FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO RESPONSABILIDADE LIMITADA",
+          "cnpj": "63.932.359/0001-17",
+          "registration": "23786",
+          "processNumber": "SRE/4196/2025",
+          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
+          "leaderCnpj": "59.281.253/0001-23",
+          "volume": 320000000,
+          "date": "2025-12-11",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "6eef46124ba75de3",
+          "market": "FIAGRO",
+          "name": "PACKEM FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS DO AGRONEGÓCIO RESPONSABILIDADE LIMITADA",
+          "cnpj": "63.932.359/0001-17",
+          "registration": "23788",
+          "processNumber": "SRE/4194/2025",
+          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
+          "leaderCnpj": "59.281.253/0001-23",
+          "volume": 150000000,
+          "date": "2025-12-11",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "0016cabf1564401d",
+          "market": "FIAGRO",
+          "name": "AGROFIN MILÊNIO EQI FUNDO DE INVESTIMENTO EM COTAS DE FIAGRO",
+          "cnpj": "61.700.255/0001-51",
+          "registration": "21472",
+          "processNumber": "SRE/2191/2025",
+          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
+          "leaderCnpj": "59.281.253/0001-23",
+          "volume": 150000000,
+          "date": "2025-07-18",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "d83efd24c86ddb23",
+          "market": "FIAGRO",
+          "name": "ÉXES CARAJÁ FI NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS - FIAGRO - DIREITOS CREDITÓRIOS RESP LIMITADA",
+          "cnpj": "57.076.795/0001-39",
+          "registration": "20246",
+          "processNumber": "SRE/1088/2025",
+          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
+          "leaderCnpj": "59.281.253/0001-23",
+          "volume": 50150000,
+          "date": "2025-04-17",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "cee29bc53363753d",
+          "market": "FIAGRO",
+          "name": "BTG PACTUAL CRÉDITO AGRÍCOLA BTAG II CDI FIAGRO - DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "58.600.779/0001-66",
+          "registration": "19114",
+          "processNumber": "SRE/0091/2025",
+          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
+          "leaderCnpj": "59.281.253/0001-23",
+          "volume": 250000000,
+          "date": "2025-01-10",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "4b6fd66859a06e6d",
+          "market": "FIAGRO",
+          "name": "BTG PACTUAL CRÉDITO AGRÍCOLA BTAG II PRÉ FIAGRO - DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "58.595.391/0001-14",
+          "registration": "19113",
+          "processNumber": "SRE/0090/2025",
+          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
+          "leaderCnpj": "59.281.253/0001-23",
+          "volume": 250000000,
+          "date": "2025-01-10",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "0038792c483dc155",
+          "market": "FIAGRO",
+          "name": "KAPITALO SÍDERO FUNDO DE INVESTIMENTO EM PARTICIPAÇÕES MULTIESTRATÉGIA",
+          "cnpj": "49.896.537/0001-70",
+          "registration": "1205",
+          "processNumber": "SRE/0505/2023",
+          "leader": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
+          "leaderCnpj": "59.281.253/0001-23",
+          "volume": 60000000,
+          "date": "2023-03-28",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        }
+      ],
+      "byMarket": [
+        {
+          "market": "FIDC",
+          "count": 159,
+          "volume": 28926393877.3
+        },
+        {
+          "market": "FIAGRO",
+          "count": 13,
+          "volume": 1825150465.44
+        },
+        {
+          "market": "FII",
+          "count": 182,
+          "volume": 27524901446.090004
         }
       ]
     },
@@ -2087,8 +2124,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 1082,
-          "volume": 57769770461.54995
+          "count": 1083,
+          "volume": 57799770462.26994
         },
         {
           "market": "FIAGRO",

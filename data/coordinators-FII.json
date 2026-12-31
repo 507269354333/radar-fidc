@@ -1,10 +1,10 @@
 {
   "market": "FII",
-  "generatedAt": "2026-12-30T18:28:27.821Z",
+  "generatedAt": "2026-12-31T18:47:08.434Z",
   "source": {
     "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "updatedAt": "2026-12-30T08:00:46.112034"
+    "updatedAt": "2026-12-31T08:00:48.069670"
   },
   "coordinators": [
     {
@@ -12,10 +12,10 @@
       "name": "XP INVESTIMENTOS CCTVM S.A.",
       "cnpj": "02.332.886/0001-04",
       "stats12m": {
-        "offers": 35,
-        "volume": 19525890612.28,
-        "offersWithVolume": 35,
-        "averageTicket": 557882588.9222857
+        "offers": 36,
+        "volume": 20819890612.28,
+        "offersWithVolume": 36,
+        "averageTicket": 578330294.7855555
       },
       "byMonth": [
         {
@@ -105,11 +105,27 @@
         },
         {
           "month": "2026-12",
-          "count": 3,
-          "volume": 2859000000
+          "count": 4,
+          "volume": 4153000000
         }
       ],
       "recentOffers": [
+        {
+          "id": "7142265ba11f1fca",
+          "market": "FII",
+          "name": "VALORA EDIFÍCIOS CORPORATIVOS FUNDO DE INVESTIMENTO IMOBILIÁRIO DE RESPONSABILIDADE LIMITADA",
+          "cnpj": "66.722.105/0001-62",
+          "registration": "29375",
+          "processNumber": "SRE/4359/2026",
+          "leader": "XP INVESTIMENTOS CCTVM S.A.",
+          "leaderCnpj": "02.332.886/0001-04",
+          "volume": 1294000000,
+          "date": "2026-12-30",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "f777e3959cb9bb4b",
           "market": "FII",
@@ -573,22 +589,6 @@
           "audience": "Público geral",
           "status": "Oferta Encerrada",
           "publications": []
-        },
-        {
-          "id": "93046e0d9f1db532",
-          "market": "FII",
-          "name": "FUNDO DE INVESTIMENTO IMOBILIÁRIO JHSF CAPITAL MALLS FEEDER - RESPONSABILIDADE LIMITADA",
-          "cnpj": "62.308.074/0001-47",
-          "registration": "24692",
-          "processNumber": "SRE/0447/2026",
-          "leader": "XP INVESTIMENTOS CCTVM S.A.",
-          "leaderCnpj": "02.332.886/0001-04",
-          "volume": 45056526.3,
-          "date": "2026-02-13",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
         }
       ],
       "byMarket": [
@@ -604,8 +604,8 @@
         },
         {
           "market": "FII",
-          "count": 151,
-          "volume": 76147767466.95003
+          "count": 152,
+          "volume": 77441767466.95003
         }
       ]
     },
@@ -2400,13 +2400,13 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 170,
-          "volume": 11383333073.919994
+          "count": 171,
+          "volume": 11384333073.919994
         },
         {
           "market": "FIAGRO",
-          "count": 20,
-          "volume": 819849275
+          "count": 22,
+          "volume": 823849275
         },
         {
           "market": "FII",
@@ -3406,8 +3406,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 64,
-          "volume": 20227045005.75
+          "count": 65,
+          "volume": 20307045005.75
         },
         {
           "market": "FIAGRO",
@@ -4008,8 +4008,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 215,
-          "volume": 17911392056.010002
+          "count": 217,
+          "volume": 17991392056.010002
         },
         {
           "market": "FIAGRO",
@@ -5588,8 +5588,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 1082,
-          "volume": 57769770461.54995
+          "count": 1083,
+          "volume": 57799770462.26994
         },
         {
           "market": "FIAGRO",
@@ -8754,8 +8754,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 258,
-          "volume": 7431858107.500001
+          "count": 259,
+          "volume": 7451863505.000001
         },
         {
           "market": "FIAGRO",
@@ -11870,8 +11870,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 0,
-          "volume": 0
+          "count": 1,
+          "volume": 400000000
         },
         {
           "market": "FIAGRO",
@@ -23286,8 +23286,8 @@
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 10,
-          "volume": 71650000
+          "count": 11,
+          "volume": 76650000
         },
         {
           "market": "FIAGRO",

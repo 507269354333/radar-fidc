@@ -1,10 +1,10 @@
 {
   "market": "FIDC",
-  "generatedAt": "2026-12-30T18:28:27.819Z",
+  "generatedAt": "2026-12-31T18:47:08.431Z",
   "source": {
     "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "updatedAt": "2026-12-30T08:00:46.112034"
+    "updatedAt": "2026-12-31T08:00:48.069670"
   },
   "coordinators": [
     {
@@ -12,10 +12,10 @@
       "name": "SINGULARE CORRETORA DE TITULOS E VALORES MOBILIARIOS S.A.",
       "cnpj": "62.285.390/0001-40",
       "stats12m": {
-        "offers": 152,
-        "volume": 8366739682.200001,
-        "offersWithVolume": 152,
-        "averageTicket": 55044340.01447369
+        "offers": 153,
+        "volume": 8396739682.920001,
+        "offersWithVolume": 153,
+        "averageTicket": 54880651.52235295
       },
       "byMonth": [
         {
@@ -105,11 +105,27 @@
         },
         {
           "month": "2026-12",
-          "count": 6,
-          "volume": 413500000.64
+          "count": 7,
+          "volume": 443500001.36
         }
       ],
       "recentOffers": [
+        {
+          "id": "35ac4fc15916eb04",
+          "market": "FIDC",
+          "name": "VAIL IV FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "67.115.989/0001-50",
+          "registration": "29413",
+          "processNumber": "SRE/4346/2026",
+          "leader": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
+          "leaderCnpj": "62.285.390/0001-40",
+          "volume": 30000000.72,
+          "date": "2026-12-30",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "251bd9108f795147",
           "market": "FIDC",
@@ -573,29 +589,13 @@
           "audience": "Profissional",
           "status": "Registro Concedido",
           "publications": []
-        },
-        {
-          "id": "b3fdf717a1ac83a8",
-          "market": "FIDC",
-          "name": "GAVEA SUL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL LP",
-          "cnpj": "18.185.812/0001-14",
-          "registration": "28313",
-          "processNumber": "SRE/3335/2026",
-          "leader": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
-          "leaderCnpj": "62.285.390/0001-40",
-          "volume": 70000000,
-          "date": "2026-10-13",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
         }
       ],
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 1082,
-          "volume": 57769770461.54995
+          "count": 1083,
+          "volume": 57799770462.26994
         },
         {
           "market": "FIAGRO",
@@ -614,10 +614,10 @@
       "name": "HEMERA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
       "cnpj": "39.669.186/0001-01",
       "stats12m": {
-        "offers": 100,
-        "volume": 3046752752.7999997,
-        "offersWithVolume": 100,
-        "averageTicket": 30467527.527999997
+        "offers": 101,
+        "volume": 3066758150.2999997,
+        "offersWithVolume": 101,
+        "averageTicket": 30363942.082178216
       },
       "byMonth": [
         {
@@ -707,11 +707,27 @@
         },
         {
           "month": "2026-12",
-          "count": 1,
-          "volume": 10000000
+          "count": 2,
+          "volume": 30005397.5
         }
       ],
       "recentOffers": [
+        {
+          "id": "f8b40a44e824e370",
+          "market": "FIDC",
+          "name": "SARFATY PRIVATE CREDIT FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "61.621.980/0001-34",
+          "registration": "29410",
+          "processNumber": "SRE/4349/2026",
+          "leader": "HEMERA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
+          "leaderCnpj": "39.669.186/0001-01",
+          "volume": 20005397.5,
+          "date": "2026-12-30",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "e13b8a7f4e5594bd",
           "market": "FIDC",
@@ -1175,29 +1191,13 @@
           "audience": "Profissional",
           "status": "Registro Concedido",
           "publications": []
-        },
-        {
-          "id": "1eb32bfb70984c0f",
-          "market": "FIDC",
-          "name": "OS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISETORIAL - RESPONSABILIDADE LIMITADA",
-          "cnpj": "21.888.857/0001-60",
-          "registration": "27872",
-          "processNumber": "SRE/2925/2026",
-          "leader": "HEMERA DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA",
-          "leaderCnpj": "39.669.186/0001-01",
-          "volume": 40000000,
-          "date": "2026-09-11",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
         }
       ],
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 258,
-          "volume": 7431858107.500001
+          "count": 259,
+          "volume": 7451863505.000001
         },
         {
           "market": "FIAGRO",
@@ -1216,10 +1216,10 @@
       "name": "BANCO DAYCOVAL S.A.",
       "cnpj": "62.232.889/0001-90",
       "stats12m": {
-        "offers": 62,
-        "volume": 4804622000.7,
-        "offersWithVolume": 62,
-        "averageTicket": 77493903.23709677
+        "offers": 64,
+        "volume": 4884622000.7,
+        "offersWithVolume": 64,
+        "averageTicket": 76322218.7609375
       },
       "byMonth": [
         {
@@ -1309,11 +1309,43 @@
         },
         {
           "month": "2026-12",
-          "count": 2,
-          "volume": 45440000
+          "count": 4,
+          "volume": 125440000
         }
       ],
       "recentOffers": [
+        {
+          "id": "15151b2861d3e242",
+          "market": "FIDC",
+          "name": "AGRO30 FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "59.813.000/0001-53",
+          "registration": "29439",
+          "processNumber": "SRE/4361/2026",
+          "leader": "BANCO DAYCOVAL S.A.",
+          "leaderCnpj": "62.232.889/0001-90",
+          "volume": 30000000,
+          "date": "2026-12-30",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "7c0e6d8e2e95f337",
+          "market": "FIDC",
+          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS EXT VAMMO I RESPONSABILIDADE LIMITADA",
+          "cnpj": "59.400.657/0001-99",
+          "registration": "29430",
+          "processNumber": "SRE/4351/2026",
+          "leader": "BANCO DAYCOVAL S.A.",
+          "leaderCnpj": "62.232.889/0001-90",
+          "volume": 50000000,
+          "date": "2026-12-30",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "4c559689d0b29a01",
           "market": "FIDC",
@@ -1761,45 +1793,13 @@
           "audience": "Profissional",
           "status": "Registro Concedido",
           "publications": []
-        },
-        {
-          "id": "53d2692baf07fe64",
-          "market": "FIDC",
-          "name": "CREDITO CONDO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS DE RESPONSABILIDADE LIMITADA",
-          "cnpj": "67.878.177/0001-66",
-          "registration": "27914",
-          "processNumber": "SRE/2963/2026",
-          "leader": "BANCO DAYCOVAL S.A.",
-          "leaderCnpj": "62.232.889/0001-90",
-          "volume": 20000000,
-          "date": "2026-09-15",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "1f7bd399609e6b0b",
-          "market": "FIDC",
-          "name": "DAYCOVAL D464 FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "67.699.862/0001-25",
-          "registration": "27912",
-          "processNumber": "SRE/2961/2026",
-          "leader": "BANCO DAYCOVAL S.A.",
-          "leaderCnpj": "62.232.889/0001-90",
-          "volume": 11112000,
-          "date": "2026-09-15",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
         }
       ],
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 215,
-          "volume": 17911392056.010002
+          "count": 217,
+          "volume": 17991392056.010002
         },
         {
           "market": "FIAGRO",
@@ -1818,10 +1818,10 @@
       "name": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
       "cnpj": "22.610.500/0001-88",
       "stats12m": {
-        "offers": 52,
-        "volume": 2565859873.92,
-        "offersWithVolume": 52,
-        "averageTicket": 49343459.11384615
+        "offers": 53,
+        "volume": 2566859873.92,
+        "offersWithVolume": 53,
+        "averageTicket": 48431318.37584906
       },
       "byMonth": [
         {
@@ -1911,11 +1911,27 @@
         },
         {
           "month": "2026-12",
-          "count": 6,
-          "volume": 165000000.11
+          "count": 7,
+          "volume": 166000000.11
         }
       ],
       "recentOffers": [
+        {
+          "id": "6703cdf162ff8be3",
+          "market": "FIDC",
+          "name": "NEWAGRO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "70.958.072/0001-21",
+          "registration": "29440",
+          "processNumber": "SRE/4362/2026",
+          "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "22.610.500/0001-88",
+          "volume": 1000000,
+          "date": "2026-12-30",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "2f1e05da32e6d1fa",
           "market": "FIDC",
@@ -2379,39 +2395,625 @@
           "audience": "Profissional",
           "status": "Registro Concedido",
           "publications": []
+        }
+      ],
+      "byMarket": [
+        {
+          "market": "FIDC",
+          "count": 171,
+          "volume": 11384333073.919994
         },
         {
-          "id": "4913bb4eb6807632",
+          "market": "FIAGRO",
+          "count": 22,
+          "volume": 823849275
+        },
+        {
+          "market": "FII",
+          "count": 92,
+          "volume": 6918616722.009998
+        }
+      ]
+    },
+    {
+      "key": "CNPJ:24361690000172",
+      "name": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+      "cnpj": "24.361.690/0001-72",
+      "stats12m": {
+        "offers": 32,
+        "volume": 1232351698.28,
+        "offersWithVolume": 32,
+        "averageTicket": 38510990.57125
+      },
+      "byMonth": [
+        {
+          "month": "2024-12",
+          "count": 2,
+          "volume": 7480000
+        },
+        {
+          "month": "2025-01",
+          "count": 4,
+          "volume": 54200000
+        },
+        {
+          "month": "2025-02",
+          "count": 2,
+          "volume": 35000000
+        },
+        {
+          "month": "2025-03",
+          "count": 1,
+          "volume": 170000000
+        },
+        {
+          "month": "2025-04",
+          "count": 5,
+          "volume": 272600000
+        },
+        {
+          "month": "2025-05",
+          "count": 1,
+          "volume": 10000000
+        },
+        {
+          "month": "2025-06",
+          "count": 2,
+          "volume": 43000000
+        },
+        {
+          "month": "2025-07",
+          "count": 3,
+          "volume": 63700000
+        },
+        {
+          "month": "2025-08",
+          "count": 1,
+          "volume": 35000000
+        },
+        {
+          "month": "2025-12",
+          "count": 4,
+          "volume": 296000000
+        },
+        {
+          "month": "2026-02",
+          "count": 3,
+          "volume": 27000000
+        },
+        {
+          "month": "2026-03",
+          "count": 3,
+          "volume": 28750000
+        },
+        {
+          "month": "2026-05",
+          "count": 6,
+          "volume": 149500000
+        },
+        {
+          "month": "2026-07",
+          "count": 1,
+          "volume": 100000000
+        },
+        {
+          "month": "2026-09",
+          "count": 5,
+          "volume": 137500000
+        },
+        {
+          "month": "2026-10",
+          "count": 6,
+          "volume": 244501698.28
+        },
+        {
+          "month": "2026-11",
+          "count": 2,
+          "volume": 3600000
+        },
+        {
+          "month": "2026-12",
+          "count": 6,
+          "volume": 541500000
+        }
+      ],
+      "recentOffers": [
+        {
+          "id": "f215bd135a349e27",
           "market": "FIDC",
-          "name": "PRECATO VI FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE RESPONSABILIDADE LIMITADA",
-          "cnpj": "65.562.163/0001-03",
-          "registration": "27603",
-          "processNumber": "SRE/2679/2026",
-          "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "22.610.500/0001-88",
-          "volume": 39999998.63,
-          "date": "2026-08-21",
+          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MDR III HIGH YIELD RESPONSABILIDADE LIMITADA",
+          "cnpj": "70.545.082/0001-35",
+          "registration": "29435",
+          "processNumber": "SRE/4357/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 200000000,
+          "date": "2026-12-30",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "cc2463acdbd9b61e",
+          "market": "FIDC",
+          "name": "AMAZÔNIA LEGAL IOX FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "64.202.238/0001-82",
+          "registration": "29379",
+          "processNumber": "SRE/4314/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 15000000,
+          "date": "2026-12-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "3e5c1a249df7f808",
+          "market": "FIDC",
+          "name": "NOVA ERA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL - RESPONSABILIDADE LIMITADA",
+          "cnpj": "45.018.961/0001-61",
+          "registration": "29297",
+          "processNumber": "SRE/4329/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 5000000,
+          "date": "2026-12-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "b30653616c69e01f",
+          "market": "FIDC",
+          "name": "NOVA ERA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL - RESPONSABILIDADE LIMITADA",
+          "cnpj": "45.018.961/0001-61",
+          "registration": "29412",
+          "processNumber": "SRE/4331/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 5000000,
+          "date": "2026-12-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "73efece67051000c",
+          "market": "FIDC",
+          "name": "FIDC MDR II HIGH GRADE RECEBÍVEIS DE CREDENCIADORAS RESPONSABILIDADE LIMITADA",
+          "cnpj": "61.709.339/0001-56",
+          "registration": "29296",
+          "processNumber": "SRE/4262/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 292500000,
+          "date": "2026-12-24",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Caducado",
+          "publications": []
+        },
+        {
+          "id": "a3e045c88d7b3c1a",
+          "market": "FIDC",
+          "name": "BALDUR FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "67.696.509/0001-91",
+          "registration": "29286",
+          "processNumber": "SRE/4205/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 24000000,
+          "date": "2026-12-22",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "c904baca292199c1",
+          "market": "FIDC",
+          "name": "MERCANTIL DE CRÉDITO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTI OPEN I",
+          "cnpj": "26.199.650/0001-00",
+          "registration": "28680",
+          "processNumber": "SRE/3682/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 3500000,
+          "date": "2026-11-13",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "c1ac0d2c5c6832eb",
+          "market": "FIDC",
+          "name": "MELL.RO & MANCHESTER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "64.171.337/0001-44",
+          "registration": "28397",
+          "processNumber": "SRE/3572/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 100000,
+          "date": "2026-11-03",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "a513f7f056f8a388",
+          "market": "FIDC",
+          "name": "MELL.RO & MANCHESTER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "64.171.337/0001-44",
+          "registration": "28527",
+          "processNumber": "SRE/3546/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 2001698.28,
+          "date": "2026-10-30",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "e2eb062eb716163a",
+          "market": "FIDC",
+          "name": "BINVEST PLUS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "68.979.059/0001-07",
+          "registration": "28474",
+          "processNumber": "SRE/3528/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 180000000,
+          "date": "2026-10-29",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "5f40d7c3642ab130",
+          "market": "FIDC",
+          "name": "ORIZ JUS III FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "58.036.896/0001-49",
+          "registration": "28439",
+          "processNumber": "SRE/3464/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 48000000,
+          "date": "2026-10-23",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "1dfea5c174e803bb",
+          "market": "FIDC",
+          "name": "HEALTH MERCANTIL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "51.294.885/0001-10",
+          "registration": "28418",
+          "processNumber": "SRE/3444/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 2000000,
+          "date": "2026-10-22",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "12eb4ed67539bf8f",
+          "market": "FIDC",
+          "name": "MELL.RO & MANCHESTER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "64.171.337/0001-44",
+          "registration": "28180",
+          "processNumber": "SRE/3229/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 10000000,
+          "date": "2026-10-02",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "12138febd9805c99",
+          "market": "FIDC",
+          "name": "WIWAP FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "63.993.002/0001-49",
+          "registration": "28152",
+          "processNumber": "SRE/3203/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 2500000,
+          "date": "2026-10-01",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "cdcedd1991796696",
+          "market": "FIDC",
+          "name": "WIWAP FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "63.993.002/0001-49",
+          "registration": "28143",
+          "processNumber": "SRE/3189/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 12500000,
+          "date": "2026-09-30",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "5f4871fca5cadbc8",
+          "market": "FIDC",
+          "name": "TUESDAY GALT I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "68.077.851/0001-76",
+          "registration": "28047",
+          "processNumber": "SRE/3096/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 20000000,
+          "date": "2026-09-24",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "08238cbfc613922b",
+          "market": "FIDC",
+          "name": "HB CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "27.326.160/0001-81",
+          "registration": "27953",
+          "processNumber": "SRE/3013/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 30000000,
+          "date": "2026-09-18",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "c8e910e65d60024c",
+          "market": "FIDC",
+          "name": "MOBIUS INFRA DIGITAL I FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "66.995.271/0001-32",
+          "registration": "27949",
+          "processNumber": "SRE/2997/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 70000000,
+          "date": "2026-09-16",
           "rite": "Automático",
           "audience": "Profissional",
           "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "114fceb44cab4b09",
+          "market": "FIDC",
+          "name": "TRIO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "58.599.510/0001-07",
+          "registration": "27871",
+          "processNumber": "SRE/2921/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 5000000,
+          "date": "2026-09-11",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "16b52dc513229990",
+          "market": "FIDC",
+          "name": "AMAZÔNIA LEGAL IOX FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "64.202.238/0001-82",
+          "registration": "28285",
+          "processNumber": "SRE/3329/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 100000000,
+          "date": "2026-07-28",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "f49701371e4b90be",
+          "market": "FIDC",
+          "name": "Z8 CREDITO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL - RESPONSABILIDADE LIMITADA",
+          "cnpj": "61.107.498/0001-80",
+          "registration": "26458",
+          "processNumber": "SRE/1680/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 4000000,
+          "date": "2026-05-28",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "b33a36c5560cbe8a",
+          "market": "FIDC",
+          "name": "ORIZ JUS III FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "58.036.896/0001-49",
+          "registration": "26466",
+          "processNumber": "SRE/1656/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 100000000,
+          "date": "2026-05-27",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "dbb8ca0037b161b0",
+          "market": "FIDC",
+          "name": "HEALTH MERCANTIL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "51.294.885/0001-10",
+          "registration": "26450",
+          "processNumber": "SRE/1637/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 8000000,
+          "date": "2026-05-26",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "f1ae73d46ae0b536",
+          "market": "FIDC",
+          "name": "MELL.RO & MANCHESTER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "64.171.337/0001-44",
+          "registration": "26091",
+          "processNumber": "SRE/1566/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 12500000,
+          "date": "2026-05-20",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "2ad13043d4be74ec",
+          "market": "FIDC",
+          "name": "HB CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "27.326.160/0001-81",
+          "registration": "26266",
+          "processNumber": "SRE/1481/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 20000000,
+          "date": "2026-05-13",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "6fca10e0599d0ab6",
+          "market": "FIDC",
+          "name": "DIAMOND CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "64.987.557/0001-40",
+          "registration": "26249",
+          "processNumber": "SRE/1450/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 5000000,
+          "date": "2026-05-11",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "6c1230eb7a760a90",
+          "market": "FIDC",
+          "name": "HB CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "27.326.160/0001-81",
+          "registration": "25775",
+          "processNumber": "SRE/1005/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 10000000,
+          "date": "2026-03-31",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "9c12589f3a4b26de",
+          "market": "FIDC",
+          "name": "MELL.RO & MANCHESTER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
+          "cnpj": "64.171.337/0001-44",
+          "registration": "24935",
+          "processNumber": "SRE/0661/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 16750000,
+          "date": "2026-03-06",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "f6b5e2d0aeb88818",
+          "market": "FIDC",
+          "name": "ORIZ JUS CPS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "61.543.748/0001-25",
+          "registration": "24934",
+          "processNumber": "SRE/0603/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 2000000,
+          "date": "2026-03-03",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "c1b022631dc17eb2",
+          "market": "FIDC",
+          "name": "TRIO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "58.599.510/0001-07",
+          "registration": "24768",
+          "processNumber": "SRE/0501/2026",
+          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "24.361.690/0001-72",
+          "volume": 10000000,
+          "date": "2026-02-23",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
           "publications": []
         }
       ],
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 170,
-          "volume": 11383333073.919994
+          "count": 104,
+          "volume": 2962759301.1799994
         },
         {
           "market": "FIAGRO",
-          "count": 20,
-          "volume": 819849275
+          "count": 0,
+          "volume": 0
         },
         {
           "market": "FII",
-          "count": 92,
-          "volume": 6918616722.009998
+          "count": 0,
+          "volume": 0
         }
       ]
     },
@@ -3018,616 +3620,14 @@
       ]
     },
     {
-      "key": "CNPJ:24361690000172",
-      "name": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "cnpj": "24.361.690/0001-72",
-      "stats12m": {
-        "offers": 31,
-        "volume": 1032351698.28,
-        "offersWithVolume": 31,
-        "averageTicket": 33301667.68645161
-      },
-      "byMonth": [
-        {
-          "month": "2024-12",
-          "count": 2,
-          "volume": 7480000
-        },
-        {
-          "month": "2025-01",
-          "count": 4,
-          "volume": 54200000
-        },
-        {
-          "month": "2025-02",
-          "count": 2,
-          "volume": 35000000
-        },
-        {
-          "month": "2025-03",
-          "count": 1,
-          "volume": 170000000
-        },
-        {
-          "month": "2025-04",
-          "count": 5,
-          "volume": 272600000
-        },
-        {
-          "month": "2025-05",
-          "count": 1,
-          "volume": 10000000
-        },
-        {
-          "month": "2025-06",
-          "count": 2,
-          "volume": 43000000
-        },
-        {
-          "month": "2025-07",
-          "count": 3,
-          "volume": 63700000
-        },
-        {
-          "month": "2025-08",
-          "count": 1,
-          "volume": 35000000
-        },
-        {
-          "month": "2025-12",
-          "count": 4,
-          "volume": 296000000
-        },
-        {
-          "month": "2026-02",
-          "count": 3,
-          "volume": 27000000
-        },
-        {
-          "month": "2026-03",
-          "count": 3,
-          "volume": 28750000
-        },
-        {
-          "month": "2026-05",
-          "count": 6,
-          "volume": 149500000
-        },
-        {
-          "month": "2026-07",
-          "count": 1,
-          "volume": 100000000
-        },
-        {
-          "month": "2026-09",
-          "count": 5,
-          "volume": 137500000
-        },
-        {
-          "month": "2026-10",
-          "count": 6,
-          "volume": 244501698.28
-        },
-        {
-          "month": "2026-11",
-          "count": 2,
-          "volume": 3600000
-        },
-        {
-          "month": "2026-12",
-          "count": 5,
-          "volume": 341500000
-        }
-      ],
-      "recentOffers": [
-        {
-          "id": "cc2463acdbd9b61e",
-          "market": "FIDC",
-          "name": "AMAZÔNIA LEGAL IOX FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "64.202.238/0001-82",
-          "registration": "29379",
-          "processNumber": "SRE/4314/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 15000000,
-          "date": "2026-12-29",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "3e5c1a249df7f808",
-          "market": "FIDC",
-          "name": "NOVA ERA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL - RESPONSABILIDADE LIMITADA",
-          "cnpj": "45.018.961/0001-61",
-          "registration": "29297",
-          "processNumber": "SRE/4329/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 5000000,
-          "date": "2026-12-29",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "b30653616c69e01f",
-          "market": "FIDC",
-          "name": "NOVA ERA FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTISSETORIAL - RESPONSABILIDADE LIMITADA",
-          "cnpj": "45.018.961/0001-61",
-          "registration": "29412",
-          "processNumber": "SRE/4331/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 5000000,
-          "date": "2026-12-29",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "73efece67051000c",
-          "market": "FIDC",
-          "name": "FIDC MDR II HIGH GRADE RECEBÍVEIS DE CREDENCIADORAS RESPONSABILIDADE LIMITADA",
-          "cnpj": "61.709.339/0001-56",
-          "registration": "29296",
-          "processNumber": "SRE/4262/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 292500000,
-          "date": "2026-12-24",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Caducado",
-          "publications": []
-        },
-        {
-          "id": "a3e045c88d7b3c1a",
-          "market": "FIDC",
-          "name": "BALDUR FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "67.696.509/0001-91",
-          "registration": "29286",
-          "processNumber": "SRE/4205/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 24000000,
-          "date": "2026-12-22",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "c904baca292199c1",
-          "market": "FIDC",
-          "name": "MERCANTIL DE CRÉDITO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS MULTI OPEN I",
-          "cnpj": "26.199.650/0001-00",
-          "registration": "28680",
-          "processNumber": "SRE/3682/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 3500000,
-          "date": "2026-11-13",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "c1ac0d2c5c6832eb",
-          "market": "FIDC",
-          "name": "MELL.RO & MANCHESTER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "64.171.337/0001-44",
-          "registration": "28397",
-          "processNumber": "SRE/3572/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 100000,
-          "date": "2026-11-03",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "a513f7f056f8a388",
-          "market": "FIDC",
-          "name": "MELL.RO & MANCHESTER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "64.171.337/0001-44",
-          "registration": "28527",
-          "processNumber": "SRE/3546/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 2001698.28,
-          "date": "2026-10-30",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "e2eb062eb716163a",
-          "market": "FIDC",
-          "name": "BINVEST PLUS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "68.979.059/0001-07",
-          "registration": "28474",
-          "processNumber": "SRE/3528/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 180000000,
-          "date": "2026-10-29",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "5f40d7c3642ab130",
-          "market": "FIDC",
-          "name": "ORIZ JUS III FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "58.036.896/0001-49",
-          "registration": "28439",
-          "processNumber": "SRE/3464/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 48000000,
-          "date": "2026-10-23",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "1dfea5c174e803bb",
-          "market": "FIDC",
-          "name": "HEALTH MERCANTIL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "51.294.885/0001-10",
-          "registration": "28418",
-          "processNumber": "SRE/3444/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 2000000,
-          "date": "2026-10-22",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "12eb4ed67539bf8f",
-          "market": "FIDC",
-          "name": "MELL.RO & MANCHESTER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "64.171.337/0001-44",
-          "registration": "28180",
-          "processNumber": "SRE/3229/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 10000000,
-          "date": "2026-10-02",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "12138febd9805c99",
-          "market": "FIDC",
-          "name": "WIWAP FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "63.993.002/0001-49",
-          "registration": "28152",
-          "processNumber": "SRE/3203/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 2500000,
-          "date": "2026-10-01",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "cdcedd1991796696",
-          "market": "FIDC",
-          "name": "WIWAP FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "63.993.002/0001-49",
-          "registration": "28143",
-          "processNumber": "SRE/3189/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 12500000,
-          "date": "2026-09-30",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "5f4871fca5cadbc8",
-          "market": "FIDC",
-          "name": "TUESDAY GALT I FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "68.077.851/0001-76",
-          "registration": "28047",
-          "processNumber": "SRE/3096/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 20000000,
-          "date": "2026-09-24",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "08238cbfc613922b",
-          "market": "FIDC",
-          "name": "HB CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "27.326.160/0001-81",
-          "registration": "27953",
-          "processNumber": "SRE/3013/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 30000000,
-          "date": "2026-09-18",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "c8e910e65d60024c",
-          "market": "FIDC",
-          "name": "MOBIUS INFRA DIGITAL I FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "66.995.271/0001-32",
-          "registration": "27949",
-          "processNumber": "SRE/2997/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 70000000,
-          "date": "2026-09-16",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "114fceb44cab4b09",
-          "market": "FIDC",
-          "name": "TRIO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "58.599.510/0001-07",
-          "registration": "27871",
-          "processNumber": "SRE/2921/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 5000000,
-          "date": "2026-09-11",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "16b52dc513229990",
-          "market": "FIDC",
-          "name": "AMAZÔNIA LEGAL IOX FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "64.202.238/0001-82",
-          "registration": "28285",
-          "processNumber": "SRE/3329/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS S.A.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 100000000,
-          "date": "2026-07-28",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "f49701371e4b90be",
-          "market": "FIDC",
-          "name": "Z8 CREDITO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS MULTISSETORIAL - RESPONSABILIDADE LIMITADA",
-          "cnpj": "61.107.498/0001-80",
-          "registration": "26458",
-          "processNumber": "SRE/1680/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 4000000,
-          "date": "2026-05-28",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "b33a36c5560cbe8a",
-          "market": "FIDC",
-          "name": "ORIZ JUS III FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "58.036.896/0001-49",
-          "registration": "26466",
-          "processNumber": "SRE/1656/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 100000000,
-          "date": "2026-05-27",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "dbb8ca0037b161b0",
-          "market": "FIDC",
-          "name": "HEALTH MERCANTIL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "51.294.885/0001-10",
-          "registration": "26450",
-          "processNumber": "SRE/1637/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 8000000,
-          "date": "2026-05-26",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "f1ae73d46ae0b536",
-          "market": "FIDC",
-          "name": "MELL.RO & MANCHESTER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "64.171.337/0001-44",
-          "registration": "26091",
-          "processNumber": "SRE/1566/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 12500000,
-          "date": "2026-05-20",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "2ad13043d4be74ec",
-          "market": "FIDC",
-          "name": "HB CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "27.326.160/0001-81",
-          "registration": "26266",
-          "processNumber": "SRE/1481/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 20000000,
-          "date": "2026-05-13",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "6fca10e0599d0ab6",
-          "market": "FIDC",
-          "name": "DIAMOND CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "64.987.557/0001-40",
-          "registration": "26249",
-          "processNumber": "SRE/1450/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 5000000,
-          "date": "2026-05-11",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "6c1230eb7a760a90",
-          "market": "FIDC",
-          "name": "HB CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "27.326.160/0001-81",
-          "registration": "25775",
-          "processNumber": "SRE/1005/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 10000000,
-          "date": "2026-03-31",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "9c12589f3a4b26de",
-          "market": "FIDC",
-          "name": "MELL.RO & MANCHESTER FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS",
-          "cnpj": "64.171.337/0001-44",
-          "registration": "24935",
-          "processNumber": "SRE/0661/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 16750000,
-          "date": "2026-03-06",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "f6b5e2d0aeb88818",
-          "market": "FIDC",
-          "name": "ORIZ JUS CPS FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "61.543.748/0001-25",
-          "registration": "24934",
-          "processNumber": "SRE/0603/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 2000000,
-          "date": "2026-03-03",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "c1b022631dc17eb2",
-          "market": "FIDC",
-          "name": "TRIO FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "58.599.510/0001-07",
-          "registration": "24768",
-          "processNumber": "SRE/0501/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 10000000,
-          "date": "2026-02-23",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "bc07721d9f4034ad",
-          "market": "FIDC",
-          "name": "FUNDO DE INVESTIMENTO EM COTAS DE FUNDOS DE INVESTIMENTO EM DIREITOS CREDITÓRIOS CONSORCIEI ZERO",
-          "cnpj": "60.115.778/0001-78",
-          "registration": "24615",
-          "processNumber": "SRE/0374/2026",
-          "leader": "LIMINE TRUST DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "24.361.690/0001-72",
-          "volume": 12000000,
-          "date": "2026-02-09",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        }
-      ],
-      "byMarket": [
-        {
-          "market": "FIDC",
-          "count": 103,
-          "volume": 2762759301.1799994
-        },
-        {
-          "market": "FIAGRO",
-          "count": 0,
-          "volume": 0
-        },
-        {
-          "market": "FII",
-          "count": 0,
-          "volume": 0
-        }
-      ]
-    },
-    {
       "key": "CNPJ:04845753000159",
       "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
       "cnpj": "04.845.753/0001-59",
       "stats12m": {
-        "offers": 24,
-        "volume": 10851775005.75,
-        "offersWithVolume": 22,
-        "averageTicket": 493262500.2613636
+        "offers": 25,
+        "volume": 10931775005.75,
+        "offersWithVolume": 23,
+        "averageTicket": 475294565.4673913
       },
       "byMonth": [
         {
@@ -3717,11 +3717,43 @@
         },
         {
           "month": "2026-12",
-          "count": 4,
-          "volume": 862000000
+          "count": 5,
+          "volume": 942000000
         }
       ],
       "recentOffers": [
+        {
+          "id": "04f2a627b862d034",
+          "market": "FIDC",
+          "name": "GM CRUZ ALTA FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "70.501.813/0001-40",
+          "registration": "29441",
+          "processNumber": "SRE/4363/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 0,
+          "date": "2026-12-30",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Aguardando Bookbuilding",
+          "publications": []
+        },
+        {
+          "id": "43bd87c791578656",
+          "market": "FIDC",
+          "name": "MEZZUS RECEBIVEIS DE CONSORCIO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS DE RESP LIMITADA",
+          "cnpj": "69.576.816/0001-64",
+          "registration": "29273",
+          "processNumber": "SRE/4194/2026",
+          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
+          "leaderCnpj": "04.845.753/0001-59",
+          "volume": 80000000,
+          "date": "2026-12-30",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
         {
           "id": "fcb4251a619b6685",
           "market": "FIDC",
@@ -3768,22 +3800,6 @@
           "rite": "Automático",
           "audience": "Profissional",
           "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "43bd87c791578656",
-          "market": "FIDC",
-          "name": "MEZZUS RECEBIVEIS DE CONSORCIO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS DE RESP LIMITADA",
-          "cnpj": "69.576.816/0001-64",
-          "registration": "29273",
-          "processNumber": "SRE/4194/2026",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 0,
-          "date": "2026-12-21",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Aguardando Bookbuilding",
           "publications": []
         },
         {
@@ -4185,29 +4201,13 @@
           "audience": "Profissional",
           "status": "Oferta Encerrada",
           "publications": []
-        },
-        {
-          "id": "0cf617db8d44089e",
-          "market": "FIDC",
-          "name": "H3 CAPITAL FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "63.507.342/0001-12",
-          "registration": "23368",
-          "processNumber": "SRE/3816/2025",
-          "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-          "leaderCnpj": "04.845.753/0001-59",
-          "volume": 25000000,
-          "date": "2025-11-27",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
         }
       ],
       "byMarket": [
         {
           "market": "FIDC",
-          "count": 64,
-          "volume": 20227045005.75
+          "count": 65,
+          "volume": 20307045005.75
         },
         {
           "market": "FIAGRO",
@@ -10257,6 +10257,249 @@
       ]
     },
     {
+      "key": "CNPJ:41592532000142",
+      "name": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+      "cnpj": "41.592.532/0001-42",
+      "stats12m": {
+        "offers": 9,
+        "volume": 61650000,
+        "offersWithVolume": 9,
+        "averageTicket": 6850000
+      },
+      "byMonth": [
+        {
+          "month": "2024-06",
+          "count": 1,
+          "volume": 5000000
+        },
+        {
+          "month": "2025-07",
+          "count": 1,
+          "volume": 10000000
+        },
+        {
+          "month": "2026-08",
+          "count": 1,
+          "volume": 10000000
+        },
+        {
+          "month": "2026-09",
+          "count": 2,
+          "volume": 6000000
+        },
+        {
+          "month": "2026-10",
+          "count": 3,
+          "volume": 18150000
+        },
+        {
+          "month": "2026-11",
+          "count": 2,
+          "volume": 22500000
+        },
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 5000000
+        }
+      ],
+      "recentOffers": [
+        {
+          "id": "464621afc08d7e1e",
+          "market": "FIDC",
+          "name": "ACE FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "69.811.042/0001-09",
+          "registration": "29428",
+          "processNumber": "SRE/4350/2026",
+          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "41.592.532/0001-42",
+          "volume": 5000000,
+          "date": "2026-12-30",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "85ede595cc1f32ab",
+          "market": "FIDC",
+          "name": "PORTUS FUNDO DE INVESTIMENTOS EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "69.237.118/0001-34",
+          "registration": "28685",
+          "processNumber": "SRE/3672/2026",
+          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "41.592.532/0001-42",
+          "volume": 20000000,
+          "date": "2026-11-12",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "19ac8ca30568979b",
+          "market": "FIDC",
+          "name": "EDGE FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "69.865.749/0001-06",
+          "registration": "28599",
+          "processNumber": "SRE/3601/2026",
+          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "41.592.532/0001-42",
+          "volume": 2500000,
+          "date": "2026-11-05",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "df1065fa04913d39",
+          "market": "FIDC",
+          "name": "ATLAS CONSIGNADO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
+          "cnpj": "68.238.677/0001-04",
+          "registration": "28501",
+          "processNumber": "SRE/3503/2026",
+          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "41.592.532/0001-42",
+          "volume": 5000000,
+          "date": "2026-10-27",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "7eb2893c95eced71",
+          "market": "FIDC",
+          "name": "PORTUS FUNDO DE INVESTIMENTOS EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "69.237.118/0001-34",
+          "registration": "28326",
+          "processNumber": "SRE/3344/2026",
+          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "41.592.532/0001-42",
+          "volume": 2650000,
+          "date": "2026-10-14",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "424f09427a246277",
+          "market": "FIDC",
+          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS APTX - RESPONSABILIDADE LIMITADA",
+          "cnpj": "68.566.022/0001-57",
+          "registration": "28221",
+          "processNumber": "SRE/3248/2026",
+          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "41.592.532/0001-42",
+          "volume": 10500000,
+          "date": "2026-10-06",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "ebf9c777ba398e06",
+          "market": "FIDC",
+          "name": "FRONTIER FUNDO DE INVESTIMENTOS EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "69.166.580/0001-98",
+          "registration": "28038",
+          "processNumber": "SRE/3106/2026",
+          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "41.592.532/0001-42",
+          "volume": 4500000,
+          "date": "2026-09-24",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "1a38df3b7ae6f5e9",
+          "market": "FIDC",
+          "name": "FRONTIER FUNDO DE INVESTIMENTOS EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "69.166.580/0001-98",
+          "registration": "28053",
+          "processNumber": "SRE/3105/2026",
+          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "41.592.532/0001-42",
+          "volume": 1500000,
+          "date": "2026-09-24",
+          "rite": "Automático",
+          "audience": "Qualificado",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "c03fd825dfa196fb",
+          "market": "FIDC",
+          "name": "BRIDGE FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS DE RESPONSABILIDADE LIMITADA",
+          "cnpj": "68.784.717/0001-05",
+          "registration": "27667",
+          "processNumber": "SRE/2744/2026",
+          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "41.592.532/0001-42",
+          "volume": 10000000,
+          "date": "2026-08-27",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        },
+        {
+          "id": "368dd16a77e7ae17",
+          "market": "FIDC",
+          "name": "LEDOROTAY FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE RESPONSABILIDADE ILIMITADA",
+          "cnpj": "61.516.625/0001-03",
+          "registration": "21278",
+          "processNumber": "SRE/2010/2025",
+          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "41.592.532/0001-42",
+          "volume": 10000000,
+          "date": "2025-07-02",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Oferta Encerrada",
+          "publications": []
+        },
+        {
+          "id": "b59ab9c88bcedf0e",
+          "market": "FIDC",
+          "name": "INSOL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE RESPONSABILIDADE LIMITADA",
+          "cnpj": "55.626.024/0001-42",
+          "registration": "16341",
+          "processNumber": "SRE/1912/2024",
+          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "leaderCnpj": "41.592.532/0001-42",
+          "volume": 5000000,
+          "date": "2024-06-28",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Caducado",
+          "publications": []
+        }
+      ],
+      "byMarket": [
+        {
+          "market": "FIDC",
+          "count": 11,
+          "volume": 76650000
+        },
+        {
+          "market": "FIAGRO",
+          "count": 0,
+          "volume": 0
+        },
+        {
+          "market": "FII",
+          "count": 7,
+          "volume": 194964822.18
+        }
+      ]
+    },
+    {
       "key": "CNPJ:02332886000104",
       "name": "XP INVESTIMENTOS CCTVM S.A.",
       "cnpj": "02.332.886/0001-04",
@@ -10853,230 +11096,8 @@
         },
         {
           "market": "FII",
-          "count": 151,
-          "volume": 76147767466.95003
-        }
-      ]
-    },
-    {
-      "key": "CNPJ:41592532000142",
-      "name": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-      "cnpj": "41.592.532/0001-42",
-      "stats12m": {
-        "offers": 8,
-        "volume": 56650000,
-        "offersWithVolume": 8,
-        "averageTicket": 7081250
-      },
-      "byMonth": [
-        {
-          "month": "2024-06",
-          "count": 1,
-          "volume": 5000000
-        },
-        {
-          "month": "2025-07",
-          "count": 1,
-          "volume": 10000000
-        },
-        {
-          "month": "2026-08",
-          "count": 1,
-          "volume": 10000000
-        },
-        {
-          "month": "2026-09",
-          "count": 2,
-          "volume": 6000000
-        },
-        {
-          "month": "2026-10",
-          "count": 3,
-          "volume": 18150000
-        },
-        {
-          "month": "2026-11",
-          "count": 2,
-          "volume": 22500000
-        }
-      ],
-      "recentOffers": [
-        {
-          "id": "85ede595cc1f32ab",
-          "market": "FIDC",
-          "name": "PORTUS FUNDO DE INVESTIMENTOS EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "69.237.118/0001-34",
-          "registration": "28685",
-          "processNumber": "SRE/3672/2026",
-          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "41.592.532/0001-42",
-          "volume": 20000000,
-          "date": "2026-11-12",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "19ac8ca30568979b",
-          "market": "FIDC",
-          "name": "EDGE FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "69.865.749/0001-06",
-          "registration": "28599",
-          "processNumber": "SRE/3601/2026",
-          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "41.592.532/0001-42",
-          "volume": 2500000,
-          "date": "2026-11-05",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "df1065fa04913d39",
-          "market": "FIDC",
-          "name": "ATLAS CONSIGNADO FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS RESPONSABILIDADE LIMITADA",
-          "cnpj": "68.238.677/0001-04",
-          "registration": "28501",
-          "processNumber": "SRE/3503/2026",
-          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "41.592.532/0001-42",
-          "volume": 5000000,
-          "date": "2026-10-27",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "7eb2893c95eced71",
-          "market": "FIDC",
-          "name": "PORTUS FUNDO DE INVESTIMENTOS EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "69.237.118/0001-34",
-          "registration": "28326",
-          "processNumber": "SRE/3344/2026",
-          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "41.592.532/0001-42",
-          "volume": 2650000,
-          "date": "2026-10-14",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "424f09427a246277",
-          "market": "FIDC",
-          "name": "FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS APTX - RESPONSABILIDADE LIMITADA",
-          "cnpj": "68.566.022/0001-57",
-          "registration": "28221",
-          "processNumber": "SRE/3248/2026",
-          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "41.592.532/0001-42",
-          "volume": 10500000,
-          "date": "2026-10-06",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "ebf9c777ba398e06",
-          "market": "FIDC",
-          "name": "FRONTIER FUNDO DE INVESTIMENTOS EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "69.166.580/0001-98",
-          "registration": "28038",
-          "processNumber": "SRE/3106/2026",
-          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "41.592.532/0001-42",
-          "volume": 4500000,
-          "date": "2026-09-24",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "1a38df3b7ae6f5e9",
-          "market": "FIDC",
-          "name": "FRONTIER FUNDO DE INVESTIMENTOS EM DIREITOS CREDITÓRIOS - RESPONSABILIDADE LIMITADA",
-          "cnpj": "69.166.580/0001-98",
-          "registration": "28053",
-          "processNumber": "SRE/3105/2026",
-          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "41.592.532/0001-42",
-          "volume": 1500000,
-          "date": "2026-09-24",
-          "rite": "Automático",
-          "audience": "Qualificado",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "c03fd825dfa196fb",
-          "market": "FIDC",
-          "name": "BRIDGE FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS DE RESPONSABILIDADE LIMITADA",
-          "cnpj": "68.784.717/0001-05",
-          "registration": "27667",
-          "processNumber": "SRE/2744/2026",
-          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "41.592.532/0001-42",
-          "volume": 10000000,
-          "date": "2026-08-27",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Concedido",
-          "publications": []
-        },
-        {
-          "id": "368dd16a77e7ae17",
-          "market": "FIDC",
-          "name": "LEDOROTAY FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE RESPONSABILIDADE ILIMITADA",
-          "cnpj": "61.516.625/0001-03",
-          "registration": "21278",
-          "processNumber": "SRE/2010/2025",
-          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "41.592.532/0001-42",
-          "volume": 10000000,
-          "date": "2025-07-02",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Oferta Encerrada",
-          "publications": []
-        },
-        {
-          "id": "b59ab9c88bcedf0e",
-          "market": "FIDC",
-          "name": "INSOL FUNDO DE INVESTIMENTO EM DIREITOS CREDITÓRIOS DE RESPONSABILIDADE LIMITADA",
-          "cnpj": "55.626.024/0001-42",
-          "registration": "16341",
-          "processNumber": "SRE/1912/2024",
-          "leader": "MERITO DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "leaderCnpj": "41.592.532/0001-42",
-          "volume": 5000000,
-          "date": "2024-06-28",
-          "rite": "Automático",
-          "audience": "Profissional",
-          "status": "Registro Caducado",
-          "publications": []
-        }
-      ],
-      "byMarket": [
-        {
-          "market": "FIDC",
-          "count": 10,
-          "volume": 71650000
-        },
-        {
-          "market": "FIAGRO",
-          "count": 0,
-          "volume": 0
-        },
-        {
-          "market": "FII",
-          "count": 7,
-          "volume": 194964822.18
+          "count": 152,
+          "volume": 77441767466.95003
         }
       ]
     },
@@ -20554,6 +20575,59 @@
           "market": "FII",
           "count": 3,
           "volume": 602123140
+        }
+      ]
+    },
+    {
+      "key": "CNPJ:71027866000134",
+      "name": "BANCO BS2 S.A.",
+      "cnpj": "71.027.866/0001-34",
+      "stats12m": {
+        "offers": 1,
+        "volume": 400000000,
+        "offersWithVolume": 1,
+        "averageTicket": 400000000
+      },
+      "byMonth": [
+        {
+          "month": "2026-12",
+          "count": 1,
+          "volume": 400000000
+        }
+      ],
+      "recentOffers": [
+        {
+          "id": "bd94d52009c31708",
+          "market": "FIDC",
+          "name": "ARTICO II FUNDO DE INVESTIMENTO EM DIREITOS CREDITORIOS - RESPONSABILIDADE LIMITADA",
+          "cnpj": "70.542.492/0001-22",
+          "registration": "29436",
+          "processNumber": "SRE/4354/2026",
+          "leader": "BANCO BS2 S.A.",
+          "leaderCnpj": "71.027.866/0001-34",
+          "volume": 400000000,
+          "date": "2026-12-30",
+          "rite": "Automático",
+          "audience": "Profissional",
+          "status": "Registro Concedido",
+          "publications": []
+        }
+      ],
+      "byMarket": [
+        {
+          "market": "FIDC",
+          "count": 1,
+          "volume": 400000000
+        },
+        {
+          "market": "FIAGRO",
+          "count": 0,
+          "volume": 0
+        },
+        {
+          "market": "FII",
+          "count": 2,
+          "volume": 160000000
         }
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:28:27.791Z",
+  "generatedAt": "2026-12-31T18:47:08.389Z",
   "market": "FII",
   "current": {
     "period": {
@@ -287,17 +287,17 @@
     "cvm": {
       "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
       "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-      "updatedAt": "2026-12-30T08:00:46.112034"
+      "updatedAt": "2026-12-31T08:00:48.069670"
     },
     "bcb": {
       "name": "Banco Central do Brasil — SGS",
       "url": "https://www.bcb.gov.br/estatisticas/indecoreestruturacao",
-      "updatedAt": "2026-12-30T18:28:27.752Z"
+      "updatedAt": "2026-12-31T18:47:08.337Z"
     },
     "anbima": {
       "name": "ANBIMA — Quadro de Indicadores",
       "url": "https://www.anbima.com.br/informacoes/indicadores/",
-      "updatedAt": "30/12/2026 09:33"
+      "updatedAt": "31/12/2026 10:55"
     }
   },
   "macro": {
@@ -306,23 +306,15 @@
       "label": "Taxa Selic anualizada",
       "unit": "%",
       "latest": {
-        "date": "2026-12-29",
+        "date": "2026-12-31",
         "value": 13.65
       },
       "previous": {
-        "date": "2026-12-28",
+        "date": "2026-12-30",
         "value": 13.65
       },
       "change": 0,
       "history": [
-        {
-          "date": "2026-12-01",
-          "value": 13.65
-        },
-        {
-          "date": "2026-12-02",
-          "value": 13.65
-        },
         {
           "date": "2026-12-03",
           "value": 13.65
@@ -393,6 +385,14 @@
         },
         {
           "date": "2026-12-29",
+          "value": 13.65
+        },
+        {
+          "date": "2026-12-30",
+          "value": 13.65
+        },
+        {
+          "date": "2026-12-31",
           "value": 13.65
         }
       ]
@@ -688,26 +688,26 @@
   },
   "anbima": {
     "selicEstimate": {
-      "date": "30/12/2026",
+      "date": "31/12/2026",
       "value": 13.65,
       "label": "Estimativa Selic",
       "unit": "% a.a."
     },
     "selicBc": {
-      "date": "29/12/2026",
+      "date": "31/12/2026",
       "value": 13.65,
       "label": "Selic BCB",
       "unit": "% a.a."
     },
     "diB3": {
-      "date": "29/12/2026",
+      "date": "31/12/2026",
       "value": 13.65,
       "label": "DI-B3",
       "unit": "% a.a."
     },
     "dollarSell": {
-      "date": "29/12/2026",
-      "value": 5.6797,
+      "date": "31/12/2026",
+      "value": 5.6768,
       "label": "Dólar comercial venda",
       "unit": "R$/US$"
     },
@@ -728,24 +728,24 @@
   "marketComparison": [
     {
       "market": "FIDC",
-      "count": 4706,
+      "count": 4715,
       "latestMonth": "2026-12",
-      "offersInMonth": 37,
-      "volumeInMonth": 4122640097.7499995
+      "offersInMonth": 46,
+      "volumeInMonth": 4938645495.97
     },
     {
       "market": "FIAGRO",
-      "count": 204,
+      "count": 206,
       "latestMonth": "2026-12",
-      "offersInMonth": 10,
-      "volumeInMonth": 860480000
+      "offersInMonth": 12,
+      "volumeInMonth": 864480000
     },
     {
       "market": "FII",
-      "count": 1572,
+      "count": 1573,
       "latestMonth": "2026-12",
-      "offersInMonth": 16,
-      "volumeInMonth": 6316971837.62
+      "offersInMonth": 17,
+      "volumeInMonth": 7610971837.62
     }
   ],
   "intelligence": {

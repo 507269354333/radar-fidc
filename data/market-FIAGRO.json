@@ -1,25 +1,25 @@
 {
   "source": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
   "sourceUrl": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-  "sourceUpdatedAt": "2026-12-30T08:00:46.112034",
+  "sourceUpdatedAt": "2026-12-31T08:00:48.069670",
   "market": "FIAGRO",
-  "count": 204,
+  "count": 206,
   "analytics": {
     "latestMonth": "2026-12",
-    "offersInMonth": 10,
-    "volumeInMonth": 860480000,
-    "offersWithVolumeInMonth": 10,
-    "leadersInMonth": 7,
+    "offersInMonth": 12,
+    "volumeInMonth": 864480000,
+    "offersWithVolumeInMonth": 12,
+    "leadersInMonth": 8,
     "byRite": [
       {
         "name": "Automático",
-        "count": 10
+        "count": 12
       }
     ],
     "byAudience": [
       {
         "name": "Profissional",
-        "count": 8
+        "count": 10
       },
       {
         "name": "Público geral",
@@ -36,6 +36,12 @@
         "cnpj": "62.232.889/0001-90",
         "count": 4,
         "volume": 290000000
+      },
+      {
+        "name": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+        "cnpj": "22.610.500/0001-88",
+        "count": 2,
+        "volume": 4000000
       },
       {
         "name": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
@@ -179,15 +185,15 @@
       },
       {
         "month": "2026-12",
-        "count": 10,
-        "volume": 860480000,
-        "withVolume": 10
+        "count": 12,
+        "volume": 864480000,
+        "withVolume": 12
       }
     ],
     "trailing12": {
-      "offers": 75,
-      "volume": 49906160700.29,
-      "offersWithVolume": 75,
+      "offers": 77,
+      "volume": 49910160700.29,
+      "offersWithVolume": 77,
       "leaders": 22,
       "topLeaders": [
         {
@@ -209,16 +215,16 @@
           "volume": 10101500010.2
         },
         {
+          "name": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+          "cnpj": "22.610.500/0001-88",
+          "count": 7,
+          "volume": 119250000
+        },
+        {
           "name": "BTG PACTUAL SERVIÇOS FINANCEIROS S/A DTVM",
           "cnpj": "59.281.253/0001-23",
           "count": 6,
           "volume": 595000465.44
-        },
-        {
-          "name": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
-          "cnpj": "22.610.500/0001-88",
-          "count": 5,
-          "volume": 115250000
         },
         {
           "name": "QI CORRETORA DE TÍTULOS E VALORES MOBILIÁRIOS S.A.",
@@ -284,7 +290,7 @@
     },
     "dataQuality": {
       "rule": "volume > 100x a mediana positiva dos últimos 12 meses",
-      "medianPositiveVolume": 81998000,
+      "medianPositiveVolume": 80000000,
       "outlierCount": 2,
       "outliers": [
         {
@@ -304,6 +310,54 @@
       ]
     },
     "latestOffers": [
+      {
+        "id": "13890afbf3a36eca",
+        "market": "FIAGRO",
+        "name": "FIAGRO CENTRO OESTE III - RESPONSABILIDADE LIMITADA",
+        "cnpj": "70.513.785/0001-81",
+        "registration": "29425",
+        "processNumber": "SRE/4358/2026",
+        "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+        "leaderCnpj": "22.610.500/0001-88",
+        "volume": 2000000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "date": "2026-12-30",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FIAGRO"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
+      {
+        "id": "9d84c35e9c32b557",
+        "market": "FIAGRO",
+        "name": "FIAGRO CENTRO OESTE III - RESPONSABILIDADE LIMITADA",
+        "cnpj": "70.513.785/0001-81",
+        "registration": "29438",
+        "processNumber": "SRE/4360/2026",
+        "leader": "VORTX DISTRIBUIDORA DE TITULOS E VALORES MOBILIARIOS LTDA.",
+        "leaderCnpj": "22.610.500/0001-88",
+        "volume": 2000000,
+        "volumeComponents": 1,
+        "rite": "Automático",
+        "audience": "Profissional",
+        "status": "Registro Concedido",
+        "date": "2026-12-30",
+        "dateBasis": "registro",
+        "securities": [
+          "Cotas de FIAGRO"
+        ],
+        "publications": [],
+        "sourceFile": "oferta_resolucao_160.csv",
+        "sourceRows": 1,
+        "distinctComponents": 1
+      },
       {
         "id": "577f93ccc5632b73",
         "market": "FIAGRO",
@@ -615,57 +669,9 @@
         "sourceFile": "oferta_resolucao_160.csv",
         "sourceRows": 1,
         "distinctComponents": 1
-      },
-      {
-        "id": "9ec297adda443104",
-        "market": "FIAGRO",
-        "name": "FUNDO DE INVESTIMENTO NAS CADEIAS PRODUTIVAS AGROINDUSTRIAIS OPEA AGRO INSUMOS RESPONSABILIDADE LIMI",
-        "cnpj": "47.936.340/0001-92",
-        "registration": "28676",
-        "processNumber": "SRE/3670/2026",
-        "leader": "ITAU BBA ASSESSORIA FINANCEIRA S.A",
-        "leaderCnpj": "04.845.753/0001-59",
-        "volume": 1360000000,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "date": "2026-11-12",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FIAGRO"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
-      },
-      {
-        "id": "c4d61ef7cb340738",
-        "market": "FIAGRO",
-        "name": "RUIZ FIAGRO - RESPONSABILIDADE LIMITADA",
-        "cnpj": "69.464.003/0001-82",
-        "registration": "28682",
-        "processNumber": "SRE/3668/2026",
-        "leader": "BARU DISTRIBUIDORA DE TÍTULOS E VALORES MOBILIÁRIOS LTDA.",
-        "leaderCnpj": "58.006.471/0001-97",
-        "volume": 115000000,
-        "volumeComponents": 1,
-        "rite": "Automático",
-        "audience": "Profissional",
-        "status": "Registro Concedido",
-        "date": "2026-11-12",
-        "dateBasis": "registro",
-        "securities": [
-          "Cotas de FIAGRO"
-        ],
-        "publications": [],
-        "sourceFile": "oferta_resolucao_160.csv",
-        "sourceRows": 1,
-        "distinctComponents": 1
       }
     ]
   },
   "methodology": "Ofertas FIAGRO identificadas exclusivamente pelos campos oficiais de tipo de fundo/ativo/valor mobiliário da CVM. FIAGRO prevalece sobre classificações históricas FIAGRO-FIDC/FII. Linhas de classes ou séries são consolidadas pelo número oficial da oferta ou processo; volumes somam somente componentes distintos.",
-  "updatedAt": "2026-12-30T18:28:27.778Z"
+  "updatedAt": "2026-12-31T18:47:08.371Z"
 }
