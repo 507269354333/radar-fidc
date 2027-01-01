@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:47:08.385Z",
+  "generatedAt": "2027-01-01T18:52:29.221Z",
   "market": "FIDC",
   "current": {
     "period": {
@@ -373,12 +373,12 @@
     "cvm": {
       "name": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
       "url": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-      "updatedAt": "2026-12-31T08:00:48.069670"
+      "updatedAt": "2027-01-01T08:00:40.129739"
     },
     "bcb": {
       "name": "Banco Central do Brasil — SGS",
       "url": "https://www.bcb.gov.br/estatisticas/indecoreestruturacao",
-      "updatedAt": "2026-12-31T18:47:08.337Z"
+      "updatedAt": "2027-01-01T18:52:28.510Z"
     },
     "anbima": {
       "name": "ANBIMA — Quadro de Indicadores",
@@ -835,10 +835,10 @@
     }
   ],
   "intelligence": {
-    "month": "2026-11",
+    "month": "2026-12",
     "brief": {
       "headline": "FIAGRO lidera a pressão relativa de oferta; funding define a capacidade de absorção.",
-      "summary": "O Radar lê a competência 2026-11 combinando atividade primária, amplitude de participantes, concentração e funding. A direção é inferida por sinais convergentes; nenhum índice isolado é tratado como previsão.",
+      "summary": "O Radar lê a competência 2026-12 combinando atividade primária, amplitude de participantes, concentração e funding. A direção é inferida por sinais convergentes; nenhum índice isolado é tratado como previsão.",
       "watch": [
         "Se o IROP sobe junto com IRBD, a expansão é mais disseminada; se sobe com concentração alta, a leitura é mais dependente de poucos participantes.",
         "IRFC abaixo de 50 indica que o ambiente de funding ainda exige seletividade na interpretação de um pipeline forte.",
@@ -853,22 +853,22 @@
         "evidence": [
           {
             "label": "IROP agregado",
-            "value": 54.791666666666664,
+            "value": 59.583333333333336,
             "source": "Metodologia Radar / CVM"
           },
           {
             "label": "IRFC",
-            "value": 49.957983193277315,
+            "value": 49.970588235294116,
             "source": "Metodologia Radar / BCB"
           },
           {
             "label": "IRBD",
-            "value": 52.77777777777777,
+            "value": 61.11111111111111,
             "source": "Metodologia Radar / CVM"
           },
           {
             "label": "IRCC",
-            "value": 27.666068464652636,
+            "value": 9.669577324782379,
             "source": "Metodologia Radar / CVM"
           }
         ],
@@ -894,26 +894,26 @@
       {
         "id": "leading-vertical",
         "title": "FIAGRO lidera a pressão relativa de oferta",
-        "statement": "Na competência 2026-11, FIAGRO apresenta o maior IROP entre as três verticais. Isso mede intensidade relativa do pipeline na própria história do segmento; não significa maior retorno, melhor qualidade ou captação garantida.",
+        "statement": "Na competência 2026-12, FIAGRO apresenta o maior IROP entre as três verticais. Isso mede intensidade relativa do pipeline na própria história do segmento; não significa maior retorno, melhor qualidade ou captação garantida.",
         "evidence": [
           {
             "label": "IROP FIAGRO",
-            "value": 72.08333333333333,
+            "value": 76.5625,
             "source": "Metodologia Radar / CVM"
           },
           {
             "label": "IRBD FIAGRO",
-            "value": 62.5,
+            "value": 89.58333333333333,
             "source": "Metodologia Radar / CVM"
           },
           {
             "label": "IRPM FIAGRO",
-            "value": 65.44572829131653,
+            "value": 68.58492647058823,
             "source": "Metodologia Radar / CVM + BCB"
           },
           {
             "label": "IRFC comum",
-            "value": 49.957983193277315,
+            "value": 49.970588235294116,
             "source": "Metodologia Radar / BCB"
           }
         ],
@@ -943,22 +943,22 @@
         "evidence": [
           {
             "label": "IROP FII",
-            "value": 47.5,
+            "value": 52.5,
             "source": "Metodologia Radar / CVM"
           },
           {
             "label": "IRFC",
-            "value": 49.957983193277315,
+            "value": 49.970588235294116,
             "source": "Metodologia Radar / BCB"
           },
           {
             "label": "IRCC FII",
-            "value": 29.015206861493205,
+            "value": 15.603738220244587,
             "source": "Metodologia Radar / CVM"
           },
           {
             "label": "Cenário base anual",
-            "value": 63612197836.93,
+            "value": 65457541036.59001,
             "source": "Cenário Radar"
           }
         ],
@@ -989,11 +989,11 @@
         "headline": "Mercado em leitura intermediária",
         "statement": "Oferta primária e funding precisam ser lidos em conjunto antes de inferir expansão ou retração.",
         "scores": {
-          "IROP": 44.791666666666664,
-          "IRBD": 41.666666666666664,
-          "IRCC": 10.356421051510665,
-          "IRFC": 49.957983193277315,
-          "IRPM": 46.341561624649856
+          "IROP": 49.68749999999999,
+          "IRBD": 47.916666666666664,
+          "IRCC": 6.2913374509960045,
+          "IRFC": 49.970588235294116,
+          "IRPM": 49.77242647058823
         },
         "bands": {
           "offer": "intermediário",
@@ -1007,17 +1007,17 @@
         "headline": "Pipeline forte, capital ainda seletivo",
         "statement": "A atividade de ofertas está elevada em relação à própria história recente, enquanto as condições de funding permanecem menos favoráveis. Isso tende a aumentar a importância de estrutura, documentação, diferenciação e janela de distribuição.",
         "scores": {
-          "IROP": 72.08333333333333,
-          "IRBD": 62.5,
-          "IRCC": 43.62657748095404,
-          "IRFC": 49.957983193277315,
-          "IRPM": 65.44572829131653
+          "IROP": 76.5625,
+          "IRBD": 89.58333333333333,
+          "IRCC": 7.113656303106547,
+          "IRFC": 49.970588235294116,
+          "IRPM": 68.58492647058823
         },
         "bands": {
           "offer": "alto",
           "funding": "intermediário",
-          "pulse": "intermediário",
-          "concentration": "intermediário"
+          "pulse": "alto",
+          "concentration": "baixo"
         }
       },
       {
@@ -1025,11 +1025,11 @@
         "headline": "Mercado em leitura intermediária",
         "statement": "Oferta primária e funding precisam ser lidos em conjunto antes de inferir expansão ou retração.",
         "scores": {
-          "IROP": 47.5,
-          "IRBD": 54.16666666666667,
-          "IRCC": 29.015206861493205,
-          "IRFC": 49.957983193277315,
-          "IRPM": 48.23739495798319
+          "IROP": 52.5,
+          "IRBD": 45.83333333333333,
+          "IRCC": 15.603738220244587,
+          "IRFC": 49.970588235294116,
+          "IRPM": 51.741176470588236
         },
         "bands": {
           "offer": "intermediário",

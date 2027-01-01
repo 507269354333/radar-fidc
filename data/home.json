@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T18:47:08.415Z",
+  "generatedAt": "2027-01-01T18:52:29.330Z",
   "macro": {
-    "generatedAt": "2026-12-31T03:46:33.411Z",
+    "generatedAt": "2027-01-01T03:53:09.105Z",
     "items": [
       {
         "key": "selic",
@@ -12,7 +12,7 @@
         "display": "13,65%",
         "change": 0,
         "changePct": 0,
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "source": "BCB / SGS",
         "status": "ok",
         "deltaDisplay": "+0 p.p."
@@ -52,9 +52,9 @@
         "category": "Câmbio",
         "value": 5.6768,
         "display": "R$ 5,6768",
-        "change": -0.0029000000000003467,
-        "changePct": -0.05105903480818741,
-        "date": "2026-12-30",
+        "change": 0,
+        "changePct": 0,
+        "date": "2026-12-31",
         "source": "BCB / PTAX",
         "status": "ok"
       },
@@ -166,7 +166,7 @@
   "overview": {
     "source": "CVM Dados Abertos — Ofertas Públicas de Distribuição",
     "sourceUrl": "https://dados.cvm.gov.br/dataset/oferta-distrib",
-    "sourceUpdatedAt": "2026-12-31T08:00:48.069670",
+    "sourceUpdatedAt": "2027-01-01T08:00:40.129739",
     "count": 4715,
     "analytics": {
       "latestMonth": "2026-12",
@@ -857,7 +857,7 @@
     "methodology": "Ofertas FIDC identificadas exclusivamente pelos campos oficiais de tipo de fundo/ativo/valor mobiliário da CVM. FIAGRO prevalece sobre classificações históricas FIAGRO-FIDC/FII. Linhas de classes ou séries são consolidadas pelo número oficial da oferta ou processo; volumes somam somente componentes distintos."
   },
   "indices": {
-    "month": "2026-11",
+    "month": "2026-12",
     "foundation": {
       "version": "1.0",
       "status": "Metodologia proprietária em validação contínua",
@@ -967,7 +967,7 @@
         "offerPressure": {
           "code": "IROP",
           "name": "Índice Radar de Oferta Primária",
-          "score": 44.791666666666664,
+          "score": 49.68749999999999,
           "interpretation": "intermediária",
           "education": {
             "code": "IROP",
@@ -987,9 +987,9 @@
               "Uma janela de 12 meses captura o ciclo recente, não um ciclo econômico completo.",
               "Não mede qualidade de crédito, retorno ou atratividade de uma oferta."
             ],
-            "score": 44.791666666666664,
+            "score": 49.68749999999999,
             "band": "faixa intermediária",
-            "currentReading": "A intensidade das ofertas está intermediária frente à janela recente. Score 45/100, faixa intermediária."
+            "currentReading": "A intensidade das ofertas está intermediária frente à janela recente. Score 50/100, faixa intermediária."
           }
         }
       },
@@ -997,7 +997,7 @@
         "offerPressure": {
           "code": "IROP",
           "name": "Índice Radar de Oferta Primária",
-          "score": 72.08333333333333,
+          "score": 76.5625,
           "interpretation": "forte",
           "education": {
             "code": "IROP",
@@ -1017,9 +1017,9 @@
               "Uma janela de 12 meses captura o ciclo recente, não um ciclo econômico completo.",
               "Não mede qualidade de crédito, retorno ou atratividade de uma oferta."
             ],
-            "score": 72.08333333333333,
+            "score": 76.5625,
             "band": "faixa alta",
-            "currentReading": "A intensidade relativa das ofertas está forte frente à janela recente. Score 72/100, faixa alta."
+            "currentReading": "A intensidade relativa das ofertas está forte frente à janela recente. Score 77/100, faixa alta."
           }
         }
       },
@@ -1027,7 +1027,7 @@
         "offerPressure": {
           "code": "IROP",
           "name": "Índice Radar de Oferta Primária",
-          "score": 47.5,
+          "score": 52.5,
           "interpretation": "intermediária",
           "education": {
             "code": "IROP",
@@ -1047,9 +1047,9 @@
               "Uma janela de 12 meses captura o ciclo recente, não um ciclo econômico completo.",
               "Não mede qualidade de crédito, retorno ou atratividade de uma oferta."
             ],
-            "score": 47.5,
+            "score": 52.5,
             "band": "faixa intermediária",
-            "currentReading": "A intensidade das ofertas está intermediária frente à janela recente. Score 48/100, faixa intermediária."
+            "currentReading": "A intensidade das ofertas está intermediária frente à janela recente. Score 53/100, faixa intermediária."
           }
         }
       },
@@ -1057,7 +1057,7 @@
         "funding": {
           "code": "IRFC",
           "name": "Índice Radar de Condições de Funding",
-          "score": 49.957983193277315,
+          "score": 49.970588235294116,
           "interpretation": "neutras/medianas",
           "education": {
             "code": "IRFC",
@@ -1077,7 +1077,7 @@
               "Não incorpora diretamente fluxo de fundos, book de ordens ou captação efetiva.",
               "É um indicador de regime, não uma taxa de funding de uma operação específica."
             ],
-            "score": 49.957983193277315,
+            "score": 49.970588235294116,
             "band": "faixa intermediária",
             "currentReading": "O funding está em zona intermediária: não há evidência suficiente de abundância nem de restrição extrema. Score 50/100, faixa intermediária."
           }
@@ -1085,7 +1085,7 @@
         "pulse": {
           "code": "IRPM",
           "name": "Índice Radar de Pulso de Mercado - 3 mercados",
-          "score": 53.34156162464986,
+          "score": 56.699509803921565,
           "interpretation": "equilibrado",
           "education": {
             "code": "IRPM",
@@ -1105,19 +1105,19 @@
               "Não substitui análise de cada vertical ou operação.",
               "Ainda está construindo histórico de validação fora da amostra."
             ],
-            "score": 53.34156162464986,
+            "score": 56.699509803921565,
             "band": "faixa intermediária",
-            "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 53/100, faixa intermediária."
+            "currentReading": "O pulso está equilibrado: atividade e funding ainda não formam um sinal extremo. Score 57/100, faixa intermediária."
           }
         }
       }
     }
   },
   "intelligence": {
-    "month": "2026-11",
+    "month": "2026-12",
     "brief": {
       "headline": "FIAGRO lidera a pressão relativa de oferta; funding define a capacidade de absorção.",
-      "summary": "O Radar lê a competência 2026-11 combinando atividade primária, amplitude de participantes, concentração e funding. A direção é inferida por sinais convergentes; nenhum índice isolado é tratado como previsão.",
+      "summary": "O Radar lê a competência 2026-12 combinando atividade primária, amplitude de participantes, concentração e funding. A direção é inferida por sinais convergentes; nenhum índice isolado é tratado como previsão.",
       "watch": [
         "Se o IROP sobe junto com IRBD, a expansão é mais disseminada; se sobe com concentração alta, a leitura é mais dependente de poucos participantes.",
         "IRFC abaixo de 50 indica que o ambiente de funding ainda exige seletividade na interpretação de um pipeline forte.",
